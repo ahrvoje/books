@@ -114,8 +114,8 @@ try {
   await page.screenshot({path:path.join(out,'vetoed-phone.png')});
   await page.locator('[data-page="excluded"]').click();
   await page.locator('#excluded-view').waitFor();
-  assert.equal(await page.locator('#excluded-list li').count(),expected.excluded.length);
-  assert.deepEqual(await page.locator('#excluded-list section').evaluateAll(groups=>groups.map(g=>({heading:g.querySelector('h3').textContent,books:[...g.querySelectorAll('li')].map(li=>li.textContent)}))),expected.excludedGroups.map(g=>({heading:`${g.name} (${g.books.length})`,books:g.books})));
+  assert.equal(await page.locator('#excluded-list tbody tr').count(),expected.excluded.length);
+  assert.deepEqual(await page.locator('#excluded-list section').evaluateAll(groups=>groups.map(g=>({heading:g.querySelector('h3').textContent,books:[...g.querySelectorAll('tbody tr')].map(row=>({label:row.cells[0].textContent,sourceCount:Number(row.cells[1].textContent)}))}))),expected.excludedGroups.map(g=>({heading:`${g.name} (${g.books.length})`,books:g.books})));
   assert.equal(await page.locator('#excluded-view .score,#excluded-view input').count(),0);
   await page.screenshot({path:path.join(out,'excluded-phone.png')});
   await page.locator('[data-page="sources"]').click();

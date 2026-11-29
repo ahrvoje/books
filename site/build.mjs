@@ -48,7 +48,7 @@ export function referenceRangeCount(ranges) {
   }
   return pages.size;
 }
-export function buildDataset() {
+export function buildDataset({writeExcluded = false} = {}) {
   const compiled = json(json('data/catalog.json').compiled), ledger = rows(read('RECOMMENDED_BOOKS.md'));
   const ledgerHeaders = read('RECOMMENDED_BOOKS.md').split(/\r?\n/)[0].split('|').slice(1, -1).map(s => s.trim());
   const ledgerColumn = name => {
@@ -108,16 +108,6 @@ export function buildDataset() {
   }).sort((a, b) => compiled.currentBooks.find(v => v.id === b.id).total - compiled.currentBooks.find(v => v.id === a.id).total || a.title.localeCompare(b.title));
   assert.equal(vetoed.length, vetoRecords.size, 'Veto ledger membership mismatch');
   const forbidden = new Set(vetoRecords.keys());
-  const exclusions = read('EXCLUDED_BOOKS.md').split(/\r?\n/).filter(l => l.startsWith('- ')).map(l => clean(l.slice(2)));
-  assert.deepEqual(exclusions, compiled.exclusions.map(b => clean((b.line || `- ${b.title}${b.author ? ' — ' + b.author : ''}`).replace(/^- /, ''))),
-    'Excluded ledger membership differs from the reviewed catalog.');
-  const categories = json('site/exclusion-categories.json');
-  const categoryNames = ['Mathematics, Physics, Science', 'Technology, Engineering, Innovation', 'Computing, IT', 'Business, Economy, Geostrategy', 'Misc. Non-fiction', 'Fiction'];
-  assert.deepEqual(Object.keys(categories).sort(), compiled.exclusions.map(b => b.id).sort(), 'Every excluded book needs one category');
-  for (const category of Object.values(categories)) assert(categoryNames.includes(category), 'Invalid exclusion category');
-  const excludedGroups = categoryNames.map(name => ({ name, books: compiled.exclusions.filter(b => categories[b.id] === name)
-    .map(b => clean((b.line || `- ${b.title}${b.author ? ' — ' + b.author : ''}`).replace(/^- /, '')))
-    .sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' })) }));
   const sourceMap = {};
   for (const line of read('SOURCES.md').split(/\r?\n/).filter(l => /^\| \d+ \|/.test(l))) {
     const cells = line.split('|').slice(1, -1).map(s => s.trim());
@@ -127,6 +117,26 @@ export function buildDataset() {
     sourceMap[cells[0]] = { id: +cells[0], date: cells[1], url: /^data\/[^/\\]+\.md$/.test(sourceURL) ? sourceURL : safeURL(sourceURL), label: titleOf(cells[2]), analysis: analysisPath(link(cells[3])) };
     assert(sourceMap[cells[0]].url && sourceMap[cells[0]].analysis, `Missing source or analysis link: ${cells[0]}`);
   }
+  const categories = json('site/exclusion-categories.json');
+  const categoryNames = ['Mathematics, Physics, Science', 'Technology, Engineering, Innovation', 'Computing, IT', 'Business, Economy, Geostrategy', 'Misc. Non-fiction', 'Fiction'];
+  assert.deepEqual(Object.keys(categories).sort(), compiled.exclusions.map(b => b.id).sort(), 'Every excluded book needs one category');
+  for (const category of Object.values(categories)) assert(categoryNames.includes(category), 'Invalid exclusion category');
+  const excludedRows = compiled.exclusions.map(b => {
+    const label = b.line?.replace(/^- /, '') || b.title + (b.author ? ' — ' + b.author : '');
+    const ids = new Set(b.sources);
+    assert(ids.size && [...ids].every(id => Number.isInteger(id) && Object.hasOwn(sourceMap, id)),
+      `Missing or unregistered source for excluded work: ${b.id}`);
+    return {label, sourceCount: ids.size, category: categories[b.id]};
+  });
+  const excludedLedger = ['# Excluded books', '', '| Book | Sources |', '|---|---:|',
+    ...excludedRows.map(b => `| ${b.label.replaceAll('|', '\\|')} | ${b.sourceCount} |`), ''].join('\n');
+  if (writeExcluded) fs.writeFileSync(path.join(ROOT, 'EXCLUDED_BOOKS.md'), excludedLedger);
+  else assert(read('EXCLUDED_BOOKS.md').replaceAll('\r\n', '\n') === excludedLedger,
+    'Excluded ledger differs from the catalog. Run node site/build.mjs --write-excluded after updating source IDs.');
+  const exclusions = excludedRows.map(b => clean(b.label));
+  const excludedGroups = categoryNames.map(name => ({name, books: excludedRows.filter(b => b.category === name)
+    .map(b => ({label: clean(b.label), sourceCount: b.sourceCount}))
+    .sort((a, b) => a.label.localeCompare(b.label, 'en', {sensitivity: 'base'}))}));
   const enrichment = json('site/enrichment.json');
   assert.equal(enrichment.version, 1);
   const issues = [], seen = new Set(), baseline = defaultModel(2026);
@@ -266,8 +276,8 @@ export function portableDataset(dataset) {
     }))
   };
 }
-export function build() {
-  const dataset = buildDataset();
+export function build(options) {
+  const dataset = buildDataset(options);
   // Keep displayed evidence offline; full historical reports stay in the repository.
   const portable = portableDataset(dataset);
   const packed = packDataset(portable);
@@ -309,4 +319,4 @@ export function build() {
   console.log(`Built docs/index.html: ${dataset.books.length} books, ${Buffer.byteLength(html).toLocaleString('en')} bytes, dataset ${dataset.datasetHash}`);
   return dataset;
 }
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) build();
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) build({writeExcluded: process.argv.includes('--write-excluded')});

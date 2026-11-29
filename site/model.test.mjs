@@ -112,11 +112,16 @@ test('read-only collections retain saved membership and veto scores', () => {
     assert.match(b.purchaseUrl,/^https?:\/\//,'Vetoed titles must retain an external reading link');
     assert(!data.books.some(r=>r.id===b.id));
   });
-  assert.deepEqual(data.excluded,fs.readFileSync(path.join(ROOT,'EXCLUDED_BOOKS.md'),'utf8').split(/\r?\n/).filter(l=>l.startsWith('- ')).map(l=>l.slice(2).normalize('NFKC').replace(/\s+/g,' ').trim()));
+  const excludedRows=fs.readFileSync(path.join(ROOT,'EXCLUDED_BOOKS.md'),'utf8').trimEnd().split(/\r?\n/).slice(4).map(line=>{
+    const [,label,count]=line.match(/^\| (.*) \| (\d+) \|$/);
+    return {label:label.replaceAll('\\|','|').normalize('NFKC').replace(/\s+/g,' ').trim(),sourceCount:Number(count)};
+  });
+  assert.deepEqual(data.excluded,excludedRows.map(b=>b.label));
   assert.deepEqual(data.excludedGroups.map(g=>g.name),['Mathematics, Physics, Science','Technology, Engineering, Innovation','Computing, IT','Business, Economy, Geostrategy','Misc. Non-fiction','Fiction']);
-  assert.deepEqual(data.excludedGroups.flatMap(g=>g.books).sort(),[...data.excluded].sort());
-  for(const g of data.excludedGroups)assert.deepEqual(g.books,[...g.books].sort((a,b)=>a.localeCompare(b,'en',{sensitivity:'base'})));
-  for(const [title,category] of [['Harry Potter','Fiction'],['Security Analysis','Business, Economy, Geostrategy'],['Designing Data-Intensive Applications','Computing, IT'],['Introduction to Electrodynamics','Mathematics, Physics, Science'],['Rocket Propulsion Elements','Technology, Engineering, Innovation'],['The Elder Scrolls: The Official Cookbook','Misc. Non-fiction']])assert(data.excludedGroups.find(g=>g.name===category).books.some(b=>b===title||b.startsWith(title+' —')));
+  const byLabel=(a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'});
+  assert.deepEqual(data.excludedGroups.flatMap(g=>g.books).sort(byLabel),excludedRows.sort(byLabel));
+  for(const g of data.excludedGroups)assert.deepEqual(g.books,[...g.books].sort(byLabel));
+  for(const [title,category] of [['Harry Potter','Fiction'],['Security Analysis','Business, Economy, Geostrategy'],['Designing Data-Intensive Applications','Computing, IT'],['Introduction to Electrodynamics','Mathematics, Physics, Science'],['Rocket Propulsion Elements','Technology, Engineering, Innovation'],['The Elder Scrolls: The Official Cookbook','Misc. Non-fiction']])assert(data.excludedGroups.find(g=>g.name===category).books.some(b=>b.label===title||b.label.startsWith(title+' —')));
 });
 
 test('parameter guidance distinguishes raw scales from scoring anchors', () => {

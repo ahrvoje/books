@@ -86,8 +86,9 @@ dialog{border:1px solid var(--line);border-radius:8px;max-width:850px;width:calc
 .veto-table td,.veto-table th{padding:8px;border-bottom:1px solid var(--line)}
 .veto-table .veto-score{width:85px}.veto-table .veto-meta{font-size:12px}.veto-table .veto-action{width:55px}
 .veto-title{width:52%}
-.excluded-list{list-style:none;padding:0;max-width:1050px}
-.excluded-list li{padding:9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-size:14px}
+.excluded-list{width:100%;max-width:1050px;border-collapse:collapse}
+.excluded-list th,.excluded-list td{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.excluded-list th:last-child,.excluded-list td:last-child{width:6em;text-align:right;font-variant-numeric:tabular-nums}
 .source-table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
 .source-table td,.source-table th{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 .source-table th{font-size:12px;font-weight:500;color:var(--muted)}
