@@ -1,0 +1,12 @@
+import fs from 'node:fs';import {d,r,w,n,base,sameAuthor,comments,existing,editor} from './inventory.mjs';
+const members=new Map(),priorBy=new Map(),edBy=new Map(),sourceComments=new Map(),library=new Map();
+for(let b of existing){let t=base(b[1]);if(!priorBy.has(t))priorBy.set(t,[]);priorBy.get(t).push(b);}
+for(let ed of editor){let k=base(ed.title);if(!edBy.has(k))edBy.set(k,[]);edBy.get(k).push(ed);}
+for(let x of comments){if(!sourceComments.has(x.source))sourceComments.set(x.source,[]);sourceComments.get(x.source).push(x);}
+for(let f of fs.readdirSync(d+'/raw/library')){let b=r(d+'/raw/library/'+f);if(b.record)library.set(base(b.t)+'|'+n(b.a),{url:b.url,year:b.record.first_publish_year,title:b.record.title,author:b.record.author_name?.join(' and '),subjects:b.record.subject||[],description:b.work?.description||'',file:f});}
+let rejects=[];const fold=s=>n(s).replace(/\s/g,'');
+for(let f of fs.readdirSync(d+'/raw/mentions').filter(x=>x.endsWith('.json'))){let j=r(d+'/raw/mentions/'+f);if(!j.rows||j.finish==='length')continue;let cs=sourceComments.get(+j.source);for(const row of j.rows){let [i,quote,title,author,form]=row;if(!cs[i]||!quote||!title||!fold(cs[i].body).includes(fold(quote))){rejects.push({source:j.source,i,quote,title,author});continue;}
+const k=base(title),lit=base(quote),prior=[...new Map([...(priorBy.get(k)||[]),...(priorBy.get(lit)||[])].map(x=>[x[0],x])).values()].filter(x=>sameAuthor(x[2],author)||!author&&base(x[1])===lit&&lit.length>10),ed=(edBy.get(k)||[]).find(z=>sameAuthor(z.author,author)),ol=library.get(k+'|'+n(author));
+let key=prior.length===1?prior[0][0]:k+'|'+n(author);
+if(!members.has(key))members.set(key,{key,title:prior.length===1?prior[0][1]:ed?.title||ol?.title||title,author:prior.length===1?prior[0][2]:ed?.author||ol?.author||author,prior:prior.length===1?prior[0]:null,ambiguous:prior.length>1?prior:null,library:ol,editor:ed?.sources||[],mentions:[]});let z=members.get(key);if(!z.mentions.some(x=>x.source===j.source&&x.i===i&&n(x.quote)===n(quote)))z.mentions.push({source:j.source,i,quote,form,canonicalSuggestion:title,url:cs[i].url,body:cs[i].body});}}
+let vals=[...members.values()];w(d+'/mention-index.json',vals);w(d+'/unresolved-quotes.json',rejects);console.log('anchored candidates',vals.length,'prior',vals.filter(z=>z.prior).length,'library',vals.filter(z=>z.library).length,'rejected raw suggestions',rejects.length);

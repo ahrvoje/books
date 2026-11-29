@@ -1,0 +1,1113 @@
+# Books added on 29 November 2026
+
+1098 distinct books entered the catalog from [sources 304–321](../../SOURCES.md). Each title links to its source analysis. [Verification and recorded research costs](verification.json).
+
+Earlier entries that changed status include **Confessions of an Economic Hit Man** (recommended to vetoed) and **How to Win Friends and Influence People** (vetoed to hard-excluded).
+
+## Recommended (655)
+
+- [117 Days Adrift](../../analysis/analysis_sailing_261129_0643.md#nov-03b0d9271361) — Maurice Bailey and Maralyn Bailey
+- [1873](../../analysis/analysis_economist_261129_0643.md#nov-d5ad7f27cb48) — Liaquat Ahamed
+- [31 Inventions That Built Our World](../../analysis/analysis_economist_261129_0643.md#nov-175ee43f838a) — Jonn Elledge
+- [33 Men: Inside the Miraculous Survival and Dramatic Rescue of the Chilean Miners](../../analysis/analysis_disaster_261129_0643.md#nov-55656eb6edaa) — Jonathan Franklin
+- [53 Days](../../analysis/analysis_kirkus_261129_0643.md#nov-a93ca6593848) — Timothy W. Ryback
+- [80,000 Hours](../../analysis/analysis_economist_261129_0643.md#nov-8ee1a91d4f0a) — Benjamin Todd
+- [A Backpack, a Bear, and Eight Crates of Vodka](../../analysis/analysis_dense_261129_0643.md#nov-8eec8863996d) — Lev Golinkin
+- [A Brief History of the Countryside in 100 Objects](../../analysis/analysis_dense_261129_0643.md#nov-a2f816a4a62d) — Sally Coulthard
+- [A Chorus of Stones: The Private Life of War](../../analysis/analysis_everyonewhy_261129_0643.md#nov-ccaee8f1b287) — Susan Griffin
+- [A Commoner’s Cottage](../../analysis/analysis_dense_261129_0643.md#nov-128591c65364) — Frances Mountford
+- [A Daoist Theory of Chinese Thought: A Philosophical Interpretation](../../analysis/analysis_dense_261129_0643.md#nov-eedd397f9fa7) — Chad Hansen
+- [A Dreadful Deceit: The Myth of Race from the Colonial Era to Obama’s America](../../analysis/analysis_changed_261129_0643.md#nov-9c11dad443e5) — Jacqueline Jones
+- [A Flower Traveled in My Blood](../../analysis/analysis_everyonewhy_261129_0643.md#nov-c63e7c1a34b0) — Haley Cohen Gilliland
+- [A Gentleman and a Thief](../../analysis/analysis_everyone_261129_0643.md#nov-afa770d2846f) — Dean Jobb
+- [A Guide to Open Water Lifesaving](../../analysis/analysis_hnnotable_261129_0643.md#nov-7eb026e3e684) — Virginia Eubanks
+- [A History of America in Ten Strikes](../../analysis/analysis_everyonewhy_261129_0643.md#nov-18092230cb05) — Erik Loomis
+- [A History of Reading](../../analysis/analysis_micro_261129_0643.md#nov-c9ee1e6d2be2) — Alberto Manguel
+- [A History of the Church in the Middle Ages](../../analysis/analysis_dense_261129_0643.md#nov-024d59dfab99) — F. Donald Logan
+- [A Hymn to Life](../../analysis/analysis_economist_261129_0643.md#nov-8fdd5612f15f) — Gisèle Pelicot
+- [A Kingdom and a Village](../../analysis/analysis_kirkus_261129_0643.md#nov-497660138ea2) — Simon Morrison
+- [A Life in Parts](../../analysis/analysis_investigate_261129_0643.md#nov-7f7baf59edee) — Bryan Cranston
+- [A Marriage at Sea](../../analysis/analysis_sailing_261129_0643.md#nov-f11dbe79ea17) — Sophie Elmhirst
+- [A Paradise Built in Hell](../../analysis/analysis_disaster_261129_0643.md#nov-109b9a9e5e5c) — Rebecca Solnit
+- [A Perfect Red: Empire, Espionage, and the Quest for the Color of Desire](../../analysis/analysis_micro_261129_0643.md#nov-8d71e630548c) — Amy Butler Greenfield
+- [A Season for That](../../analysis/analysis_weekly_261129_0643.md#nov-8b03f10ad0d7) — Steve Hoffman
+- [A Small Town Near Auschwitz](../../analysis/analysis_weekly_261129_0643.md#nov-42d3e22b7f86) — Mary Fulbrook
+- [A Speck in the Sea: A Story of Survival and Rescue](../../analysis/analysis_sailing_261129_0643.md#nov-0fb3da97a58a) — John Aldridge and Anthony Sosinski
+- [A Taste for Poison](../../analysis/analysis_investigate_261129_0643.md#nov-774417729840) — Neil Bradbury
+- [A Thousand Miles to Freedom](../../analysis/analysis_investigate_261129_0643.md#nov-d823556446df) — Eunsun Kim and Sébastien Falletti
+- [A Vast Horizon](../../analysis/analysis_hnnotable_261129_0643.md#nov-4cda1b1a09e1) — Anna Thomasson
+- [A Voyage for Madmen](../../analysis/analysis_sailing_261129_0643.md#nov-5d312b5b8d64) — Peter Nichols
+- [A Voyage Long and Strange](../../analysis/analysis_everyonewhy_261129_0643.md#nov-820e79b366c6) — Tony Horwitz
+- [A Walk in the Park: The True Story of a Spectacular Misadventure in the Grand Canyon](../../analysis/analysis_disaster_261129_0643.md#nov-966aa95dfa3f) — Kevin Fedarko
+- [A Whaler at Twilight](../../analysis/analysis_sailing_261129_0643.md#nov-01a26e9ace53) — Alexander R. Brash and Robert W. Armstrong
+- [A World of My Own](../../analysis/analysis_sailing_261129_0643.md#nov-1ccdb9dd25c6) — Robin Knox-Johnston
+- [Abandon Ship!](../../analysis/analysis_disaster_261129_0643.md#nov-d8e98977b6d2) — Richard F. Newcomb
+- [Abandoning a Cat: A Personal Story](../../analysis/analysis_npr_261129_0643.md#nov-2b0bfedd506d) — Haruki Murakami
+- [Aberration in the Heartland of the Real](../../analysis/analysis_espionage_261129_0643.md#nov-5bcdc9cfc3db) — Wendy S. Painting
+- [Acid Alex](../../analysis/analysis_mindblowing_261129_0643.md#nov-3cf0d1150078) — Al Lovejoy
+- [Acid for the Children](../../analysis/analysis_investigate_261129_0643.md#nov-9674f684d881) — Flea
+- [Active Measures](../../analysis/analysis_espionage_261129_0643.md#nov-763b899f1883) — Thomas Rid
+- [Ada Blackjack](../../analysis/analysis_disaster_261129_0643.md#nov-7b96eec59aa3) — Jennifer Niven
+- [Adrift: Seventy-Six Days Lost at Sea](../../analysis/analysis_sailing_261129_0643.md#nov-9244e86b1ca5) — Steven Callahan
+- [After Virtue: A Study in Moral Theory](../../analysis/analysis_everyonewhy_261129_0643.md#nov-17e303af8cee) — Alasdair MacIntyre
+- [Age of Conquests: The Greek World from Alexander to Hadrian](../../analysis/analysis_weekly_261129_0643.md#nov-8ed9b982b926) — Angelos Chaniotis
+- [Age of Extremes](../../analysis/analysis_weekly_261129_0643.md#nov-0de622bc0c44) — Eric Hobsbawm
+- [Alexander](../../analysis/analysis_economist_261129_0643.md#nov-b766465ebc90) — Edmund Richardson
+- [Alexander Dolgun’s Story: An American in the Gulag](../../analysis/analysis_mindblowing_261129_0643.md#nov-57032f9398cd) — Alexander Dolgun and Patrick Watson
+- [All the Presidents' Wars](../../analysis/analysis_hnnotable_261129_0643.md#nov-9e641a55be6f) — Peter Bergen
+- [Alone on the Ice](../../analysis/analysis_disaster_261129_0643.md#nov-9d37933c38d2) — David Roberts
+- [America Walks into a Bar: A Spirited History of Taverns and Saloons, Speakeasies and Grog Shops](../../analysis/analysis_micro_261129_0643.md#nov-e4a308f3462c) — Christine Sismondo
+- [American Bulk](../../analysis/analysis_weekly_261129_0643.md#nov-0dc837e22f0e) — Emily Mester
+- [American Dream: Three Women, Ten Kids, and a Nation’s Drive to End Welfare](../../analysis/analysis_changed_261129_0643.md#nov-525dca7a0cad) — Jason DeParle
+- [American Oz](../../analysis/analysis_weekly_261129_0643.md#nov-4ab9f9c6a889) — Michael Sean Comerford
+- [American Polygamy: A History of Fundamentalist Mormon Faith](../../analysis/analysis_disaster_261129_0643.md#nov-380fc8fc6094) — Craig L. Foster and Marianne T. Watson
+- [American Pope](../../analysis/analysis_weekly_261129_0643.md#nov-bd818434fc72) — Scott Detrow and Daniel Burke
+- [American Predator](../../analysis/analysis_investigate_261129_0643.md#nov-61b3061d4631) — Maureen Callahan
+- [American Scoundrel](../../analysis/analysis_hnnotable_261129_0643.md#nov-e068c537fcd3) — Kai Bird with Susan Goldmark
+- [Among the Thugs](../../analysis/analysis_under350_261129_0643.md#nov-701aae3f5d61) — Bill Buford
+- [An American Girl: How a Billion-Dollar Doll and Its Unlikely Founder Changed Girlhood Forever](../../analysis/analysis_npr_261129_0643.md#nov-1495ff2da3cd) — Amanda FitzSimons
+- [Anita Brookner](../../analysis/analysis_hnnotable_261129_0643.md#nov-9bedec669c43) — Hermione Lee
+- [Annals of the Former World](../../analysis/analysis_micro_261129_0643.md#nov-06347759e162) — John McPhee
+- [Anthro-Vision](../../analysis/analysis_civilization_261129_0643.md#nov-f6f510b46a8d) — Gillian Tett
+- [Anxietyland](../../analysis/analysis_npr_261129_0643.md#nov-57918d85f7d7) — Gemma Correll
+- [Apples Are from Kazakhstan: The Land That Disappeared](../../analysis/analysis_everyonewhy_261129_0643.md#nov-00d37d9767cc) — Christopher Robbins
+- [April Fool’s Day](../../analysis/analysis_mindblowing_261129_0643.md#nov-a9306bc37339) — Bryce Courtenay
+- [Art Cure](../../analysis/analysis_everyone_261129_0643.md#nov-c81e1d1377f3) — Daisy Fancourt
+- [As Nature Made Him](../../analysis/analysis_investigate_261129_0643.md#nov-ae37e1652919) — John Colapinto
+- [Atlas of a Lost World](../../analysis/analysis_civilization_261129_0643.md#nov-44ff55598f7b) — Craig Childs
+- [Ausländer](../../analysis/analysis_economist_261129_0643.md#nov-172f2198f49e) — Michael Moritz
+- [Backtalker: An American Memoir](../../analysis/analysis_npr_261129_0643.md#nov-4835e4bf223e) — Kimberlé Williams Crenshaw
+- [Bananas: How the United Fruit Company Shaped the World](../../analysis/analysis_micro_261129_0643.md#nov-cb906131aed9) — Peter Chapman
+- [Bataan Death March: A Soldier’s Story](../../analysis/analysis_disaster_261129_0643.md#nov-a8226c4eec48) — James Bollich
+- [Bataan Death March: A Survivor’s Account](../../analysis/analysis_disaster_261129_0643.md#nov-a1c7d40e2e7d) — William E. Dyess with Charles Leavelle
+- [Battle of Ink and Ice](../../analysis/analysis_sailing_261129_0643.md#nov-25c30e8f9d7b) — Darrell Hartman
+- [Becoming George](../../analysis/analysis_economist_261129_0643.md#nov-7f9f788ff700) — Fiona Sampson
+- [Becoming Yellow: A Short History of Racial Thinking](../../analysis/analysis_changed_261129_0643.md#nov-89bf5dfb0e7d) — Michael Keevak
+- [Before New York](../../analysis/analysis_kirkus_261129_0643.md#nov-277298443e06) — Eric W. Sanderson
+- [Between the River and the Railroad Tracks](../../analysis/analysis_kirkus_261129_0643.md#nov-f523ca484395) — Nicole R. Fleetwood
+- [Big Math](../../analysis/analysis_weekly_261129_0643.md#nov-80a166662775) — Steven Strogatz and Alex Townsend
+- [Birth of a Culture](../../analysis/analysis_kirkus_261129_0643.md#nov-f979a4d3cf2f) — Grandmaster Flash & Robert “Scoop” Jackson
+- [Bitter Fruit](../../analysis/analysis_under350_261129_0643.md#nov-96427e04fb3f) — Stephen Schlesinger and Stephen Kinzer
+- [Black AF History: The Un-Whitewashed Story of America](../../analysis/analysis_everyonewhy_261129_0643.md#nov-d092565257a0) — Michael Harriot
+- [Black Lamb and Grey Falcon: A Journey Through Yugoslavia](../../analysis/analysis_mindblowing_261129_0643.md#nov-5bb76cd4dd5e) — Rebecca West
+- [Blackshirts and Reds](../../analysis/analysis_investigate_261129_0643.md#nov-d9586f9834eb) — Michael Parenti
+- [Blindspot: Hidden Biases of Good People](../../analysis/analysis_changed_261129_0643.md#nov-c81ef4cf080d) — Mahzarin R. Banaji and Anthony G. Greenwald
+- [Blockers](../../analysis/analysis_investigate_261129_0643.md#nov-c79405935b98) — Michael Lewis
+- [Bonfire of the Murdochs: How the Epic Fight to Control the Last Great Media Dynasty Broke a Family — and the World](../../analysis/analysis_npr_261129_0643.md#nov-bcf1fbee52bd) — Gabriel Sherman
+- [Bottoms Up and the Devil Laughs: A Journey Through the Deep State](../../analysis/analysis_dense_261129_0643.md#nov-9878eedb4ece) — Kerry Howley
+- [Brain on Fire](../../analysis/analysis_investigate_261129_0643.md#nov-479b5a4116c7) — Susannah Cahalan
+- [Brave New World Revisited](../../analysis/analysis_mindblowing_261129_0643.md#nov-5ca4df74ee3f) — Aldous Huxley
+- [Breaking Free](../../analysis/analysis_disaster_261129_0643.md#nov-19c85a1fee02) — Rachel Jeffs
+- [Breaking Seas](../../analysis/analysis_sailing_261129_0643.md#nov-4c2b1ffc8d0c) — Glenn Damato
+- [Broker, Trader, Lawyer, Spy](../../analysis/analysis_espionage_261129_0643.md#nov-96f7925c695f) — Eamon Javers
+- [Caliban and the Witch: Women, the Body and Primitive Accumulation](../../analysis/analysis_everyone_261129_0643.md#nov-20646b5beafb) — Silvia Federici
+- [California Burning](../../analysis/analysis_investigate_261129_0643.md#nov-de2d6496af64) — Katherine Blunt
+- [Can’t Even](../../analysis/analysis_investigate_261129_0643.md#nov-536d8f886baa) — Anne Helen Petersen
+- [Capitalist Realism: Is There No Alternative?](../../analysis/analysis_changed_261129_0643.md#nov-2b1ccf37295e) — Mark Fisher
+- [Captain’s Dinner](../../analysis/analysis_sailing_261129_0643.md#nov-55eafec83e3c) — Adam Cohen
+- [Change Is the Only Constant: The Wisdom of Calculus in a Madcap World](../../analysis/analysis_dense_261129_0643.md#nov-c847178809de) — Ben Orlin
+- [Changes in the Land](../../analysis/analysis_micro_261129_0643.md#nov-87a5a00207e9) — William Cronon
+- [Charity and Sylvia](../../analysis/analysis_npr_261129_0643.md#nov-c0bc8f9df70b) — Tillie Walden
+- [Chief of Station, Congo](../../analysis/analysis_espionage_261129_0643.md#nov-8057ae4ae581) — Larry Devlin
+- [Child of the Dark: The Diary of Carolina Maria de Jesus](../../analysis/analysis_mindblowing_261129_0643.md#nov-05d4245f6d66) — Carolina Maria de Jesus
+- [Citizenship: Notes on An American Myth](../../analysis/analysis_npr_261129_0643.md#nov-d5ce9cf7997b) — Daisy Hernández
+- [City on Fire](../../analysis/analysis_disaster_261129_0643.md#nov-c3da3f7c185e) — Bill Minutaglio
+- [Claridge's](../../analysis/analysis_economist_261129_0643.md#nov-d5bb8803b0f1) — Martin Williams
+- [Cocked and Boozy: An Intoxicating History of the American Revolution](../../analysis/analysis_weekly_261129_0643.md#nov-f68e6a8b6f2f) — Brooke Barbier
+- [Code Name Lise](../../analysis/analysis_espionage_261129_0643.md#nov-dc0e3fd12949) — Larry Loftis
+- [Collision on Tenerife: The How and Why of the World's Worst Aviation Disaster](../../analysis/analysis_everyonewhy_261129_0643.md#nov-ae21458ed5c0) — Jon Ziomek
+- [Color: A Natural History of the Palette](../../analysis/analysis_micro_261129_0643.md#nov-98b9b84ce908) — Victoria Finlay
+- [Coming Out of the Ice: An Unexpected Life](../../analysis/analysis_disaster_261129_0643.md#nov-ab6087fd3db8) — Victor Herman
+- [Consider the Turkey](../../analysis/analysis_changed_261129_0643.md#nov-1e9e746c5e4d) — Peter Singer
+- [Contingency, Irony, and Solidarity](../../analysis/analysis_everyonewhy_261129_0643.md#nov-9ca899c019f5) — Richard Rorty
+- [Cosmic Music: The Life, Art and Transcendence of Alice Coltrane](../../analysis/analysis_kirkus_261129_0643.md#nov-9a83d2fc58a7) — Andy Beta
+- [Countertenor](../../analysis/analysis_kirkus_261129_0643.md#nov-1c27b8015609) — Anthony Roth Costanzo
+- [Cults Like Us: Why Doomsday Thinking Drives America](../../analysis/analysis_everyonewhy_261129_0643.md#nov-13ba16b42edf) — Jane Borden
+- [Custody](../../analysis/analysis_economist_261129_0643.md#nov-b2f16214e736) — Lara Feigel
+- [D-Day: June 6, 1944: The Climactic Battle of World War II](../../analysis/analysis_everyonewhy_261129_0643.md#nov-5460e6ad4b90) — Stephen E. Ambrose
+- [Dad Brain: The New Science of Fatherhood and How It Shapes Men's Lives](../../analysis/analysis_npr_261129_0643.md#nov-a6093175c8b3) — Darby Saxbe
+- [Dangerous, Dirty, Violent, and Young](../../analysis/analysis_hnnotable_261129_0643.md#nov-d4759c6a5eb2) — Zayd Ayers Dohrn
+- [Daredevil at the Wheel](../../analysis/analysis_under350_261129_0643.md#nov-2d1ecbf6a10a) — Tony St. Clair and Aime Alley Card
+- [Dark Dreams](../../analysis/analysis_espionage_261129_0643.md#nov-fe7b59d55bd9) — Roy Hazelwood and Stephen G. Michaud
+- [Dark Territory](../../analysis/analysis_espionage_261129_0643.md#nov-fa2180b15cbd) — Fred Kaplan
+- [Darkness Becomes Bright: On the Brief Life and Immortal Art of Edgar Allan Poe](../../analysis/analysis_npr_261129_0643.md#nov-cb4969fe8182) — Emily Ogden
+- [Darkology](../../analysis/analysis_hnnotable_261129_0643.md#nov-5d5d0d9a6f3a) — Rhae Lynn Barnes
+- [Data Empire: The Power of Information to Organize, Control, and Dominate](../../analysis/analysis_npr_261129_0643.md#nov-be099ad76b14) — Roopika Risam
+- [Days of Love and Rage](../../analysis/analysis_hnnotable_261129_0643.md#nov-3329e417e92d) — Anand Gopal
+- [Dead in the Water](../../analysis/analysis_investigate_261129_0643.md#nov-05f494a99229) — Matthew Campbell and Kit Chellel
+- [Deadly Feasts](../../analysis/analysis_investigate_261129_0643.md#nov-70dce51406c8) — Richard Rhodes
+- [Death of an Ordinary Man](../../analysis/analysis_hnnotable_261129_0643.md#nov-35bfd78e4bbd) — Sarah Perry
+- [Death on Mount Washington](../../analysis/analysis_disaster_261129_0643.md#nov-a8b810da488a) — Randi Minetor
+- [Death on the Ice: The Great Newfoundland Sealing Disaster of 1914](../../analysis/analysis_dense_261129_0643.md#nov-10d1ebc54ec8) — Cassie Brown with Harold Horwood
+- [Death Raft: The Human Drama of the Medusa Shipwreck](../../analysis/analysis_sailing_261129_0643.md#nov-7652f6438605) — Alexander McKee
+- [Decolonising the Mind: The Politics of Language in African Literature](../../analysis/analysis_everyonewhy_261129_0643.md#nov-7fc3e84f043a) — Ngũgĩ wa Thiong’o
+- [Deep Down Dark](../../analysis/analysis_disaster_261129_0643.md#nov-332aa6a4d854) — Héctor Tobar
+- [Deep Time Dreaming](../../analysis/analysis_civilization_261129_0643.md#nov-eeb1c5aa2b01) — Billy Griffiths
+- [Deer Man: Seven Years of Living in the Wild](../../analysis/analysis_changed_261129_0643.md#nov-16ac03410ee7) — Geoffroy Delorme
+- [Defiance](../../analysis/analysis_kirkus_261129_0643.md#nov-19eb9a7170df) — Loubna Mrie
+- [Delivery Man: The Enemy-Alien Nisei Translator Who Saved His Battalion in World War II](../../analysis/analysis_changed_261129_0643.md#nov-16d54146e981) — Rory Laverty
+- [Directorate S](../../analysis/analysis_espionage_261129_0643.md#nov-a955b85d234f) — Steve Coll
+- [Disenchanted Night](../../analysis/analysis_micro_261129_0643.md#nov-8687aeaed512) — Wolfgang Schivelbusch
+- [Domination and the Arts of Resistance](../../analysis/analysis_civilization_261129_0643.md#nov-607fe5d5c1ee) — James C. Scott
+- [Dream Facades: The Cruel Architecture of Reality TV](../../analysis/analysis_npr_261129_0643.md#nov-42e96b98db81) — Jack Balderrama Morley
+- [Dressing the Queen](../../analysis/analysis_hnnotable_261129_0643.md#nov-5ec33dad0b21) — Kate Strasdin
+- [Eighty Days](../../analysis/analysis_sailing_261129_0643.md#nov-f4cbbe82acac) — Matthew Goodman
+- [El Paso](../../analysis/analysis_hnnotable_261129_0643.md#nov-e1f6fad7ba27) — Jazmine Ulloa
+- [Elephants on Acid](../../analysis/analysis_micro_261129_0643.md#nov-483b8a91298d) — Alex Boese
+- [Elizabeth Cady Stanton: A Revolutionary Life](../../analysis/analysis_npr_261129_0643.md#nov-04fe0b761e59) — Ellen Carol DuBois
+- [Empire of Ashes](../../analysis/analysis_kirkus_261129_0643.md#nov-ba4b14e20735) — James M. Scott
+- [Empress of the East: How a European Slave Girl Became Queen of the Ottoman Empire](../../analysis/analysis_changed_261129_0643.md#nov-4df6e7237b13) — Leslie Peirce
+- [End Times Fascism](../../analysis/analysis_dense_261129_0643.md#nov-efd2581424d5) — Naomi Klein & Astra Taylor
+- [Enough Is Enuf: Our Failed Attempts to Make English Easier to Spell](../../analysis/analysis_micro_261129_0643.md#nov-48fd9d45da0a) — Gabe Henry
+- [Epidemics and Society: From the Black Death to the Present](../../analysis/analysis_everyonewhy_261129_0643.md#nov-ac81a7e62ace) — Frank M. Snowden
+- [Equality: The History of an Elusive Idea](../../analysis/analysis_micro_261129_0643.md#nov-9a6c526bc65e) — Darrin M. McMahon
+- [Escape](../../analysis/analysis_disaster_261129_0643.md#nov-fdf8064aaed9) — Carolyn Jessop and Laura Palmer
+- [Escape from Sobibor](../../analysis/analysis_changed_261129_0643.md#nov-71adecf3abd1) — Richard Rashke
+- [Escape from the Deep](../../analysis/analysis_sailing_261129_0643.md#nov-748cc113f091) — Alex Kershaw
+- [Europe’s Last Summer](../../analysis/analysis_weekly_261129_0643.md#nov-89e9bec644f6) — David Fromkin
+- [Every Night the Trees Disappear: Werner Herzog and the Making of Heart of Glass](../../analysis/analysis_mindblowing_261129_0643.md#nov-1ec9aa3bc234) — Alan Greenberg
+- [Everybody Loses: The Tumultuous Rise of American Sports Gambling](../../analysis/analysis_npr_261129_0643.md#nov-5526c1d5c84f) — Danny Funt
+- [Evolution’s Captain](../../analysis/analysis_dense_261129_0643.md#nov-5437e929a031) — Peter Nichols
+- [Exhumed: Unearthing the History of the American Vampire](../../analysis/analysis_npr_261129_0643.md#nov-c0c0d6c531ca) — Aaron Mahnke
+- [Fabric: The Hidden History of the Material World](../../analysis/analysis_micro_261129_0643.md#nov-3f932a21e523) — Victoria Finlay
+- [Faces of Muhammad: Western Perceptions of the Prophet of Islam from the Middle Ages to Today](../../analysis/analysis_weekly_261129_0643.md#nov-bac0165a8b6a) — John Tolan
+- [Family of Spies](../../analysis/analysis_espionage_261129_0643.md#nov-5438990fdc2f) — Christine Kuehn
+- [Famine, Affluence, and Morality](../../analysis/analysis_everyonewhy_261129_0643.md#nov-3cab0d787532) — Peter Singer
+- [Fascism and Democracy](../../analysis/analysis_everyonewhy_261129_0643.md#nov-fa11d5cb6515) — George Orwell
+- [Fear and Fury](../../analysis/analysis_hnnotable_261129_0643.md#nov-d1a2ff95fddd) — Heather Ann Thompson
+- [Fibershed: Growing a Movement of Farmers, Fashion Activists, and Makers for a New Textile Economy](../../analysis/analysis_everyonewhy_261129_0643.md#nov-fcd935102c62) — Rebecca Burgess, with Courtney White
+- [Finding Me](../../analysis/analysis_investigate_261129_0643.md#nov-1cd430ade516) — Viola Davis
+- [First Among Equals](../../analysis/analysis_economist_261129_0643.md#nov-159e4915dc83) — Teresa M. Bejan
+- [Five Days at Memorial](../../analysis/analysis_investigate_261129_0643.md#nov-fe6bc163970e) — Sheri Fink
+- [Flushed: How the Humble Plumber Saved Civilization](../../analysis/analysis_micro_261129_0643.md#nov-9905258264e2) — W. Hodding Carter
+- [Fly, Wild Swans](../../analysis/analysis_kirkus_261129_0643.md#nov-d72b61f9a375) — Jung Chang
+- [Food in History](../../analysis/analysis_micro_261129_0643.md#nov-34f09a05cb2b) — Reay Tannahill
+- [Forgotten Souls: The Search for the Lost Tuskegee Airmen](../../analysis/analysis_everyonewhy_261129_0643.md#nov-d935f7b59ab6) — Cheryl W. Thompson
+- [Fossil Men](../../analysis/analysis_civilization_261129_0643.md#nov-f8463808d413) — Kermit Pattison
+- [Four Hundred Souls](../../analysis/analysis_weekly_261129_0643.md#nov-bf6e06b6fe3f) — Ibram X. Kendi and Keisha N. Blain
+- [Four Lost Cities](../../analysis/analysis_civilization_261129_0643.md#nov-34f7f3847b53) — Annalee Newitz
+- [Four-Letter Nation](../../analysis/analysis_npr_261129_0643.md#nov-4c9743106dea) — Steven H. Jaffe
+- [Fowl Play: A History of the Chicken from Dinosaur to Dinner Plate](../../analysis/analysis_micro_261129_0643.md#nov-294149341902) — Sally Coulthard
+- [Freezing Order](../../analysis/analysis_investigate_261129_0643.md#nov-e34ca256ef44) — Bill Browder
+- [Frog: And Other Essays](../../analysis/analysis_npr_261129_0643.md#nov-80f1d65012e8) — Anne Fadiman
+- [From Life Itself](../../analysis/analysis_kirkus_261129_0643.md#nov-82c37dac2ea3) — Suzy Hansen
+- [From Russia with Blood](../../analysis/analysis_espionage_261129_0643.md#nov-81bedc81e981) — Heidi Blake
+- [From Stars to Consciousness](../../analysis/analysis_dense_261129_0643.md#nov-a20f324098eb) — Pierre Brosens
+- [G-Man: J. Edgar Hoover and the Making of the American Century](../../analysis/analysis_dense_261129_0643.md#nov-d7619f470247) — Beverly Gage
+- [Generation Maybe](../../analysis/analysis_economist_261129_0643.md#nov-6aedf1b6480b) — Camilla Cavendish
+- [Glorious Country](../../analysis/analysis_kirkus_261129_0643.md#nov-18719afa5a52) — Victoria Johnson
+- [Go Down Together](../../analysis/analysis_investigate_261129_0643.md#nov-99b254a708e2) — Jeff Guinn
+- [H Is for Hawk](../../analysis/analysis_weekly_261129_0643.md#nov-43a138dbc14c) — Helen Macdonald
+- [Halcyon Days: Interviews with Classic Computer and Video Game Programmers](../../analysis/analysis_hnprogram_261129_0643.md#nov-ee9ea681d209) — James Hague
+- [Hell Ship](../../analysis/analysis_sailing_261129_0643.md#nov-832987613e1c) — Michael Veitch
+- [Hell’s Half-Acre](../../analysis/analysis_disaster_261129_0643.md#nov-ed3e19b054a7) — Susan Jonusas
+- [Helmet for My Pillow](../../analysis/analysis_investigate_261129_0643.md#nov-df0e627e940d) — Robert Leckie
+- [Here Where We Live Is Our Country: The Story of the Jewish Bund](../../analysis/analysis_kirkus_261129_0643.md#nov-e69a2b65bd7a) — Molly Crabapple
+- [Hidden Mountains](../../analysis/analysis_investigate_261129_0643.md#nov-b02dc5f49da7) — Michael Wejchert
+- [Hiroshima, 8:15](../../analysis/analysis_economist_261129_0643.md#nov-859a4cd5d311) — Kiyoshi Tanimoto
+- [History by a Hair: Thomas Jefferson, Sally Hemings & Solving a 200-Year-Old Mystery](../../analysis/analysis_npr_261129_0643.md#nov-46508cc921ef) — Richard Kurin
+- [Home/World: A Circumnavigation of Our Shared Earth](../../analysis/analysis_npr_261129_0643.md#nov-516fae29f353) — Ben Hatke
+- [Homesick for a World Unknown: The Life of George B. Schaller](../../analysis/analysis_kirkus_261129_0643.md#nov-e9f86178f2fd) — Miriam Horn
+- [Hot Type](../../analysis/analysis_economist_261129_0643.md#nov-c532d44ce149) — Jeff Jarvis
+- [Hotel Exile](../../analysis/analysis_kirkus_261129_0643.md#nov-bd5baa4385ea) — Jane Rogoyska
+- [How Bright the Path Grows](../../analysis/analysis_kirkus_261129_0643.md#nov-e80f7cb53a3b) — Marcia Chatelain
+- [How Charts Lie: Getting Smarter about Visual Information](../../analysis/analysis_everyonewhy_261129_0643.md#nov-d1b592880aad) — Alberto Cairo
+- [How Flowers Made Our World](../../analysis/analysis_kirkus_261129_0643.md#nov-5690c8c666c5) — David George Haskell
+- [How to Fight Racism: Courageous Christianity and the Journey Toward Racial Justice](../../analysis/analysis_changed_261129_0643.md#nov-2bdbf1f2aa33) — Jemar Tisby
+- [How to Kill a Language: Power, Resistance, and the Race to Save Our Words](../../analysis/analysis_npr_261129_0643.md#nov-1db27b84a66f) — Sophia Smith Galer
+- [How to Rule the World](../../analysis/analysis_hnnotable_261129_0643.md#nov-cfdbe5ec5474) — Theo Baker
+- [How to Win a Trade War: An Optimistic Guide to an Anxious Global Economy](../../analysis/analysis_npr_261129_0643.md#nov-0f112b7b74c5) — Soumaya Keynes and Chad P. Bown
+- [Huna: A Memoir of Revolution, Prison, and Becoming](../../analysis/analysis_kirkus_261129_0643.md#nov-c7619053ed0e) — Abdelrahman ElGendy
+- [Hyperscale](../../analysis/analysis_kirkus_261129_0643.md#nov-cb5e4a13fc12) — Paris Marx
+- [I Want to Be Famous: When Everybody and Nobody Is a Celebrity](../../analysis/analysis_npr_261129_0643.md#nov-2ecf392643ae) — Bobby Finger and Lindsey Weber
+- [Ideas: A History of Thought and Invention, from Fire to Freud](../../analysis/analysis_dense_261129_0643.md#nov-5be9c0349f42) — Peter Watson
+- [If This Be Magic](../../analysis/analysis_kirkus_261129_0643.md#nov-624db3c43717) — Daniel Hahn
+- [In Harm’s Way](../../analysis/analysis_sailing_261129_0643.md#nov-ed733bd2a0d1) — Doug Stanton
+- [In the Devil’s Snare: The Salem Witchcraft Crisis of 1692](../../analysis/analysis_disaster_261129_0643.md#nov-59ce20a8ba01) — Mary Beth Norton
+- [In the Weeds](../../analysis/analysis_investigate_261129_0643.md#nov-e3d98ccb8241) — Tom Vitale
+- [In Trees: An Exploration](../../analysis/analysis_npr_261129_0643.md#nov-4edb638b524c) — Robert Moor
+- [Index, A History of the](../../analysis/analysis_micro_261129_0643.md#nov-05cbb47227cb) — Dennis Duncan
+- [Indianapolis: The True Story of the Worst Sea Disaster in U.S. Naval History and the Fifty-Year Fight to Exonerate an Innocent Man](../../analysis/analysis_everyonewhy_261129_0643.md#nov-2fc997a5a272) — Lynn Vincent, Sara Vladic
+- [Infinity in the Palm of Your Hand: Fifty Wonders That Reveal an Extraordinary Universe](../../analysis/analysis_dense_261129_0643.md#nov-026bec7cae02) — Marcus Chown
+- [Insight and Illusion](../../analysis/analysis_weekly_261129_0643.md#nov-c3b644d753fc) — P. M. S. Hacker
+- [Interaction Ritual](../../analysis/analysis_weekly_261129_0643.md#nov-8f5f340c42ab) — Erving Goffman
+- [Into the Ice: The Northwest Passage, the Polar Sun, and a 175-Year-Old Mystery](../../analysis/analysis_sailing_261129_0643.md#nov-4998552911b8) — Mark Synnott
+- [Into the Planet: My Life as a Cave Diver](../../analysis/analysis_disaster_261129_0643.md#nov-34a02334b768) — Jill Heinerth
+- [Into the Smother](../../analysis/analysis_disaster_261129_0643.md#nov-ce11d895fceb) — Ray Parkin
+- [Into the Storm: Two Ships, a Deadly Hurricane, and an Epic Battle for Survival](../../analysis/analysis_sailing_261129_0643.md#nov-e33e7dd6522b) — Tristram Korten
+- [Island of the Lost: Shipwrecked at the Edge of the World](../../analysis/analysis_sailing_261129_0643.md#nov-5c0e4b48d027) — Joan Druett
+- [Israel](../../analysis/analysis_hnnotable_261129_0643.md#nov-e53ba2377d11) — Omer Bartov
+- [It’s Got to Be Funky](../../analysis/analysis_weekly_261129_0643.md#nov-9a91434bbf0f) — Alan Leeds
+- [Jewels: A Secret History](../../analysis/analysis_micro_261129_0643.md#nov-495739792902) — Victoria Finlay
+- [Journey into the Whirlwind](../../analysis/analysis_weekly_261129_0643.md#nov-6dbc78e4606e) — Eugenia Ginzburg
+- [Justice for Animals: Our Collective Responsibility](../../analysis/analysis_everyonewhy_261129_0643.md#nov-0a473783d1fb) — Martha C. Nussbaum
+- [Keeper of My Kin](../../analysis/analysis_hnnotable_261129_0643.md#nov-035fc83547a6) — Ada Ferrer
+- [Killed Strangely](../../analysis/analysis_micro_261129_0643.md#nov-6affd7be3eb7) — Elaine Forman Crane
+- [Killing Pablo](../../analysis/analysis_espionage_261129_0643.md#nov-f2cd7ee1ad46) — Mark Bowden
+- [Kings and Pawns](../../analysis/analysis_kirkus_261129_0643.md#nov-aed9da887975) — Howard Bryant
+- [KL: A History of the Nazi Concentration Camps](../../analysis/analysis_micro_261129_0643.md#nov-7e3463fb4845) — Nikolaus Wachsmann
+- [Knowing What We Know](../../analysis/analysis_everyonewhy_261129_0643.md#nov-7dc0c1e18a95) — Simon Winchester
+- [Korean Messiah](../../analysis/analysis_hnnotable_261129_0643.md#nov-805197d9efd1) — Jonathan Cheng
+- [Legacy of Violence](../../analysis/analysis_weekly_261129_0643.md#nov-e989d26628ff) — Caroline Elkins
+- [Lethal Tides](../../analysis/analysis_sailing_261129_0643.md#nov-40af981713ee) — Catherine Musemeche
+- [Liberation Summer](../../analysis/analysis_kirkus_261129_0643.md#nov-e91895b61c42) — Micki McElya
+- [Lies Across America](../../analysis/analysis_dense_261129_0643.md#nov-1aa4f51f4d77) — James W. Loewen
+- [Life to the Limit](../../analysis/analysis_investigate_261129_0643.md#nov-373b27f9498a) — Jenson Button
+- [Lifeguard](../../analysis/analysis_hnnotable_261129_0643.md#nov-779cc4e6146f) — Janet Fash and Clio Chang
+- [Light at the Edge of the World](../../analysis/analysis_civilization_261129_0643.md#nov-de5d5b2f5aea) — Wade Davis
+- [Lightning Beneath the Sea](../../analysis/analysis_economist_261129_0643.md#nov-a666a3956bbf) — James M. Tabor
+- [Like, Follow, Subscribe: Influencer Kids and the Cost of a Childhood Online](../../analysis/analysis_npr_261129_0643.md#nov-a2b7f004b0d8) — Fortesa Latifi
+- [Living, Together: Reimagining Community in the Age of Disconnection](../../analysis/analysis_npr_261129_0643.md#nov-ce7f1166a6c1) — Samantha Paige Rosen
+- [Lost at Sea: An American Tragedy](../../analysis/analysis_sailing_261129_0643.md#nov-82c3d6da1e7f) — Patrick Dillon
+- [Lost in the Valley of Death](../../analysis/analysis_disaster_261129_0643.md#nov-c266ef91f7c9) — Harley Rustad
+- [Lost in the Wild: Danger and Survival in the North Woods](../../analysis/analysis_disaster_261129_0643.md#nov-5064c972a7e9) — Cary J. Griffith
+- [Lost on Planet China](../../analysis/analysis_investigate_261129_0643.md#nov-bee4c24a6d78) — J. Maarten Troost
+- [Lost Paradise](../../analysis/analysis_disaster_261129_0643.md#nov-53f0b569b774) — Kathy Marks
+- [Love Thy Neighbor](../../analysis/analysis_investigate_261129_0643.md#nov-982fadf29e8b) — Peter Maass
+- [Lovers and Strangers: An Immigrant History of Post-War Britain](../../analysis/analysis_dense_261129_0643.md#nov-4d87ad11058a) — Clair Wills
+- [Luhmann Explained](../../analysis/analysis_weekly_261129_0643.md#nov-2054d94e4983) — Hans-Georg Moeller
+- [Madness: Race and Insanity in a Jim Crow Asylum](../../analysis/analysis_investigate_261129_0643.md#nov-bdb5d0c7f6c5) — Antonia Hylton
+- [Major Taylor: The World's Fastest Man](../../analysis/analysis_kirkus_261129_0643.md#nov-47c8e1a9d65e) — Frederick Noland
+- [Make Believe: On Telling Stories to Children](../../analysis/analysis_npr_261129_0643.md#nov-2e97a02e5662) — Mac Barnett
+- [Marching Powder](../../analysis/analysis_mindblowing_261129_0643.md#nov-5b3003675031) — Rusty Young
+- [Mark Twain](../../analysis/analysis_weekly_261129_0643.md#nov-968ef5e1a613) — Ron Chernow
+- [Masterless Men: Poor Whites and Slavery in the Antebellum South](../../analysis/analysis_changed_261129_0643.md#nov-efa68bee1fc2) — Keri Leigh Merritt
+- [Mauve: How One Man Invented a Colour That Changed the World](../../analysis/analysis_micro_261129_0643.md#nov-5a42510d7225) — Simon Garfield
+- [Mawson’s Will](../../analysis/analysis_sailing_261129_0643.md#nov-53d0ef210315) — Lennard Bickel
+- [Men of Tomorrow: Geeks, Gangsters, and the Birth of the Comic Book](../../analysis/analysis_micro_261129_0643.md#nov-e633a5a4c67c) — Gerard Jones
+- [Mexico: A 500-Year History](../../analysis/analysis_weekly_261129_0643.md#nov-f2ef0549b1b1) — Paul Gillingham
+- [Milk! A 10,000-Year Food Fracas](../../analysis/analysis_micro_261129_0643.md#nov-c7e7b77f9609) — Mark Kurlansky
+- [Minerva Reef](../../analysis/analysis_sailing_261129_0643.md#nov-a48666509e4a) — Olaf Ruhen
+- [Missoula: Rape and the Justice System in a College Town](../../analysis/analysis_disaster_261129_0643.md#nov-7dba1ac21351) — Jon Krakauer
+- [Mother Tongue](../../analysis/analysis_kirkus_261129_0643.md#nov-c50035efecdc) — Sara Nović
+- [Murder on the Hatchie: The NAACP's First Martyr](../../analysis/analysis_npr_261129_0643.md#nov-c808218ae82d) — Jim Emison
+- [Murderland](../../analysis/analysis_investigate_261129_0643.md#nov-615947476552) — Caroline Fraser
+- [Muskism](../../analysis/analysis_hnnotable_261129_0643.md#nov-91ab3313fd47) — Quinn Slobodian and Ben Tarnoff
+- [My Friend Kim Jong Un](../../analysis/analysis_npr_261129_0643.md#nov-77edeba93710) — Keum Suk Gendry-Kim
+- [My Mother's Daughter: Finding Myself in My Family's Fractured Past](../../analysis/analysis_npr_261129_0643.md#nov-c2e50940b154) — Tracy Clark-Flory
+- [My Salinger Year](../../analysis/analysis_weekly_261129_0643.md#nov-e26b660292e5) — Joanna Rakoff
+- [Names and Faces: A Graphic Memoir](../../analysis/analysis_npr_261129_0643.md#nov-07ac96e9c22d) — Leise Hook
+- [Napoleon and His Marshals](../../analysis/analysis_economist_261129_0643.md#nov-ccb481f8f8db) — Andrew Roberts
+- [Narrative of the Most Extraordinary and Distressing Shipwreck of the Whale-Ship Essex](../../analysis/analysis_sailing_261129_0643.md#nov-718efd5849e6) — Owen Chase
+- [Neptune’s Fortune](../../analysis/analysis_sailing_261129_0643.md#nov-49c986660534) — Julian Sancton
+- [No More Tears](../../analysis/analysis_investigate_261129_0643.md#nov-27b34847b28e) — Gardiner Harris
+- [No Reservations](../../analysis/analysis_investigate_261129_0643.md#nov-f4996844099c) — Anthony Bourdain
+- [No Surrender: My Thirty-Year War](../../analysis/analysis_disaster_261129_0643.md#nov-a31f35e4ff7c) — Hiroo Onoda
+- [Nonviolent](../../analysis/analysis_kirkus_261129_0643.md#nov-862b289496d5) — James Lawson Jr. & Emily Yellin
+- [Not Built in a Day: How Slavery Made the Roman Empire](../../analysis/analysis_npr_261129_0643.md#nov-e7616dc930da) — Emma Southon
+- [Not Without Hope](../../analysis/analysis_disaster_261129_0643.md#nov-3c7e5fcbffc4) — Nick Schuyler and Jere Longman
+- [Notes on Postcards: A Memoir](../../analysis/analysis_npr_261129_0643.md#nov-48a822640cb8) — Jennifer Croft
+- [Nothing New Under the Sun: Why Modern Systems Keep Recreating Ancient Power Structures](../../analysis/analysis_civilization_261129_0643.md#nov-e3a43fc9d726) — Solomon Harrington
+- [Nourishment: What Animals Can Teach Us About Rediscovering Our Nutritional Wisdom](../../analysis/analysis_everyonewhy_261129_0643.md#nov-e4cae75fc79e) — Fred Provenza
+- [Number Go Up](../../analysis/analysis_investigate_261129_0643.md#nov-495244b0c54d) — Zeke Faux
+- [On Savage Shores: How Indigenous Americans Discovered Europe](../../analysis/analysis_civilization_261129_0643.md#nov-6f44b5e68766) — Caroline Dodds Pennock
+- [On the Equality of All Things](../../analysis/analysis_changed_261129_0643.md#nov-6e5c01c2fe73) — Carlo Rovelli
+- [On the Map](../../analysis/analysis_micro_261129_0643.md#nov-3661268f6c8a) — Simon Garfield
+- [On the Mark](../../analysis/analysis_economist_261129_0643.md#nov-947e9e4e2537) — Florence Hazrat
+- [On War and Leadership: The Words of Combat Commanders from Frederick the Great to Norman Schwarzkopf](../../analysis/analysis_mindblowing_261129_0643.md#nov-4b5068617e53) — Michael Owen Connelly
+- [On Witness and Respair](../../analysis/analysis_kirkus_261129_0643.md#nov-9200a9b78a44) — Jesmyn Ward
+- [One Day, Everyone Will Have Always Been Against This](../../analysis/analysis_mindblowing_261129_0643.md#nov-2d4d2d916f69) — Omar El Akkad
+- [One Good Turn](../../analysis/analysis_micro_261129_0643.md#nov-a16b80a182b2) — Witold Rybczynski
+- [One Helluva Ride](../../analysis/analysis_dense_261129_0643.md#nov-cf8c2fff3412) — Michael Douglas
+- [Opioids and Organs](../../analysis/analysis_npr_261129_0643.md#nov-67d56438db7d) — Arizona O'Neill
+- [Orange Roofs, Golden Arches: The Architecture of American Chain Restaurants](../../analysis/analysis_micro_261129_0643.md#nov-38c6d44f6235) — Philip Langdon
+- [Ordeal by Hunger: The Story of the Donner Party](../../analysis/analysis_disaster_261129_0643.md#nov-c965d7989746) — George R. Stewart
+- [Out of Africa](../../analysis/analysis_weekly_261129_0643.md#nov-2229f48e8779) — Isak Dinesen (Karen Blixen)
+- [Out of the Smoke](../../analysis/analysis_disaster_261129_0643.md#nov-495de002af68) — Ray Parkin
+- [Outsider](../../analysis/analysis_investigate_261129_0643.md#nov-52d06b457229) — Brett Popplewell
+- [Overthrow](../../analysis/analysis_espionage_261129_0643.md#nov-5dd009bd7ca8) — Stephen Kinzer
+- [Pandora’s Hope: Essays on the Reality of Science Studies](../../analysis/analysis_civilization_261129_0643.md#nov-6176bb652e06) — Bruno Latour
+- [Papyrus: The Invention of Books in the Ancient World](../../analysis/analysis_investigate_261129_0643.md#nov-41fed85a5144) — Irene Vallejo
+- [Pedagogy of the Oppressed](../../analysis/analysis_under350_261129_0643.md#nov-e55489b93a97) — Paulo Freire
+- [Peerless among Princes: The Life and Times of Sultan Süleyman](../../analysis/analysis_weekly_261129_0643.md#nov-00727e6fefb8) — Kaya Şahin
+- [Personality: What Makes You the Way You Are](../../analysis/analysis_everyone_261129_0643.md#nov-14c37f3a6612) — Daniel Nettle
+- [Philosophy of Physics: A Very Short Introduction](../../analysis/analysis_weekly_261129_0643.md#nov-fb5e3c4d5e79) — David Wallace
+- [Picky: How American Children Became the Fussiest Eaters in History](../../analysis/analysis_npr_261129_0643.md#nov-7bd7681bc696) — Helen Zoe Veit
+- [Place Envy](../../analysis/analysis_kirkus_261129_0643.md#nov-8d20208a91de) — Michael Lowenthal
+- [Poilu: The World War I Notebooks of Corporal Louis Barthas, Barrelmaker, 1914–1918](../../analysis/analysis_disaster_261129_0643.md#nov-5f4663d163d9) — Louis Barthas
+- [Poisoner in Chief](../../analysis/analysis_espionage_261129_0643.md#nov-40bc6def9b43) — Stephen Kinzer
+- [Politics and the English Language](../../analysis/analysis_everyone_261129_0643.md#nov-7644c1bace22) — George Orwell
+- [Precision and Soul](../../analysis/analysis_weekly_261129_0643.md#nov-b34206a13904) — Robert Musil
+- [Prequel](../../analysis/analysis_espionage_261129_0643.md#nov-c429deff4588) — Rachel Maddow
+- [Presence](../../analysis/analysis_kirkus_261129_0643.md#nov-a87fa7a6d6ec) — Erin Maglaque
+- [Princes and Thieves](../../analysis/analysis_weekly_261129_0643.md#nov-a5aa9f64a7df) — Matthew Cole
+- [Prisoners of the Japanese: POWs of World War II in the Pacific](../../analysis/analysis_disaster_261129_0643.md#nov-550455cfaa42) — Gavan Daws
+- [Private Government](../../analysis/analysis_under350_261129_0643.md#nov-6b8c529f4969) — Elizabeth Anderson
+- [Profiles in Cowardice](../../analysis/analysis_kirkus_261129_0643.md#nov-e4f7eb050dc5) — Jacob Weisberg
+- [Project Maven](../../analysis/analysis_economist_261129_0643.md#nov-3b98e4fb7e47) — Katrina Manson
+- [Prolegomena to Any Future Metaphysics](../../analysis/analysis_weekly_261129_0643.md#nov-9587a9afd9e8) — Immanuel Kant
+- [Prophecy](../../analysis/analysis_hnnotable_261129_0643.md#nov-593199f6abe2) — Carissa Véliz
+- [Prophet’s Prey](../../analysis/analysis_disaster_261129_0643.md#nov-babfe494e674) — Sam Brower
+- [Quantum Psychology: How Brain Software Programs You and Your World](../../analysis/analysis_dense_261129_0643.md#nov-aebd7647f671) — Robert Anton Wilson
+- [Queen of Cuba](../../analysis/analysis_espionage_261129_0643.md#nov-04f036d3a7cc) — Peter J. Lapp and Kelly Kennedy
+- [Race in North America: Origin and Evolution of a Worldview](../../analysis/analysis_changed_261129_0643.md#nov-54a2a6b11383) — Audrey Smedley and Brian D. Smedley
+- [Race?: Debunking a Scientific Myth](../../analysis/analysis_changed_261129_0643.md#nov-5de63206356d) — Ian Tattersall and Rob DeSalle
+- [Racism: A Very Short Introduction](../../analysis/analysis_everyone_261129_0643.md#nov-ac64f23a9175) — Ali Rattansi
+- [Radical Duke](../../analysis/analysis_kirkus_261129_0643.md#nov-5a559c072b8c) — Danielle Allen
+- [Ranger Confidential](../../analysis/analysis_disaster_261129_0643.md#nov-210cf6041d4b) — Andrea Lankford
+- [Rats, Lice and History](../../analysis/analysis_micro_261129_0643.md#nov-78f548ed34f9) — Hans Zinsser
+- [Raw Material: Working Wool in the West](../../analysis/analysis_everyonewhy_261129_0643.md#nov-ad2cb173a9d5) — Stephany Wilkes
+- [Ray Parkin’s Wartime Trilogy](../../analysis/analysis_disaster_261129_0643.md#nov-2df730b09372) — Ray Parkin
+- [Red Comet: The Short Life and Blazing Art of Sylvia Plath](../../analysis/analysis_mindblowing_261129_0643.md#nov-971f5accad0b) — Heather Clark
+- [Redemption](../../analysis/analysis_economist_261129_0643.md#nov-886aa87972c4) — Lawrence Wright
+- [Reds](../../analysis/analysis_economist_261129_0643.md#nov-7dcba88d2e0a) — Paul Mason
+- [Redwood](../../analysis/analysis_investigate_261129_0643.md#nov-a22fa8013024) — Ben Macintyre
+- [Regime Change](../../analysis/analysis_hnnotable_261129_0643.md#nov-e2bc98cbdae7) — Maggie Haberman and Jonathan Swan
+- [Regime Change in Iran](../../analysis/analysis_espionage_261129_0643.md#nov-06de580f6a69) — Donald N. Wilber
+- [Restrung: A Memoir of Music and Transformation](../../analysis/analysis_npr_261129_0643.md#nov-084aaa7a049d) — Vijay Gupta
+- [Rogue Elephant: How Republicans Went from the Party of Business to the Party of Chaos](../../analysis/analysis_everyonewhy_261129_0643.md#nov-862ddea97f02) — Paul Heideman
+- [Rogue Heroes](../../analysis/analysis_espionage_261129_0643.md#nov-4ef5c0a3b19e) — Ben Macintyre
+- [Rogues: True Stories of Grifters, Killers, Rebels and Crooks](../../analysis/analysis_everyone_261129_0643.md#nov-080cb468f1b7) — Patrick Radden Keefe
+- [Rome's Age of Revolution](../../analysis/analysis_economist_261129_0643.md#nov-06364f77f3f0) — Tim Whitmarsh
+- [Rope](../../analysis/analysis_micro_261129_0643.md#nov-9a1df0d7c023) — Tim Queeney
+- [Run the Storm](../../analysis/analysis_disaster_261129_0643.md#nov-4435b27b0bb6) — George Michelsen Foy
+- [Russians Among Us](../../analysis/analysis_espionage_261129_0643.md#nov-2cf4b64b3b57) — Gordon Corera
+- [Rust: The Longest War](../../analysis/analysis_micro_261129_0643.md#nov-a88de2c19229) — Jonathan Waldman
+- [Sacred Betrayal](../../analysis/analysis_kirkus_261129_0643.md#nov-8808285746a6) — Aliza Luft
+- [Said the Dead](../../analysis/analysis_hnnotable_261129_0643.md#nov-5e9f80c192f3) — Doireann Ní Ghríofa
+- [Sailing Alone Around the World](../../analysis/analysis_sailing_261129_0643.md#nov-44db8c7c0414) — Joshua Slocum
+- [Sailing into the Abyss](../../analysis/analysis_sailing_261129_0643.md#nov-560c1d7f5350) — William R. Benedetto
+- [Salt Lakes](../../analysis/analysis_hnnotable_261129_0643.md#nov-a9bb6342d70d) — Caroline Tracey
+- [Salt Sugar Fat: How the Food Giants Hooked Us](../../analysis/analysis_everyonewhy_261129_0643.md#nov-8cc7f927af2e) — Michael Moss
+- [Salvation on Sand Mountain](../../analysis/analysis_disaster_261129_0643.md#nov-bf955699f694) — Dennis Covington
+- [Scale Boy](../../analysis/analysis_kirkus_261129_0643.md#nov-7fb009ec4dc2) — Patrice Nganang
+- [Scarface and the Untouchable](../../analysis/analysis_espionage_261129_0643.md#nov-2609729a8d44) — Max Allan Collins and A. Brad Schwartz
+- [Scipio Africanus: Greater Than Napoleon](../../analysis/analysis_mindblowing_261129_0643.md#nov-5a7cb3e8119c) — B. H. Liddell Hart
+- [Sea of Glory: America's Voyage of Discovery](../../analysis/analysis_sailing_261129_0643.md#nov-b358b05bdc47) — Nathaniel Philbrick
+- [Sea People: The Puzzle of Polynesia](../../analysis/analysis_sailing_261129_0643.md#nov-b3218524bed9) — Christina Thompson
+- [Seasons of Fury](../../analysis/analysis_hnnotable_261129_0643.md#nov-d5b5aee03ecd) — Rozina Ali
+- [Sexuality and Socialism](../../analysis/analysis_micro_261129_0643.md#nov-b3aad9481ae1) — Sherry Wolf
+- [Shackleton’s Boat Journey](../../analysis/analysis_sailing_261129_0643.md#nov-2ed1a2f88809) — Frank A. Worsley
+- [Shadow Before the Flame: The Hindenburg Disaster and the Prelude to War](../../analysis/analysis_npr_261129_0643.md#nov-1759316b0b2b) — Catherine Grace Katz
+- [Shattering the Myth of Race: Genetic Realities and Biblical Truth](../../analysis/analysis_changed_261129_0643.md#nov-e70ed1c7eead) — David Unander
+- [Sisters of the Midnight Sun](../../analysis/analysis_kirkus_261129_0643.md#nov-594a481c7001) — Rebecca Wright Stevens
+- [Sleuth-Hound](../../analysis/analysis_economist_261129_0643.md#nov-c669d5581c7a) — Lindsey Fitzharris
+- [Smoke and Ashes: A Writer’s Journey Through Opium’s Hidden Histories](../../analysis/analysis_dense_261129_0643.md#nov-77c184cf715c) — Amitav Ghosh
+- [Soft Targets: Guns in America and the Kids Caught in the Crossfire](../../analysis/analysis_npr_261129_0643.md#nov-8cd1c91e0875) — Camila Kerwin
+- [Solito](../../analysis/analysis_weekly_261129_0643.md#nov-91e19988da2b) — Javier Zamora
+- [Some Things Don’t Burn: Art, Activism, and Arson at the Bugle American](../../analysis/analysis_everyonewhy_261129_0643.md#nov-dca384cf11a7) — Aurore Sibley
+- [Spies: The Rise and Fall of the KGB in America](../../analysis/analysis_espionage_261129_0643.md#nov-353790207563) — John Earl Haynes, Harvey Klehr and Alexander Vassiliev
+- [Stay Alive](../../analysis/analysis_hnnotable_261129_0643.md#nov-d74d3e07a646) — Ian Buruma
+- [Stepping Stones](../../analysis/analysis_dense_261129_0643.md#nov-83e97c582497) — Stephen Drury
+- [Stolen Innocence](../../analysis/analysis_disaster_261129_0643.md#nov-c476c17103b7) — Elissa Wall and Lisa Pulitzer
+- [Stolen: A Memoir](../../analysis/analysis_disaster_261129_0643.md#nov-3f0e4ffaaf4f) — Elizabeth Gilpin
+- [Stoned: Jewelry, Obsession, and How Desire Shapes the World](../../analysis/analysis_micro_261129_0643.md#nov-a5866669d381) — Aja Raden
+- [Storm at the Capitol: An Oral History of January 6th](../../analysis/analysis_npr_261129_0643.md#nov-42db400ffc41) — Mary Clare Jalonick
+- [Strangers](../../analysis/analysis_hnnotable_261129_0643.md#nov-048253399f82) — Belle Burden
+- [Street of Eternal Happiness: Big City Dreams Along a Shanghai Road](../../analysis/analysis_investigate_261129_0643.md#nov-f865e712f808) — Rob Schmitz
+- [Sudden Sea: The Great Hurricane of 1938](../../analysis/analysis_disaster_261129_0643.md#nov-0eea85087d28) — R. A. Scotti
+- [Suing the Kremlin](../../analysis/analysis_economist_261129_0643.md#nov-56229cb8a033) — Martin Sixsmith
+- [Surprise, Kill, Vanish](../../analysis/analysis_espionage_261129_0643.md#nov-46715439e474) — Annie Jacobsen
+- [Survive the Savage Sea](../../analysis/analysis_sailing_261129_0643.md#nov-cdd8dbaafb8a) — Dougal Robertson
+- [Take Me to Your Leader: Perspectives on Your First Alien Encounter](../../analysis/analysis_dense_261129_0643.md#nov-d0f6bbe40444) — Neil deGrasse Tyson
+- [Take my Word for It](../../analysis/analysis_kirkus_261129_0643.md#nov-02cc1e113bd7) — LeVar Burton & Tracey Michae'l Lewis-Giggetts
+- [Talking Classics](../../analysis/analysis_economist_261129_0643.md#nov-48d07eaed1cd) — Mary Beard
+- [Taxtopia](../../analysis/analysis_dense_261129_0643.md#nov-f3af7bafe781) — The Rebel Accountant
+- [Tears in the Darkness: The Story of the Bataan Death March and Its Aftermath](../../analysis/analysis_disaster_261129_0643.md#nov-a87eaab82a5f) — Michael Norman and Elizabeth M. Norman
+- [Ten Days in a Mad-House](../../analysis/analysis_everyonewhy_261129_0643.md#nov-133a141054fd) — Nellie Bly
+- [Tending the Vines](../../analysis/analysis_weekly_261129_0643.md#nov-e6f2e52af32a) — Ashia S. Ajani
+- [The Age of Walls: How Barriers Between Nations Are Changing Our World](../../analysis/analysis_everyonewhy_261129_0643.md#nov-6fbb80e455ec) — Tim Marshall
+- [The AGI Chronicles](../../analysis/analysis_economist_261129_0643.md#nov-9d847d0d5f1d) — Kevin Roose
+- [The Almighty Dollar](../../analysis/analysis_economist_261129_0643.md#nov-b8f8e5e58978) — Brendan Greeley
+- [The American Way of Killing](../../analysis/analysis_kirkus_261129_0643.md#nov-6bd03483b34a) — Malcolm Gladwell
+- [The Anglo-Saxons](../../analysis/analysis_weekly_261129_0643.md#nov-9b5922ffce93) — Marc Morris
+- [The Art of Not Being Governed](../../analysis/analysis_civilization_261129_0643.md#nov-950941b3448d) — James C. Scott
+- [The Ballad of the Fugitive William Parker](../../analysis/analysis_kirkus_261129_0643.md#nov-c24ede92d70a) — Cristin O'Keefe Aptowicz
+- [The Bassoon King](../../analysis/analysis_investigate_261129_0643.md#nov-0f85e2360dd8) — Rainn Wilson
+- [The Bed Trick: Sex and Deception on Trial](../../analysis/analysis_npr_261129_0643.md#nov-7e2043f4b920) — Izabella Scott
+- [The Best American Essays (series)](../../analysis/analysis_dense_261129_0643.md#nov-c8758a1acaff) — Various contributors and guest editors, initially Elizabeth Hardwick and Robert Atwan
+- [The Best American Food and Travel Writing (series)](../../analysis/analysis_dense_261129_0643.md#nov-c87af93a4de7) — Various contributors and guest editors, initially Padma Lakshmi and Jaya Saxena
+- [The Best American Science and Nature Writing (series)](../../analysis/analysis_dense_261129_0643.md#nov-463e75d92b3f) — Various contributors and guest editors, initially David Quammen and Burkhard Bilger
+- [The Best and the Brightest](../../analysis/analysis_everyonewhy_261129_0643.md#nov-361c669a3f79) — David Halberstam
+- [The Best Kind of American](../../analysis/analysis_hnnotable_261129_0643.md#nov-dd2cfd767182) — Kim Ghattas
+- [The Big Burn](../../analysis/analysis_disaster_261129_0643.md#nov-101c08aeb6f5) — Timothy Egan
+- [The Bin Ladens](../../analysis/analysis_espionage_261129_0643.md#nov-73ef4fc15c5e) — Steve Coll
+- [The Birthday Party](../../analysis/analysis_disaster_261129_0643.md#nov-e6a4f4e0dea5) — Stanley N. Alpert
+- [The Biscuit: The History of a Very British Indulgence](../../analysis/analysis_micro_261129_0643.md#nov-cfcde9f84102) — Lizzie Collingham
+- [The Black Death: A Global History of Humanity's Most Devastating Pandemic](../../analysis/analysis_npr_261129_0643.md#nov-469f07828283) — Thomas Asbridge
+- [The Black Joke](../../analysis/analysis_disaster_261129_0643.md#nov-21741f67769a) — A. E. Rooks
+- [The Black Shield](../../analysis/analysis_hnnotable_261129_0643.md#nov-eaebf8bc6eee) — Wilbert L. Cooper
+- [The Book of Birds: A Field Guide to Wonder and Loss](../../analysis/analysis_npr_261129_0643.md#nov-b63b59fa1f72) — Robert Macfarlane and Jackie Morris
+- [The Book of Genocides](../../analysis/analysis_kirkus_261129_0643.md#nov-04e770efa011) — Dana Mashoian Walrath
+- [The Book on the Bookshelf](../../analysis/analysis_micro_261129_0643.md#nov-cd499e0feef7) — Henry Petroski
+- [The Bookshop: A History of the American Bookstore](../../analysis/analysis_micro_261129_0643.md#nov-64639f239369) — Evan Friss
+- [The Boundless Deep](../../analysis/analysis_hnnotable_261129_0643.md#nov-82dffbcd46c7) — Richard Holmes
+- [The Brendan Voyage](../../analysis/analysis_sailing_261129_0643.md#nov-312c22e9765c) — Tim Severin
+- [The Brothers](../../analysis/analysis_espionage_261129_0643.md#nov-d77f67129644) — Stephen Kinzer
+- [The Butterfly Season](../../analysis/analysis_economist_261129_0643.md#nov-9413796cc48e) — Lea Korsgaard
+- [The Castle](../../analysis/analysis_investigate_261129_0643.md#nov-1638b067df0e) — Jon Ronson
+- [The Center Cannot Hold: My Journey Out of Madness](../../analysis/analysis_everyonewhy_261129_0643.md#nov-64a966253250) — Elyn R. Saks
+- [The Chaos Machine](../../analysis/analysis_investigate_261129_0643.md#nov-b540d8844ada) — Max Fisher
+- [The City Without Jews](../../analysis/analysis_kirkus_261129_0643.md#nov-8264904422f8) — Douglas Smith
+- [The Cold Vanish](../../analysis/analysis_everyonewhy_261129_0643.md#nov-319e1c8db8b3) — Jon Billman
+- [The Collapse](../../analysis/analysis_weekly_261129_0643.md#nov-433cc34a506d) — Mary Elise Sarotte
+- [The Corner: A Year in the Life of an Inner-City Neighborhood](../../analysis/analysis_everyone_261129_0643.md#nov-f54b0b38baac) — David Simon and Edward Burns
+- [The Counterfeit Countess](../../analysis/analysis_espionage_261129_0643.md#nov-15f5f4b11a25) — Elizabeth B. White and Joanna Sliwa
+- [The Cruelest Game](../../analysis/analysis_kirkus_261129_0643.md#nov-b072fb9d5d3b) — Matthew Futterman
+- [The Cruise of the Cachalot](../../analysis/analysis_micro_261129_0643.md#nov-70728daa78b7) — Frank T. Bullen
+- [The Custom of the Sea](../../analysis/analysis_sailing_261129_0643.md#nov-9f53354e400e) — Neil Hanson
+- [The Danger to Be Sane](../../analysis/analysis_kirkus_261129_0643.md#nov-83ed9a23c17b) — Rosa Montero
+- [The Devil at His Elbow](../../analysis/analysis_investigate_261129_0643.md#nov-7b7a1b773509) — Valerie Bauerlein
+- [The Devil Reached Toward the Sky: An Oral History of the Making and Unleashing of the Atomic Bomb](../../analysis/analysis_dense_261129_0643.md#nov-2fb99ed8ac4c) — Garrett M. Graff
+- [The Devil's Cup: Coffee, the Driving Force in History](../../analysis/analysis_micro_261129_0643.md#nov-004f13660922) — Stewart Lee Allen
+- [The Devil’s Teeth](../../analysis/analysis_weekly_261129_0643.md#nov-e64dbaedc8af) — Susan Casey
+- [The Devils of Loudun](../../analysis/analysis_everyonewhy_261129_0643.md#nov-b4ced9bff83a) — Aldous Huxley
+- [The Doom Loop](../../analysis/analysis_economist_261129_0643.md#nov-34be0b73da5f) — Eswar S. Prasad
+- [The Drowned and the Saved](../../analysis/analysis_everyone_261129_0643.md#nov-d32a8dedd25e) — Primo Levi
+- [The Earth Transformed: An Untold History](../../analysis/analysis_civilization_261129_0643.md#nov-f74d5f6c237e) — Peter Frankopan
+- [The Emergence of Social Complexity: A Global Archaeological Comparison](../../analysis/analysis_civilization_261129_0643.md#nov-bcfaeb5d2ff1) — Robert Drennan, Christian Peterson and C. Adam Berrey
+- [The Endless Country: A Personal Journey Through Turkey’s First Hundred Years](../../analysis/analysis_weekly_261129_0643.md#nov-b0f5b129aa63) — Sami Kent
+- [The Everest Mystery](../../analysis/analysis_disaster_261129_0643.md#nov-812e95908048) — Julie Summers and Jochen Hemmleb
+- [The Everywhere Millionaire](../../analysis/analysis_economist_261129_0643.md#nov-e3d5aaabed49) — Owen Zidar and Eric Zwick
+- [The Family Man](../../analysis/analysis_hnnotable_261129_0643.md#nov-6745639779b6) — James Lasdun
+- [The FBI-KGB War](../../analysis/analysis_espionage_261129_0643.md#nov-2677247f9714) — Robert J. Lamphere and Tom Shachtman
+- [The Fire Is upon Us](../../analysis/analysis_everyone_261129_0643.md#nov-714237224932) — Nicholas Buccola
+- [The Fire: The Bombing of Germany, 1940–1945](../../analysis/analysis_dense_261129_0643.md#nov-b2d272e0f942) — Jörg Friedrich
+- [The Formation of a Persecuting Society](../../analysis/analysis_changed_261129_0643.md#nov-d887bd06eca1) — R. I. Moore
+- [The Frenchmen](../../analysis/analysis_hnnotable_261129_0643.md#nov-7f756da8fbc7) — Emily Eakin
+- [The Future Is Peace: A Shared Journey Across the Holy Land](../../analysis/analysis_kirkus_261129_0643.md#nov-7b6878936d60) — Aziz Abu Sarah and Maoz Inon
+- [The Future of Life](../../analysis/analysis_dense_261129_0643.md#nov-00f156058b4d) — Edward O. Wilson
+- [The Game](../../analysis/analysis_npr_261129_0643.md#nov-d163376f7a98) — Peter King
+- [The Game of the Foxes](../../analysis/analysis_espionage_261129_0643.md#nov-616beb67a498) — Ladislas Farago
+- [The Ghost](../../analysis/analysis_espionage_261129_0643.md#nov-7f6148e0f93e) — Jefferson Morley
+- [The Ghosts of Eden Park](../../analysis/analysis_everyone_261129_0643.md#nov-71ab87292110) — Karen Abbott (Abbott Kahler)
+- [The Gift](../../analysis/analysis_civilization_261129_0643.md#nov-f2358e79d716) — Marcel Mauss
+- [The Girl with Seven Names](../../analysis/analysis_investigate_261129_0643.md#nov-2c070fb3bbf4) — Hyeonseo Lee and David John
+- [The Golden Thread: How Fabric Changed History](../../analysis/analysis_micro_261129_0643.md#nov-eaa81b4b268b) — Kassia St. Clair
+- [The Graves Are Walking: The Great Famine and the Saga of the Irish People](../../analysis/analysis_dense_261129_0643.md#nov-5acba0e887b3) — John Kelly
+- [The Great Halifax Explosion](../../analysis/analysis_disaster_261129_0643.md#nov-d8eb5739222f) — John U. Bacon
+- [The Greatest Invention](../../analysis/analysis_civilization_261129_0643.md#nov-f77eff8e2efe) — Silvia Ferrara
+- [The Grim Old Days](../../analysis/analysis_economist_261129_0643.md#nov-2a174cda96bf) — Chelsea Follett
+- [The Hidden Roots of White Supremacy and the Path to a Shared American Future](../../analysis/analysis_changed_261129_0643.md#nov-115c098eff03) — Robert P. Jones
+- [The Horse: A Galloping History of Humanity](../../analysis/analysis_micro_261129_0643.md#nov-988fd243f1d5) — Timothy C. Winegard
+- [The Husband Hunters](../../analysis/analysis_weekly_261129_0643.md#nov-76950fc9f2f2) — Anne de Courcy
+- [The Ice Master](../../analysis/analysis_sailing_261129_0643.md#nov-92121d19ab85) — Jennifer Niven
+- [The Idea Machine: How Books Built Our World and Shape Our Future](../../analysis/analysis_micro_261129_0643.md#nov-d8a654f7a668) — Joel J. Miller
+- [The Idea of China](../../analysis/analysis_under350_261129_0643.md#nov-61f9deb3b2f8) — Xu Guoqi
+- [The Immortal Irishman](../../analysis/analysis_investigate_261129_0643.md#nov-60b996a416f8) — Timothy Egan
+- [The Inheritance](../../analysis/analysis_kirkus_261129_0643.md#nov-42f68aaaacc1) — Janet Reitman
+- [The Insatiable Machine: How Capitalism Conquered The World](../../analysis/analysis_npr_261129_0643.md#nov-f6172a9f8677) — Trevor Jackson
+- [The Intimate Animal](../../analysis/analysis_economist_261129_0643.md#nov-bce1c0c6e6c2) — Justin R. Garcia
+- [The Invention of Prehistory](../../analysis/analysis_civilization_261129_0643.md#nov-0b0b4148e751) — Stefanos Geroulanos
+- [The Invisible Hand of Maria Edgeworth](../../analysis/analysis_hnnotable_261129_0643.md#nov-86b85a8a8bcb) — Jeanna Smialek
+- [The Jackal](../../analysis/analysis_economist_261129_0643.md#nov-09ae295cec6d) — Joby Warrick
+- [The Journey of Álvar Núñez Cabeza de Vaca and His Companions from Florida to the Pacific, 1528–1536](../../analysis/analysis_disaster_261129_0643.md#nov-960105542e09) — Álvar Núñez Cabeza de Vaca
+- [The Killer Strain: Anthrax and a Government Exposed](../../analysis/analysis_civilization_261129_0643.md#nov-6b8bb8276b05) — Marilyn W. Thompson
+- [The Land Where Lemons Grow](../../analysis/analysis_micro_261129_0643.md#nov-d927ba87b66b) — Helena Attlee
+- [The Last Best Place on the Internet](../../analysis/analysis_hnnotable_261129_0643.md#nov-044d7ce4cb15) — Richard Cooke
+- [The Last Leaf](../../analysis/analysis_kirkus_261129_0643.md#nov-b51b42163dac) — Willie Nelson & David Ritz & Mia Tangredi
+- [The Last Million](../../analysis/analysis_espionage_261129_0643.md#nov-218f91a8df0c) — David Nasaw
+- [The Last Season](../../analysis/analysis_disaster_261129_0643.md#nov-f92393fe6670) — Eric Blehm
+- [The Last Voyage of the Lusitania](../../analysis/analysis_disaster_261129_0643.md#nov-fce29b94a41c) — A. A. Hoehling and Mary Hoehling
+- [The Liberty of the Ancients Compared with that of the Moderns](../../analysis/analysis_everyonewhy_261129_0643.md#nov-73e83be545cc) — Benjamin Constant
+- [The Lost Cities of El Norte](../../analysis/analysis_weekly_261129_0643.md#nov-9bb7ef09a610) — Peter Stark
+- [The Man Who Never Was](../../analysis/analysis_espionage_261129_0643.md#nov-604b48a1dde9) — Ewen Montagu
+- [The Man Who Stole the Gods](../../analysis/analysis_economist_261129_0643.md#nov-ce01bd233bf1) — Matthew Campbell
+- [The Memory Code](../../analysis/analysis_civilization_261129_0643.md#nov-fbad250ce1d4) — Lynne Kelly
+- [The Men Who Stare at Goats](../../analysis/analysis_espionage_261129_0643.md#nov-a209fceacf01) — Jon Ronson
+- [The Midnight Special](../../analysis/analysis_hnnotable_261129_0643.md#nov-f0047982ad2d) — Colin Asher
+- [The Mixed Marriage Project: A Memoir of Love, Race, and Family](../../analysis/analysis_npr_261129_0643.md#nov-e7168dfa7d94) — Dorothy Roberts
+- [The Modern Mind: An Intellectual History of the Twentieth Century](../../analysis/analysis_dense_261129_0643.md#nov-13a32117f39c) — Peter Watson
+- [The Monk of Mokha](../../analysis/analysis_investigate_261129_0643.md#nov-03409904fc4f) — Dave Eggers
+- [The Moscow Rules](../../analysis/analysis_espionage_261129_0643.md#nov-edad9049595a) — Antonio J. Mendez and Jonna Mendez
+- [The Mosquito: A Human History of Our Deadliest Predator](../../analysis/analysis_micro_261129_0643.md#nov-f8044d1a52fc) — Timothy C. Winegard
+- [The Most Fun Thing](../../analysis/analysis_weekly_261129_0643.md#nov-68329800ca2f) — Kyle Beachy
+- [The Myth of American Idealism](../../analysis/analysis_espionage_261129_0643.md#nov-b94e01c78d99) — Noam Chomsky and Nathan J. Robinson
+- [The Myth of Race: The Troubling Persistence of an Unscientific Idea](../../analysis/analysis_changed_261129_0643.md#nov-67b5fdadf7d1) — Robert Wald Sussman
+- [The Nation That Never Was: Reconstructing America's Story](../../analysis/analysis_changed_261129_0643.md#nov-54eaaa74fec1) — Kermit Roosevelt III
+- [The Nazi Conscience](../../analysis/analysis_everyonewhy_261129_0643.md#nov-9ab31931da42) — Claudia Koonz
+- [The Nerd Reich](../../analysis/analysis_kirkus_261129_0643.md#nov-eab5ccccf8cf) — Gil Durán
+- [The New Dark Ages](../../analysis/analysis_kirkus_261129_0643.md#nov-d2ad1e563d49) — James Marriott
+- [The Nord Stream Conspiracy](../../analysis/analysis_economist_261129_0643.md#nov-eeba98f3ef81) — Bojan Pancevski
+- [The Notebook: A History of Thinking on Paper](../../analysis/analysis_micro_261129_0643.md#nov-66e0a5bc7925) — Roland Allen
+- [The Nuremberg Women](../../analysis/analysis_economist_261129_0643.md#nov-68baf19c5aaa) — Natalie Livingstone
+- [The Oak and the Larch](../../analysis/analysis_hnnotable_261129_0643.md#nov-4bc68ccb7c7c) — Sophie Pinkham
+- [The Other Olympians: Fascism, Queerness, and the Making of Modern Sports](../../analysis/analysis_dense_261129_0643.md#nov-4b748d9e2b6e) — Michael Waters
+- [The Ottomans: A Cultural Legacy](../../analysis/analysis_weekly_261129_0643.md#nov-dfd19e388f09) — Diana Darke
+- [The Passions and the Interests](../../analysis/analysis_under350_261129_0643.md#nov-51650c9bb0b5) — Albert O. Hirschman
+- [The Pen: A Human History](../../analysis/analysis_micro_261129_0643.md#nov-9f94fc6cade0) — Simon Garfield
+- [The Pencil: A History of Design and Circumstance](../../analysis/analysis_micro_261129_0643.md#nov-f67ada7a68f1) — Henry Petroski
+- [The People's Hospital: Hope and Peril in American Medicine](../../analysis/analysis_everyonewhy_261129_0643.md#nov-2fdcd2b9fe4c) — Ricardo Nuila
+- [The Perilous Fight](../../analysis/analysis_npr_261129_0643.md#nov-a6fa56ae75e7) — Colin Kaepernick
+- [The Person and the Situation: Perspectives of Social Psychology](../../analysis/analysis_everyone_261129_0643.md#nov-0c546aa37aec) — Lee Ross and Richard E. Nisbett
+- [The Phantom](../../analysis/analysis_everyone_261129_0643.md#nov-584b96328389) — Bob Drury and Tom Clavin
+- [The Phoenix Program](../../analysis/analysis_espionage_261129_0643.md#nov-5816dd21bc5d) — Douglas Valentine
+- [The Planet in a Pebble](../../analysis/analysis_micro_261129_0643.md#nov-4ac91d16859b) — Jan Zalasiewicz
+- [The Presentation of Self in Everyday Life](../../analysis/analysis_everyone_261129_0643.md#nov-b13175bcc27a) — Erving Goffman
+- [The Proving Ground](../../analysis/analysis_sailing_261129_0643.md#nov-3488781aa0d9) — G. Bruce Knecht
+- [The Puzzle Palace](../../analysis/analysis_espionage_261129_0643.md#nov-01ebb441b3ed) — James Bamford
+- [The Quiet Americans](../../analysis/analysis_espionage_261129_0643.md#nov-c6804b80a73a) — Scott Anderson
+- [The Race Myth: Why We Pretend Race Exists in America](../../analysis/analysis_changed_261129_0643.md#nov-67aad809d8f4) — Joseph L. Graves Jr.
+- [The Raft: The Courageous Struggle of Three Naval Airmen Against the Sea](../../analysis/analysis_disaster_261129_0643.md#nov-3cee44f2ac58) — Robert Trumbull
+- [The Reactionary Mind](../../analysis/analysis_everyonewhy_261129_0643.md#nov-f935e43ed2cf) — Corey Robin
+- [The Realist](../../analysis/analysis_economist_261129_0643.md#nov-e483efa6d48d) — David M. Sacks
+- [The Renoir Girls](../../analysis/analysis_hnnotable_261129_0643.md#nov-d93e123ea61f) — Catherine Ostler
+- [The Return of Martin Guerre](../../analysis/analysis_dense_261129_0643.md#nov-fbe435489e40) — Natalie Zemon Davis
+- [The Revolutionary Center](../../analysis/analysis_economist_261129_0643.md#nov-70df8b4b1251) — Adrian Wooldridge
+- [The Revolutionists](../../analysis/analysis_hnnotable_261129_0643.md#nov-5ab88fc50002) — Jason Burke
+- [The Rise and Fall of the Artificial State](../../analysis/analysis_kirkus_261129_0643.md#nov-9fc2433d8521) — Jill Lepore
+- [The Rituals of Dinner](../../analysis/analysis_civilization_261129_0643.md#nov-a035dca76442) — Margaret Visser
+- [The Road](../../analysis/analysis_weekly_261129_0643.md#nov-20b75ec02e62) — Jack London
+- [The Road to Jonestown](../../analysis/analysis_investigate_261129_0643.md#nov-be4ce467f4c8) — Jeff Guinn
+- [The Romance of Reality: How the Universe Organizes Itself to Create Life, Consciousness, and Cosmic Complexity](../../analysis/analysis_dense_261129_0643.md#nov-a53b27e0b44d) — Bobby Azarian
+- [The Rush](../../analysis/analysis_kirkus_261129_0643.md#nov-bd0c964bda77) — Nathaniel Philbrick
+- [The Savage Mind: An American Legacy](../../analysis/analysis_kirkus_261129_0643.md#nov-43f5a6d75f88) — David Treuer
+- [The Score: How to Stop Playing Somebody Else’s Game](../../analysis/analysis_dense_261129_0643.md#nov-2e6063ef65c9) — C. Thi Nguyen
+- [The Secret History of Gold: Myth, Money, Politics and Power](../../analysis/analysis_micro_261129_0643.md#nov-7b2a465119a1) — Dominic Frisby
+- [The Secret House](../../analysis/analysis_everyonewhy_261129_0643.md#nov-c6ed11922d3f) — David Bodanis
+- [The Ship and the Storm: Hurricane Mitch and the Loss of the Fantome](../../analysis/analysis_sailing_261129_0643.md#nov-f5fe384d02c7) — Jim Carrier
+- [The Silk Road: A New History](../../analysis/analysis_civilization_261129_0643.md#nov-8f730e87d551) — Valerie Hansen
+- [The Sixteenth Round: From Number 1 Contender to Number 45472](../../analysis/analysis_mindblowing_261129_0643.md#nov-833294b55d1d) — Rubin Carter
+- [The Social History of the Machine Gun](../../analysis/analysis_micro_261129_0643.md#nov-7aec250a2f69) — John Ellis
+- [The Sound of Gravel](../../analysis/analysis_disaster_261129_0643.md#nov-85fab2c321ab) — Ruth Wariner
+- [The Spy in the Archive](../../analysis/analysis_hnnotable_261129_0643.md#nov-2e848a8ca27a) — Gordon Corera
+- [The Steps](../../analysis/analysis_economist_261129_0643.md#nov-cb23c4c1a9a4) — Sylvester Stallone
+- [The Story of Birds: A New History from Their Dinosaur Origins to the Present](../../analysis/analysis_everyonewhy_261129_0643.md#nov-e9f75698272d) — Steve Brusatte
+- [The Storyteller](../../analysis/analysis_investigate_261129_0643.md#nov-8f086c4a9e9a) — Dave Grohl
+- [The Stranger in the Woods](../../analysis/analysis_dense_261129_0643.md#nov-c0bf867de2dc) — Michael Finkel
+- [The Successor](../../analysis/analysis_economist_261129_0643.md#nov-b72bc0418eb1) — Mikhail Fishman
+- [The Survival of the Bark Canoe](../../analysis/analysis_micro_261129_0643.md#nov-a4498057e76f) — John McPhee
+- [The Sword and the Blossom](../../analysis/analysis_disaster_261129_0643.md#nov-1b47308858a6) — Ray Parkin
+- [The Sword and the Shield](../../analysis/analysis_espionage_261129_0643.md#nov-433507a7209c) — Christopher Andrew and Vasili Mitrokhin
+- [The Telephone: A New History](../../analysis/analysis_npr_261129_0643.md#nov-b15c11ccc1ab) — James Gleick
+- [The Tender Bar](../../analysis/analysis_investigate_261129_0643.md#nov-827e8b8701c0) — J. R. Moehringer
+- [The Theater: Courage and Survival in the Defining Atrocity of the Ukraine War](../../analysis/analysis_kirkus_261129_0643.md#nov-56c30e2cf0d1) — James Verini
+- [The Third Pole](../../analysis/analysis_disaster_261129_0643.md#nov-9d0ec346a353) — Mark Synnott
+- [The Toothpick](../../analysis/analysis_micro_261129_0643.md#nov-553bfd2def0e) — Henry Petroski
+- [The Trading Game](../../analysis/analysis_investigate_261129_0643.md#nov-924f3a704921) — Gary Stevenson
+- [The Traveler](../../analysis/analysis_hnnotable_261129_0643.md#nov-673d4028a2fd) — Andrea Wulf
+- [The Tree](../../analysis/analysis_mindblowing_261129_0643.md#nov-a68bac53f664) — John Fowles
+- [The Triple Agent](../../analysis/analysis_espionage_261129_0643.md#nov-83b8718c43de) — Joby Warrick
+- [The Ultra Secret](../../analysis/analysis_espionage_261129_0643.md#nov-d69ae3c5bdb3) — F. W. Winterbotham
+- [The Uncool](../../analysis/analysis_weekly_261129_0643.md#nov-29fbc124fa00) — Cameron Crowe
+- [The UPS Man](../../analysis/analysis_micro_261129_0643.md#nov-a216509f20b4) — Marc Levinson
+- [The Village on the Edge of the World](../../analysis/analysis_kirkus_261129_0643.md#nov-2668a6113165) — Herta Müller
+- [The War Within a War](../../analysis/analysis_hnnotable_261129_0643.md#nov-4428ba02eb0d) — Wil Haygood
+- [The White Darkness](../../analysis/analysis_disaster_261129_0643.md#nov-a6b4f43940c2) — David Grann
+- [The Woman They Could Not Silence](../../analysis/analysis_micro_261129_0643.md#nov-ce085235fced) — Kate Moore
+- [The Wonderful World That Almost Was](../../analysis/analysis_kirkus_261129_0643.md#nov-51b95cc3a672) — Andrew Durbin
+- [The World Was Going Our Way](../../analysis/analysis_espionage_261129_0643.md#nov-0a6f8b31e6bd) — Christopher Andrew and Vasili Mitrokhin
+- [The X-Craft Raid](../../analysis/analysis_sailing_261129_0643.md#nov-dafd500fa335) — Thomas Gallagher
+- [The Zoologist’s Guide to the Galaxy](../../analysis/analysis_weekly_261129_0643.md#nov-cb5b2315ebbf) — Arik Kershenbaum
+- [The Zorg: A Tale of Greed and Murder That Inspired the Abolition of Slavery](../../analysis/analysis_sailing_261129_0643.md#nov-9f4561d600db) — Siddharth Kara
+- [Thebes: The Forgotten City of Ancient Greece](../../analysis/analysis_weekly_261129_0643.md#nov-fa2bc4a23c1f) — Paul Cartledge
+- [There's a Monster in the Lake: The World as a Fantastical Place](../../analysis/analysis_npr_261129_0643.md#nov-980b5f6a78ab) — Laura Fernández
+- [There’s Always This Year: On Basketball and Ascension](../../analysis/analysis_dense_261129_0643.md#nov-a35c5e0a13dc) — Hanif Abdurraqib
+- [They Stole a City](../../analysis/analysis_economist_261129_0643.md#nov-04b5551c165a) — Lauren Collins
+- [Thirteen Days in September](../../analysis/analysis_investigate_261129_0643.md#nov-af893cc856f6) — Lawrence Wright
+- [This Cursed Beautiful Land](../../analysis/analysis_dense_261129_0643.md#nov-498912f84d15) — Evan Gershkovich
+- [This Haunted Land](../../analysis/analysis_weekly_261129_0643.md#nov-1d845ab55553) — Betsy Gaines Quammen
+- [This Idea Must Die: Scientific Theories That Are Blocking Progress](../../analysis/analysis_dense_261129_0643.md#nov-ecf22f2aaa48) — John Brockman (editor)
+- [This Is Also a Love Story: A Reporter's Search for Goodness in a Cruel World](../../analysis/analysis_kirkus_261129_0643.md#nov-54d5679799bc) — Sally Hayden
+- [This Is Not Propaganda: Adventures in the War Against Reality](../../analysis/analysis_dense_261129_0643.md#nov-bc2c629614d3) — Peter Pomerantsev
+- [This Side of Heaven: Race, Ethnicity, and Christian Faith](../../analysis/analysis_changed_261129_0643.md#nov-dea155b69390) — Robert J. Priest and Alvaro L. Nieves
+- [This Vast Enterprise: A New History of Lewis & Clark](../../analysis/analysis_kirkus_261129_0643.md#nov-9dc73dc25b29) — Craig Fehrman
+- [Through the Language Glass](../../analysis/analysis_civilization_261129_0643.md#nov-ffcf938941f3) — Guy Deutscher
+- [Tiger Girl and the Candy Kid](../../analysis/analysis_everyone_261129_0643.md#nov-339f00c62173) — Glenn Stout
+- [Tin Can Titans](../../analysis/analysis_sailing_261129_0643.md#nov-2dd33901c2dd) — John Wukovits
+- [Tiny Gardens Everywhere: The Past, Present, and Future of the Self-Provisioning City](../../analysis/analysis_dense_261129_0643.md#nov-6c64efb12447) — Kate Brown
+- [To Catch a Fish: Essays on the Joy, Frustration, Curiosity, and Allure of Fishing](../../analysis/analysis_npr_261129_0643.md#nov-8b9959e13f70) — Mark Kurlansky
+- [To Hell and Back](../../analysis/analysis_weekly_261129_0643.md#nov-bc22e63dd8bf) — Ian Kershaw
+- [To Rule All Under Heaven](../../analysis/analysis_economist_261129_0643.md#nov-4d2f7299a399) — Andrew Seth Meyer
+- [To See Beyond](../../analysis/analysis_kirkus_261129_0643.md#nov-27d499e08f2a) — Anna Badkhen
+- [Torched](../../analysis/analysis_kirkus_261129_0643.md#nov-2e1908212b4a) — Jonathan Vigliotti
+- [Tower Hill](../../analysis/analysis_hnnotable_261129_0643.md#nov-574a06f9668c) — Alan Taylor
+- [Trade World: The Ties That Bound Our Past and Could Unravel Our Future](../../analysis/analysis_dense_261129_0643.md#nov-06540d30bad0) — Ed Conway
+- [Trail of the Lost](../../analysis/analysis_disaster_261129_0643.md#nov-a0d522e11be4) — Andrea Lankford
+- [Trash!](../../analysis/analysis_hnnotable_261129_0643.md#nov-18011e094d5a) — Simon Paré-Poupart
+- [Traumatized: The New Politics of Public Suffering](../../analysis/analysis_npr_261129_0643.md#nov-5b1a074a830e) — Catherine Liu
+- [Traversal](../../analysis/analysis_kirkus_261129_0643.md#nov-3ed4b99b1fec) — Maria Popova
+- [True Crime: A Memoir](../../analysis/analysis_kirkus_261129_0643.md#nov-a17879f1ae06) — Patricia Cornwell
+- [True North: On the Road in Canada](../../analysis/analysis_npr_261129_0643.md#nov-126370f16d94) — Paul Theroux
+- [Tunnel 29](../../analysis/analysis_investigate_261129_0643.md#nov-82fe1d74c740) — Helena Merriman
+- [Ugly Americans](../../analysis/analysis_investigate_261129_0643.md#nov-5101bdc6e8a4) — Ben Mezrich
+- [Uncultured: A Memoir](../../analysis/analysis_disaster_261129_0643.md#nov-91f163d2aa86) — Daniella Mestyanek Young
+- [Unfamiliar Fishes](../../analysis/analysis_sailing_261129_0643.md#nov-3824281ed74f) — Sarah Vowell
+- [Unmask Alice](../../analysis/analysis_investigate_261129_0643.md#nov-cb217d7d36bd) — Rick Emerson
+- [Unreasonable Women: Three Stories of Violence, Imprisonment, and Extraordinary Survival](../../analysis/analysis_npr_261129_0643.md#nov-cb8cfb46a6d0) — Justine van der Leun
+- [Valley So Low](../../analysis/analysis_investigate_261129_0643.md#nov-1b812fdaf8cf) — Jared Sullivan
+- [Vanishing Sands: Losing Beaches to Mining](../../analysis/analysis_micro_261129_0643.md#nov-9f2a0d30477b) — Orrin H. Pilkey, Norma J. Longo, William J. Neal, Nelson G. Rangel-Buitrago, Keith C. Pilkey and Hannah L. Hayes
+- [Victor Emmanuel II and the Union of Italy](../../analysis/analysis_micro_261129_0643.md#nov-b4dc6e4a4c41) — C. S. Forester
+- [Viktor Frankl’s Search for Meaning: An Emblematic 20th-Century Life](../../analysis/analysis_everyone_261129_0643.md#nov-aa5481603865) — Timothy Pytell
+- [Voice of a Century: The Life and Artistry of Marian Anderson](../../analysis/analysis_kirkus_261129_0643.md#nov-59c25f3e25c1) — Anthony Tommasini
+- [Volga Blues](../../analysis/analysis_kirkus_261129_0643.md#nov-40a55dd4b47c) — Marzio G. Mian
+- [Wayfinding: The Science and Mystery of How Humans Navigate the World](../../analysis/analysis_everyonewhy_261129_0643.md#nov-c0d56855abaf) — M.R. O'Connor
+- [We Breed Lions](../../analysis/analysis_weekly_261129_0643.md#nov-7e4f198e692f) — Rick Westhead
+- [We've Been Here the Whole Time!: A Not So Sacred Guide to All Things Native America](../../analysis/analysis_npr_261129_0643.md#nov-7558a2a328ff) — Joey Clift
+- [Weimar](../../analysis/analysis_kirkus_261129_0643.md#nov-5e489ac40241) — Katja Hoyer
+- [Weird Era: How Pitchfork Changed Music Forever: A Memoir](../../analysis/analysis_npr_261129_0643.md#nov-440a5a3811bd) — Ryan Schreiber
+- [Whack Job: A History of Axe Murder](../../analysis/analysis_micro_261129_0643.md#nov-3b571652aba8) — Rachel McCarthy James
+- [What My Bones Know](../../analysis/analysis_investigate_261129_0643.md#nov-9a299c8f751b) — Stephanie Foo
+- [What Stands in a Storm](../../analysis/analysis_investigate_261129_0643.md#nov-23c59734b533) — Kim Cross
+- [What Your Food Ate: How to Heal Our Land and Reclaim Our Health](../../analysis/analysis_everyonewhy_261129_0643.md#nov-96e194b174f1) — David R. Montgomery and Anne Biklé
+- [When It's Darkness on the Delta: How America's Richest Soil Became Its Poorest Land](../../analysis/analysis_npr_261129_0643.md#nov-717582a892c5) — Ralph Eubanks
+- [When Montezuma Met Cortés](../../analysis/analysis_civilization_261129_0643.md#nov-c3087a022a15) — Matthew Restall
+- [When the Dust Settles](../../analysis/analysis_disaster_261129_0643.md#nov-11a5bf668b85) — Lucy Easthope
+- [When the Forest Breathes](../../analysis/analysis_economist_261129_0643.md#nov-542ca80625fc) — Suzanne Simard
+- [White Too Long: The Legacy of White Supremacy in American Christianity](../../analysis/analysis_changed_261129_0643.md#nov-e75e08b346f0) — Robert P. Jones
+- [Who Is Government?](../../analysis/analysis_investigate_261129_0643.md#nov-81ca7d440137) — Michael Lewis
+- [Why Does He Do That? Inside the Minds of Angry and Controlling Men](../../analysis/analysis_everyonewhy_261129_0643.md#nov-946c0f9719cf) — Lundy Bancroft
+- [Why Intelligence Fails](../../analysis/analysis_espionage_261129_0643.md#nov-a307ba336800) — Robert Jervis
+- [Will and Attention](../../analysis/analysis_hnnotable_261129_0643.md#nov-3644e1a28843) — Meghan O’Gieblyn
+- [Wine](../../analysis/analysis_economist_261129_0643.md#nov-63b6893a6cde) — Kathleen Burk
+- [Winter World](../../analysis/analysis_investigate_261129_0643.md#nov-70273375b18e) — Bernd Heinrich
+- [WITSEC](../../analysis/analysis_investigate_261129_0643.md#nov-db42d8e38fc7) — Pete Earley and Gerald Shur
+- [Women & Power: A Manifesto](../../analysis/analysis_everyonewhy_261129_0643.md#nov-10f1f1d942f8) — Mary Beard
+- [Wordslut: A Feminist Guide to Taking Back the English Language](../../analysis/analysis_everyonewhy_261129_0643.md#nov-589d84c90768) — Amanda Montell
+- [Work in Progress: Confessions of a Busboy, Dishwasher, Caddy, Usher, Factory Worker, Bank Teller, Corporate Tool, and Priest](../../analysis/analysis_npr_261129_0643.md#nov-4bbe03b9c136) — James Martin, SJ
+- [World of Wonders](../../analysis/analysis_under350_261129_0643.md#nov-78bdb0e97fed) — Aimee Nezhukumatathil
+- [You Won't Get Free of It](../../analysis/analysis_hnnotable_261129_0643.md#nov-ac8e8bc698bc) — Rachel Aviv
+- [Young King](../../analysis/analysis_kirkus_261129_0643.md#nov-7d1a5fad7c21) — Lerone Martin
+- [Yugoslavia: Death of a Nation](../../analysis/analysis_weekly_261129_0643.md#nov-c3d146457ba8) — Laura Silber and Allan Little
+- [Yuppies: The Bankers, Lawyers, Joggers, and Gourmands Who Conquered New York](../../analysis/analysis_npr_261129_0643.md#nov-5bdc559f19dd) — Dylan Gottlieb
+- [Zero Fail](../../analysis/analysis_espionage_261129_0643.md#nov-b3137cd88c5d) — Carol Leonnig
+
+## Vetoed (72)
+
+- [A Few Good Cardinals](../../analysis/analysis_changed_261129_0643.md#nov-db0da23b10de) — Carl Vincent
+- [A Grief Observed](../../analysis/analysis_everyonewhy_261129_0643.md#nov-a2fd1f957572) — C. S. Lewis
+- [A Million Little Pieces](../../analysis/analysis_mindblowing_261129_0643.md#nov-c4047f0b1dbf) — James Frey
+- [A Modern Anarchism](../../analysis/analysis_mindblowing_261129_0643.md#nov-63d341c647d8) — Daniel Baryon (Anark)
+- [A People’s History of Civilization](../../analysis/analysis_dense_261129_0643.md#nov-62e17a29860b) — John Zerzan
+- [All Things Are Full of Gods: The Mysteries of Mind and Life](../../analysis/analysis_everyonewhy_261129_0643.md#nov-aaae3134a10d) — David Bentley Hart
+- [Big Time: A Simple Path to Time Abundance](../../analysis/analysis_npr_261129_0643.md#nov-e1fb637b28a7) — Laura Vanderkam
+- [Bloodlines: Race, Cross, and the Christian](../../analysis/analysis_changed_261129_0643.md#nov-2f1ad081b936) — John Piper
+- [Blowback](../../analysis/analysis_espionage_261129_0643.md#nov-f0942b263270) — Margaret Roberts
+- [Everything Good About God Is True](../../analysis/analysis_weekly_261129_0643.md#nov-dedd4c530dd8) — Bruce Reyes-Chow
+- [Fed Up: What Evolution Reveals About Food, Diet, Health, and Eating Well](../../analysis/analysis_npr_261129_0643.md#nov-f51be346f7bd) — Daniel E. Lieberman
+- [Ghosts of Fourth Street: My Family, a Death, and the Hills of Duluth](../../analysis/analysis_npr_261129_0643.md#nov-e5c21dd11dc4) — Laurie Hertzel
+- [Gravity and Grace](../../analysis/analysis_under350_261129_0643.md#nov-5f02d3f10934) — Simone Weil
+- [Hardcore Zen](../../analysis/analysis_weekly_261129_0643.md#nov-f67c2863082d) — Brad Warner
+- [How to Eat an Elephant: One Voter at a Time](../../analysis/analysis_npr_261129_0643.md#nov-d3a38fac6692) — Sarah Longwell
+- [How to Live When a Loved One Dies](../../analysis/analysis_mindblowing_261129_0643.md#nov-5a9ae28cef13) — Thich Nhat Hanh
+- [I Can't Stop Thinking About Horses and Sex](../../analysis/analysis_npr_261129_0643.md#nov-33a6122c0099) — Lisa Hanawalt
+- [In Defense of Sunlight: The Surprising Science of Sun Exposure](../../analysis/analysis_npr_261129_0643.md#nov-a4ba229866f1) — Rowan Jacobsen
+- [In Perfect Timing: Memoirs of a Man for the New Millennium](../../analysis/analysis_changed_261129_0643.md#nov-74e0b9da1f3a) — Peter Caddy
+- [In the Days of my Youth I Was Told What It Means to Be a Man](../../analysis/analysis_kirkus_261129_0643.md#nov-c0ecbb43b963) — Tom Junod
+- [Into Greatness](../../analysis/analysis_under350_261129_0643.md#nov-bde70c290576) — Anusha Hansaria
+- [JFK: The CIA, Vietnam, and the Plot to Assassinate John F. Kennedy](../../analysis/analysis_everyone_261129_0643.md#nov-d12afaba3f22) — L. Fletcher Prouty
+- [Kids, Wait Till You Hear This!](../../analysis/analysis_kirkus_261129_0643.md#nov-94ee29aabd36) — Liza Minnelli & Michael Feinstein & Josh Getlin & Heidi Evans
+- [Magic Eye (series)](../../analysis/analysis_changed_261129_0643.md#nov-b3ffda031ad0) — N.E. Thing Enterprises
+- [Man’s Search for Ultimate Meaning](../../analysis/analysis_everyone_261129_0643.md#nov-cb5d9515c43c) — Viktor E. Frankl
+- [Many Lives, Many Masters](../../analysis/analysis_everyone_261129_0643.md#nov-db5b7e26da13) — Brian L. Weiss
+- [Metabolical](../../analysis/analysis_everyonewhy_261129_0643.md#nov-08e89bf7bb0c) — Robert Lustig
+- [Never Say Die: A Memoir](../../analysis/analysis_npr_261129_0643.md#nov-5cc74451c846) — Ke Huy Quan
+- [Not Broken: The Unfiltered Daily Truth in Fighting Cancer](../../analysis/analysis_under350_261129_0643.md#nov-26a02cdcc939) — Diane Skullr
+- [On Killing: The Psychological Cost of Learning to Kill in War and Society](../../analysis/analysis_dense_261129_0643.md#nov-13fcae97b344) — Dave Grossman
+- [One Blood: Parting Words to the Church on Race and Love](../../analysis/analysis_changed_261129_0643.md#nov-8ea6c1c051f7) — John M. Perkins
+- [Operation Gladio](../../analysis/analysis_espionage_261129_0643.md#nov-def795ef01a4) — Paul L. Williams
+- [Our Christ: The Revolt of the Mystical Genius](../../analysis/analysis_changed_261129_0643.md#nov-4eaef22dbbeb) — Constantin Brunner
+- [Out of the Shadows](../../analysis/analysis_weekly_261129_0643.md#nov-ea086055a3c2) — Jay Stratton
+- [Phases: An Intimate Memoir From the Grammy Award-Winning Singer Brandy](../../analysis/analysis_npr_261129_0643.md#nov-c7997da8c6a5) — Brandy
+- [Professional Idiot](../../analysis/analysis_investigate_261129_0643.md#nov-0bdc92df9c35) — Stephen Glover and David Peisner
+- [Protecting the Gift: Keeping Children and Teenagers Safe (and Parents Sane)](../../analysis/analysis_everyonewhy_261129_0643.md#nov-32abe151b98d) — Gavin de Becker
+- [Rule by Secrecy](../../analysis/analysis_espionage_261129_0643.md#nov-7296906c2783) — Jim Marrs
+- [Septuagint](../../analysis/analysis_mindblowing_261129_0643.md#nov-ccef9a4e08b2) — Various ancient Jewish translators and authors
+- [Sing Backwards and Weep](../../analysis/analysis_everyonewhy_261129_0643.md#nov-0356adc52d5d) — Mark Lanegan
+- [Supermajority](../../analysis/analysis_weekly_261129_0643.md#nov-93d329c7b476) — Adam Jentleson
+- [Swan Song: Diana, My Sister](../../analysis/analysis_npr_261129_0643.md#nov-4fc5c5023057) — Charles Spencer
+- [The Answer Is…](../../analysis/analysis_investigate_261129_0643.md#nov-ea9cce0a052d) — Alex Trebek
+- [The Book of Revelation](../../analysis/analysis_mindblowing_261129_0643.md#nov-b14458696c03) — John of Patmos
+- [The Borrowed No](../../analysis/analysis_mindblowing_261129_0643.md#nov-7c7043a3fb97) — Leona Monvelle
+- [The Chalice and the Blade: Our History, Our Future](../../analysis/analysis_changed_261129_0643.md#nov-ca4f2283d474) — Riane Eisler
+- [The Evolution of Fire](../../analysis/analysis_kirkus_261129_0643.md#nov-6ef1781a88ba) — Angela Pelster
+- [The False White Gospel](../../analysis/analysis_changed_261129_0643.md#nov-a7e3829c4f64) — Jim Wallis
+- [The Havana Syndrome](../../analysis/analysis_investigate_261129_0643.md#nov-8d5cbe51064b) — Michael Rey and Oriana Zill de Granados
+- [The Land and Its People](../../analysis/analysis_npr_261129_0643.md#nov-a4fdd7385cd0) — David Sedaris
+- [The Mysterious Case of Rudolf Diesel](../../analysis/analysis_everyone_261129_0643.md#nov-52b85cf2b499) — Douglas Brunt
+- [The Other Side of Change](../../analysis/analysis_investigate_261129_0643.md#nov-ed8dae4b89d4) — Maya Shankar
+- [The Prisoner and the Bomb](../../analysis/analysis_disaster_261129_0643.md#nov-22b4ec5566dc) — Laurens van der Post
+- [The Redeemed Man](../../analysis/analysis_weekly_261129_0643.md#nov-2f8809465e06) — Joel R. Beeke, Richard D. Phillips and Paul M. Smalley
+- [The Soul’s Fuel](../../analysis/analysis_under350_261129_0643.md#nov-6c84915824c2) — Anusha Hansaria
+- [The Stoic Man’s Guide: Daily Strategies for Modern Men](../../analysis/analysis_changed_261129_0643.md#nov-b6edf32add08) — William T. Harrison
+- [The Sword of Christ](../../analysis/analysis_weekly_261129_0643.md#nov-49eae11e909d) — Giles Corey
+- [The Tao Is Silent](../../analysis/analysis_mindblowing_261129_0643.md#nov-02ccebae03a3) — Raymond Smullyan
+- [The Two Saddest Kitchens: A Comics Conversation](../../analysis/analysis_npr_261129_0643.md#nov-7c47659c4b22) — Roz Chast and Jason Adam Katzenstein
+- [The Untethered Soul: The Journey Beyond Yourself](../../analysis/analysis_mindblowing_261129_0643.md#nov-01543859a5b1) — Michael A. Singer
+- [The Unwritten Price](../../analysis/analysis_mindblowing_261129_0643.md#nov-648044c98566) — Leona Monvelle
+- [The War on Heresy: Faith and Power in Medieval Europe](../../analysis/analysis_changed_261129_0643.md#nov-d9d6af280890) — R. I. Moore
+- [The World as Will and Representation](../../analysis/analysis_mindblowing_261129_0643.md#nov-f24253047dbf) — Arthur Schopenhauer
+- [To Know Your Self: The Essential Teachings of Swami Satchidananda](../../analysis/analysis_mindblowing_261129_0643.md#nov-255289e554b2) — Swami Satchidananda
+- [Tough As They Come](../../analysis/analysis_disaster_261129_0643.md#nov-c94f150cfdc7) — Travis Mills and Marcus Brotherton
+- [Tribe: On Homecoming and Belonging](../../analysis/analysis_disaster_261129_0643.md#nov-9f0728071fe7) — Sebastian Junger
+- [Walk: Rediscover the Most Natural Way to Boost Your Health and Longevity – One Step at a Time](../../analysis/analysis_npr_261129_0643.md#nov-6bd0acb6606e) — Courtney Conley and Milica McDowell
+- [We Thought They'D Never Leave](../../analysis/analysis_kirkus_261129_0643.md#nov-c2f9ace8b47f) — Tony Shalhoub & Josie Adams
+- [Weird Scenes Inside the Canyon](../../analysis/analysis_espionage_261129_0643.md#nov-3c37f6cf3a70) — David McGowan
+- [What Happened to You?](../../analysis/analysis_weekly_261129_0643.md#nov-1f1f27f9cf27) — Bruce D. Perry and Oprah Winfrey
+- [Wild at Heart: Discovering the Secret of a Man’s Soul](../../analysis/analysis_changed_261129_0643.md#nov-06ca8fec5391) — John Eldredge
+- [You've Been Pooping All Wrong: How to Make Your Bowel Movements a Joy](../../analysis/analysis_npr_261129_0643.md#nov-d00cc35c24c6) — Trisha Pasricha, MD, MPH
+
+## Excluded (371)
+
+- [1Q84](../../analysis/analysis_mindblowing_261129_0643.md#nov-0eab5385cefc) — Haruki Murakami
+- [A Bad, Bad Place](../../analysis/analysis_hnnotable_261129_0643.md#nov-5cb9e7932c38) — Frances Crawford
+- [A Bend in the River](../../analysis/analysis_mindblowing_261129_0643.md#nov-54903c6f8dbe) — V.S. Naipaul
+- [A Breath of Life](../../analysis/analysis_mindblowing_261129_0643.md#nov-5a8fd1f704ef) — Clarice Lispector
+- [A Dangerous Idea](../../analysis/analysis_investigate_261129_0643.md#nov-9256b80374b1) — Debbie Levy
+- [A Dead White](../../analysis/analysis_kirkus_261129_0643.md#nov-98b29373696c) — Wendy S. Walters
+- [A Deadly Education](../../analysis/analysis_mindblowing_261129_0643.md#nov-57a6dff122cd) — Naomi Novik
+- [A Harvest of Ash and Blood](../../analysis/analysis_mindblowing_261129_0643.md#nov-21b0c8754589) — D. J. Molles
+- [A Little Java, a Few Patterns](../../analysis/analysis_hnprogram_261129_0643.md#nov-03c19dd3991b) — Matthias Felleisen and Daniel P. Friedman
+- [A Place of Greater Safety](../../analysis/analysis_mindblowing_261129_0643.md#nov-43e9aebc5806) — Hilary Mantel
+- [A Prayer for Owen Meany](../../analysis/analysis_mindblowing_261129_0643.md#nov-100fd008fcd0) — John Irving
+- [A Short Stay in Hell](../../analysis/analysis_mindblowing_261129_0643.md#nov-80edba1440f5) — Steven L. Peck
+- [A Table for Fortune](../../analysis/analysis_espionage_261129_0643.md#nov-c5a699f29da2) — William T. Vollmann
+- [A Tale of Two Cities](../../analysis/analysis_mindblowing_261129_0643.md#nov-58ee64702a24) — Charles Dickens
+- [A Town with Half the Lights On](../../analysis/analysis_mindblowing_261129_0643.md#nov-b5da4f0e2dc5) — Page Getz
+- [A Violent Masterpiece](../../analysis/analysis_hnnotable_261129_0643.md#nov-40560767de58) — Jordan Harper
+- [Against the Day](../../analysis/analysis_mindblowing_261129_0643.md#nov-4a64a6c01d20) — Thomas Pynchon
+- [Algorithms](../../analysis/analysis_hnprogram_261129_0643.md#nov-a9ee5e83e9bb) — Sanjoy Dasgupta, Christos H. Papadimitriou and Umesh V. Vazirani
+- [Alhazred](../../analysis/analysis_mindblowing_261129_0643.md#nov-008342fc0e98) — Donald Tyson
+- [All Systems Red](../../analysis/analysis_mindblowing_261129_0643.md#nov-37a39e00ecc4) — Martha Wells
+- [All the Colors of the Dark](../../analysis/analysis_mindblowing_261129_0643.md#nov-8b474eeec266) — Chris Whitaker
+- [Always Coming Home](../../analysis/analysis_mindblowing_261129_0643.md#nov-d9164764f1d7) — Ursula K. Le Guin
+- [American Hagwon](../../analysis/analysis_hnnotable_261129_0643.md#nov-25b0eab3e4e9) — Min Jin Lee
+- [An American Tragedy](../../analysis/analysis_mindblowing_261129_0643.md#nov-95fed30bece5) — Theodore Dreiser
+- [Angel Down](../../analysis/analysis_mindblowing_261129_0643.md#nov-9bbcd177de55) — Daniel Kraus
+- [Angelmaker](../../analysis/analysis_mindblowing_261129_0643.md#nov-09d46f115f72) — Nick Harkaway
+- [Anxiety Is the Dizziness of Freedom](../../analysis/analysis_mindblowing_261129_0643.md#nov-ff57559ed0a8) — Ted Chiang
+- [archy and mehitabel](../../analysis/analysis_mindblowing_261129_0643.md#nov-cb0308366502) — Don Marquis
+- [ARM System Developer's Guide](../../analysis/analysis_hnprogram_261129_0643.md#nov-8a4830c651cc) — Andrew N. Sloss, Dominic Symes and Chris Wright
+- [ARM System-on-Chip Architecture](../../analysis/analysis_hnprogram_261129_0643.md#nov-339541632cc3) — Steve Furber
+- [Art Objects: Essays on Ecstasy and Effrontery](../../analysis/analysis_everyonewhy_261129_0643.md#nov-680466517d00) — Jeanette Winterson
+- [Assembly Language Magic](../../analysis/analysis_hnprogram_261129_0643.md#nov-f5a71ebbbd42) — William H. Murray and Chris H. Pappas
+- [Austerlitz](../../analysis/analysis_mindblowing_261129_0643.md#nov-69bfe2aee443) — W. G. Sebald
+- [Based on a True Story: Not a Memoir](../../analysis/analysis_mindblowing_261129_0643.md#nov-4a098499676c) — Norm Macdonald
+- [BASIC Programming (Atari CX2620 manual)](../../analysis/analysis_hnprogram_261129_0643.md#nov-768ed5141d67) — Atari, Inc.
+- [Beach Music](../../analysis/analysis_mindblowing_261129_0643.md#nov-9b56ccbc1674) — Pat Conroy
+- [Beartown](../../analysis/analysis_mindblowing_261129_0643.md#nov-7ad3d1059cb5) — Fredrik Backman
+- [Beasts of Extraordinary Circumstance](../../analysis/analysis_mindblowing_261129_0643.md#nov-196b1a717ead) — Ruth Emmie Lang
+- [Beat to Quarters](../../analysis/analysis_sailing_261129_0643.md#nov-37d944e1d0b1) — C. S. Forester
+- [Beauty Is a Wound](../../analysis/analysis_mindblowing_261129_0643.md#nov-efd521fb40d5) — Eka Kurniawan
+- [Beautyland](../../analysis/analysis_mindblowing_261129_0643.md#nov-7278c7ae8788) — Marie-Helene Bertino
+- [Beyond the Aquila Rift](../../analysis/analysis_mindblowing_261129_0643.md#nov-44124bf465e6) — Alastair Reynolds
+- [Big History: The Big Bang, Life on Earth, and the Rise of Humanity (course guidebook)](../../analysis/analysis_everyone_261129_0643.md#nov-69eb48630181) — David Christian
+- [Black Bag](../../analysis/analysis_economist_261129_0643.md#nov-a011390b92fc) — Luke Kennard
+- [Black Beauty](../../analysis/analysis_mindblowing_261129_0643.md#nov-6d1124cfddda) — Anna Sewell
+- [Blinding](../../analysis/analysis_mindblowing_261129_0643.md#nov-8235a7ecb1ec) — Mircea Cărtărescu
+- [Blood Over Bright Haven](../../analysis/analysis_mindblowing_261129_0643.md#nov-185ac31be9b6) — M. L. Wang
+- [Blood’s a Rover](../../analysis/analysis_espionage_261129_0643.md#nov-86351e7a839b) — James Ellroy
+- [Blue Fox: Arm Assembly Internals and Reverse Engineering](../../analysis/analysis_hnprogram_261129_0643.md#nov-73c59b008b2a) — Maria Markstedter
+- [Borders: Meeting Our Neighbors Around the World](../../analysis/analysis_npr_261129_0643.md#nov-14106c37f931) — Gudol, illustrated by Haerang
+- [Bring Up the Bodies](../../analysis/analysis_mindblowing_261129_0643.md#nov-be6d900056aa) — Hilary Mantel
+- [Brother Fish](../../analysis/analysis_mindblowing_261129_0643.md#nov-c3a789eeb491) — Bryce Courtenay
+- [By Night in Chile](../../analysis/analysis_mindblowing_261129_0643.md#nov-48b6328352c5) — Roberto Bolaño
+- [Canon](../../analysis/analysis_hnnotable_261129_0643.md#nov-8c1b6a6ec132) — Paige Lewis
+- [Cello’s Gate](../../analysis/analysis_mindblowing_261129_0643.md#nov-2dd79d5c049c) — Maurice Africh
+- [Centroeuropa](../../analysis/analysis_hnnotable_261129_0643.md#nov-2c722ca1c4ea) — Vicente Luis Mora
+- [Chernobyl, Life, and Other Disasters](../../analysis/analysis_npr_261129_0643.md#nov-a2ecae02ba2c) — Yevgenia Nayberg
+- [Children of God](../../analysis/analysis_mindblowing_261129_0643.md#nov-5a71c0096595) — Mary Doria Russell
+- [Classic Game Programming on the NES](../../analysis/analysis_hnprogram_261129_0643.md#nov-490b553d1072) — Tony Cruise
+- [Cloud Cuckoo Land](../../analysis/analysis_mindblowing_261129_0643.md#nov-d28e31bf2459) — Anthony Doerr
+- [Code Optimization: Effective Memory Usage](../../analysis/analysis_hnprogram_261129_0643.md#nov-e54139f2282f) — Kris Kaspersky
+- [Computer Organization and Design](../../analysis/analysis_hnprogram_261129_0643.md#nov-4e380c282a8a) — David A. Patterson and John L. Hennessy
+- [Computer System Design: System-on-Chip](../../analysis/analysis_hnprogram_261129_0643.md#nov-c44d2c1b24e0) — Michael J. Flynn and Wayne Luk
+- [Contrapposto](../../analysis/analysis_economist_261129_0643.md#nov-2419421fb340) — Dave Eggers
+- [Cool Machine](../../analysis/analysis_hnnotable_261129_0643.md#nov-fc3e018fd455) — Colson Whitehead
+- [Crossing the Wine-Dark Sea](../../analysis/analysis_hnnotable_261129_0643.md#nov-5a9336ca98ec) — Emily Wilson
+- [Crossing to Safety](../../analysis/analysis_weekly_261129_0643.md#nov-b1e0fc226527) — Wallace Stegner
+- [Crow Lake](../../analysis/analysis_mindblowing_261129_0643.md#nov-19a34fe539b4) — Mary Lawson
+- [Cry to Heaven](../../analysis/analysis_mindblowing_261129_0643.md#nov-08aec6e12901) — Anne Rice
+- [Crystallizing Public Opinion](../../analysis/analysis_everyone_261129_0643.md#nov-017f7321ef0d) — Edward Bernays
+- [Daisy Miller](../../analysis/analysis_everyonewhy_261129_0643.md#nov-45daa752f08e) — Henry James
+- [Damascus Station](../../analysis/analysis_espionage_261129_0643.md#nov-c9baf9f28ca3) — David McCloskey
+- [Data Structures and Algorithms](../../analysis/analysis_hnprogram_261129_0643.md#nov-9de283ce8077) — Alfred V. Aho, John E. Hopcroft and Jeffrey D. Ullman
+- [David Copperfield](../../analysis/analysis_mindblowing_261129_0643.md#nov-87b3c9c777cd) — Charles Dickens
+- [Death in the Jungle](../../analysis/analysis_investigate_261129_0643.md#nov-f7902af9f3d6) — Candace Fleming
+- [Defending Jacob](../../analysis/analysis_mindblowing_261129_0643.md#nov-f25879d44903) — William Landay
+- [Disgrace](../../analysis/analysis_mindblowing_261129_0643.md#nov-6100b0a08683) — J. M. Coetzee
+- [Divergent series](../../analysis/analysis_mindblowing_261129_0643.md#nov-f8cb115f7df7) — Veronica Roth
+- [Domain](../../analysis/analysis_mindblowing_261129_0643.md#nov-2e37c695520e) — James Herbert
+- [Doomsday Book](../../analysis/analysis_mindblowing_261129_0643.md#nov-fc04361f2718) — Connie Willis
+- [Drive Your Plow Over the Bones of the Dead](../../analysis/analysis_mindblowing_261129_0643.md#nov-dfa01cac88e6) — Olga Tokarczuk
+- [Drop City](../../analysis/analysis_mindblowing_261129_0643.md#nov-2539d66d31bc) — T. C. Boyle
+- [Earth 7](../../analysis/analysis_hnnotable_261129_0643.md#nov-ed8c9513c9d2) — Deb Olin Unferth
+- [Effingers](../../analysis/analysis_hnnotable_261129_0643.md#nov-75066b7a3b64) — Gabriele Tergit
+- [El infierno](../../analysis/analysis_espionage_261129_0643.md#nov-c50c81c08aa6) — Carlos Martínez Moreno
+- [Embassytown](../../analysis/analysis_mindblowing_261129_0643.md#nov-d7e942b21f08) — China Miéville
+- [Enormity](../../analysis/analysis_mindblowing_261129_0643.md#nov-4865a1cef93f) — Nick Milligan
+- [Etna](../../analysis/analysis_hnnotable_261129_0643.md#nov-ff78b4c661e3) — Paul Yoon
+- [Europe Central](../../analysis/analysis_mindblowing_261129_0643.md#nov-300ed4204cd9) — William T. Vollmann
+- [Exercises in Programming Style](../../analysis/analysis_hnprogram_261129_0643.md#nov-2623225a99fe) — Cristina Videira Lopes
+- [Exit Party](../../analysis/analysis_economist_261129_0643.md#nov-c0f7d0e6c77e) — Emily St. John Mandel
+- [Extracurricular](../../analysis/analysis_hnnotable_261129_0643.md#nov-057d97fae9c4) — Rachel Lynn Solomon
+- [Field Notes from an Extinction](../../analysis/analysis_hnnotable_261129_0643.md#nov-4b5d26557afb) — Eoghan Walls
+- [Flashlight](../../analysis/analysis_mindblowing_261129_0643.md#nov-ed120283ae9f) — Susan Choi
+- [Fonda on Film: The Political Movies of Jane Fonda](../../analysis/analysis_npr_261129_0643.md#nov-fae44e48b6a8) — Nelson Pressley
+- [Foundations of Multithreaded, Parallel, and Distributed Programming](../../analysis/analysis_hnprogram_261129_0643.md#nov-e97fb88d24bf) — Gregory R. Andrews
+- [Fractals, Visualization, and J](../../analysis/analysis_hnprogram_261129_0643.md#nov-a1611da9f47a) — Clifford A. Reiter
+- [Frog and Toad Are Friends](../../analysis/analysis_everyone_261129_0643.md#nov-a765f255bda5) — Arnold Lobel
+- [From Here to Eternity](../../analysis/analysis_mindblowing_261129_0643.md#nov-97a42da850ba) — James Jones
+- [Functional Design and Architecture](../../analysis/analysis_hnprogram_261129_0643.md#nov-5b6632fdd68c) — Alexander Granin
+- [Functional Programming in Scala](../../analysis/analysis_hnprogram_261129_0643.md#nov-1083db3e2896) — Paul Chiusano and Rúnar Bjarnason
+- [Geek Love](../../analysis/analysis_mindblowing_261129_0643.md#nov-0c35dd44fbc2) — Katherine Dunn
+- [Ghostwritten](../../analysis/analysis_mindblowing_261129_0643.md#nov-6e8b7cbd3b61) — David Mitchell
+- [Gnomon](../../analysis/analysis_mindblowing_261129_0643.md#nov-d0a92fb853e3) — Nick Harkaway
+- [Go Ask Alice](../../analysis/analysis_investigate_261129_0643.md#nov-424ec4de31b2) — Beatrice Sparks
+- [God's Debris](../../analysis/analysis_mindblowing_261129_0643.md#nov-9e5a349bc9f2) — Scott Adams
+- [God’s Fool](../../analysis/analysis_mindblowing_261129_0643.md#nov-9390719c8035) — Mark Slouka
+- [Going Solo](../../analysis/analysis_mindblowing_261129_0643.md#nov-34c8d06d4c41) — Roald Dahl
+- [Good People](../../analysis/analysis_hnnotable_261129_0643.md#nov-84c9adf9753d) — Patmeena Sabit
+- [Goshawk Squadron](../../analysis/analysis_mindblowing_261129_0643.md#nov-8cf08f6e569a) — Derek Robinson
+- [Griffin & Sabine](../../analysis/analysis_mindblowing_261129_0643.md#nov-137d67087819) — Nick Bantock
+- [Harlot’s Ghost](../../analysis/analysis_espionage_261129_0643.md#nov-aa31375afccf) — Norman Mailer
+- [Heather](../../analysis/analysis_hnnotable_261129_0643.md#nov-39606acdea5c) — Caitlin Mullen
+- [Heavy Wizardry 101](../../analysis/analysis_hnprogram_261129_0643.md#nov-753c984e631d) — David Martínez Oliveira
+- [Hell Is the Absence of God](../../analysis/analysis_mindblowing_261129_0643.md#nov-52539a8ee028) — Ted Chiang
+- [Hex](../../analysis/analysis_mindblowing_261129_0643.md#nov-1480910d2bec) — Thomas Olde Heuvelt
+- [High-Rise](../../analysis/analysis_mindblowing_261129_0643.md#nov-d8ad79e323e5) — J. G. Ballard
+- [Higher-Order Perl](../../analysis/analysis_hnprogram_261129_0643.md#nov-d37887a9c1c1) — Mark Jason Dominus
+- [Horatio Hornblower](../../analysis/analysis_sailing_261129_0643.md#nov-3d61e0db2b2f) — C. S. Forester
+- [How Black Music Took Over the World](../../analysis/analysis_npr_261129_0643.md#nov-3bbfd6ed3b6b) — Melvin Gibbs
+- [How It Feels to Be Alive](../../analysis/analysis_mindblowing_261129_0643.md#nov-00e02c04bc94) — Megan O’Grady
+- [How to Write Parallel Programs](../../analysis/analysis_hnprogram_261129_0643.md#nov-e86f0b98cda8) — Nicholas Carriero and David Gelernter
+- [Hunting by Stars](../../analysis/analysis_mindblowing_261129_0643.md#nov-d5e4e088a946) — Cherie Dimaline
+- [I Know This Much Is True](../../analysis/analysis_mindblowing_261129_0643.md#nov-169d6967d80d) — Wally Lamb
+- [In Search of Lost Time](../../analysis/analysis_mindblowing_261129_0643.md#nov-decda5b1ba40) — Marcel Proust
+- [Ishi, Last of His Tribe](../../analysis/analysis_mindblowing_261129_0643.md#nov-ded664761c6b) — Theodora Kroeber
+- [It Will Come Back to You](../../analysis/analysis_hnnotable_261129_0643.md#nov-701cd441a44d) — Sigrid Nunez
+- [It’s Beginning to Look a Lot Like Murder](../../analysis/analysis_weekly_261129_0643.md#nov-cc0d9e0cbf8a) — Ally Carter
+- [Jacob's Room](../../analysis/analysis_mindblowing_261129_0643.md#nov-a30d2bd3cae7) — Virginia Woolf
+- [Jitterbug Perfume](../../analysis/analysis_mindblowing_261129_0643.md#nov-8299e9f4de7e) — Tom Robbins
+- [John of John](../../analysis/analysis_hnnotable_261129_0643.md#nov-3d63ac4d109a) — Douglas Stuart
+- [Joseph and His Brothers](../../analysis/analysis_mindblowing_261129_0643.md#nov-b4220621605c) — Thomas Mann
+- [Journey to the End of the Night](../../analysis/analysis_mindblowing_261129_0643.md#nov-c0803ad8814e) — Louis-Ferdinand Céline
+- [Just a Highland Fling](../../analysis/analysis_hnnotable_261129_0643.md#nov-5a6585066808) — Naina Kumar
+- [Kafka on the Shore](../../analysis/analysis_mindblowing_261129_0643.md#nov-1f8c17c125bc) — Haruki Murakami
+- [Kane and Abel](../../analysis/analysis_mindblowing_261129_0643.md#nov-9f96e56d8ebb) — Jeffrey Archer
+- [Killing Commendatore](../../analysis/analysis_mindblowing_261129_0643.md#nov-bc2cab7e0607) — Haruki Murakami
+- [Killing Spree](../../analysis/analysis_hnnotable_261129_0643.md#nov-5ae40f42f80c) — Jorie Graham
+- [Kin](../../analysis/analysis_hnnotable_261129_0643.md#nov-e2514142aff7) — Tayari Jones
+- [La horde du contrevent](../../analysis/analysis_mindblowing_261129_0643.md#nov-86290896282a) — Alain Damasio
+- [Lair](../../analysis/analysis_mindblowing_261129_0643.md#nov-ec07457e4f31) — James Herbert
+- [Last of the Breed](../../analysis/analysis_dense_261129_0643.md#nov-ca92fafb331a) — Louis L’Amour
+- [Latency](../../analysis/analysis_hnprogram_261129_0643.md#nov-0727074b1390) — Pekka Enberg
+- [Lázár](../../analysis/analysis_hnnotable_261129_0643.md#nov-45ba07e102ca) — Nelio Biedermann
+- [Leaphorn and Chee series](../../analysis/analysis_mindblowing_261129_0643.md#nov-a2e835ccf206) — Tony Hillerman and Anne Hillerman
+- [Learning the vi Editor](../../analysis/analysis_hnprogram_261129_0643.md#nov-799a387a4e47) — Linda Lamb
+- [Let Over Lambda](../../analysis/analysis_hnprogram_261129_0643.md#nov-66fd9011673c) — Doug Hoyte
+- [Lilith’s Brood (Xenogenesis trilogy)](../../analysis/analysis_mindblowing_261129_0643.md#nov-5672a1b6c1fb) — Octavia E. Butler
+- [Little, Big](../../analysis/analysis_mindblowing_261129_0643.md#nov-f5f6acc5187c) — John Crowley
+- [Lost Lambs](../../analysis/analysis_hnnotable_261129_0643.md#nov-dd4310025829) — Madeline Cash
+- [Love in the Time of Cholera](../../analysis/analysis_mindblowing_261129_0643.md#nov-2b1d5acc0f33) — Gabriel García Márquez
+- [Love Me to Death](../../analysis/analysis_weekly_261129_0643.md#nov-f075118ffa5c) — Allison Brennan
+- [Malice](../../analysis/analysis_mindblowing_261129_0643.md#nov-c7c4b3d2b921) — Keigo Higashino
+- [Man in the Holocene](../../analysis/analysis_mindblowing_261129_0643.md#nov-9ce05e2a7f97) — Max Frisch
+- [Manual of Clinical Microbiology](../../analysis/analysis_changed_261129_0643.md#nov-d8a75366288d) — American Society for Microbiology, various editors
+- [Mason & Dixon](../../analysis/analysis_mindblowing_261129_0643.md#nov-319fbbd75bee) — Thomas Pynchon
+- [Max Havelaar](../../analysis/analysis_mindblowing_261129_0643.md#nov-b707a4a6b8c0) — Multatuli
+- [May We Feed the King](../../analysis/analysis_hnnotable_261129_0643.md#nov-cc83a148aedc) — Rebecca Perry
+- [Men Against the Sea](../../analysis/analysis_sailing_261129_0643.md#nov-4185a1d908f1) — Charles Nordhoff and James Norman Hall
+- [Mirror Mirror](../../analysis/analysis_mindblowing_261129_0643.md#nov-078789f717b1) — Gregory Maguire
+- [Mitch Rapp series](../../analysis/analysis_espionage_261129_0643.md#nov-ec0066fd0172) — Vince Flynn
+- [Mona’s Eyes](../../analysis/analysis_mindblowing_261129_0643.md#nov-34510a5918a3) — Thomas Schlesser
+- [Monstrous Regiment](../../analysis/analysis_mindblowing_261129_0643.md#nov-15f3ecf3f919) — Terry Pratchett
+- [Mr. Vertigo](../../analysis/analysis_mindblowing_261129_0643.md#nov-6f83a960738f) — Paul Auster
+- [Muévelo: The Enduring Legacy of Latin Music Across Borders](../../analysis/analysis_npr_261129_0643.md#nov-8eb77ba84ce4) — Verónica Bayetti Flores and Miriam Zoila Pérez
+- [Music Against the Night](../../analysis/analysis_hnnotable_261129_0643.md#nov-c94ef229e54f) — Yiyun Li
+- [Naked Lunch](../../analysis/analysis_mindblowing_261129_0643.md#nov-9a91a015b8f4) — William S. Burroughs
+- [Narcissus and Goldmund](../../analysis/analysis_mindblowing_261129_0643.md#nov-2770fdfcf128) — Hermann Hesse
+- [Nectar in a Sieve](../../analysis/analysis_mindblowing_261129_0643.md#nov-f4fcb3731eff) — Kamala Markandaya
+- [Nostromo](../../analysis/analysis_mindblowing_261129_0643.md#nov-3e212d2cda5e) — Joseph Conrad
+- [Of Human Bondage](../../analysis/analysis_mindblowing_261129_0643.md#nov-fee7b247bab3) — W. Somerset Maugham
+- [Off the Reservation](../../analysis/analysis_hnnotable_261129_0643.md#nov-93ffe245d7dc) — Stephen Graham Jones
+- [Ohio](../../analysis/analysis_mindblowing_261129_0643.md#nov-f5b1d6fe6d95) — Stephen Markley
+- [On Morrison](../../analysis/analysis_hnnotable_261129_0643.md#nov-4a1741a58f2d) — Namwali Serpell
+- [On the Beach](../../analysis/analysis_mindblowing_261129_0643.md#nov-19777339fe20) — Nevil Shute
+- [Open Throat](../../analysis/analysis_mindblowing_261129_0643.md#nov-0f4f89a0ae73) — Henry Hoke
+- [Orlando](../../analysis/analysis_mindblowing_261129_0643.md#nov-9e807213f674) — Virginia Woolf
+- [Oxford English Dictionary](../../analysis/analysis_mindblowing_261129_0643.md#nov-4d259243bb5a) — Oxford University Press
+- [Partita](../../analysis/analysis_hnnotable_261129_0643.md#nov-27816a856619) — Barbara Kingsolver
+- [Partitions (Kitne Pakistan)](../../analysis/analysis_dense_261129_0643.md#nov-e508d57deca4) — Kamleshwar
+- [Passengers](../../analysis/analysis_hnnotable_261129_0643.md#nov-cf977161c0b2) — Alexander Maksik
+- [Patriotic Gore](../../analysis/analysis_weekly_261129_0643.md#nov-cbb80380c3d5) — Edmund Wilson
+- [Peace Like a River](../../analysis/analysis_mindblowing_261129_0643.md#nov-f48860b6cb91) — Leif Enger
+- [People of the Book](../../analysis/analysis_weekly_261129_0643.md#nov-3052685fa0bf) — Geraldine Brooks
+- [Perelandra](../../analysis/analysis_mindblowing_261129_0643.md#nov-9e1dc48d0c31) — C. S. Lewis
+- [Perfume: The Story of a Murderer](../../analysis/analysis_mindblowing_261129_0643.md#nov-b749bdcea3b4) — Patrick Süskind
+- [Programmer's Guide to the EGA, VGA, and Super VGA Cards](../../analysis/analysis_hnprogram_261129_0643.md#nov-4ff254eab12a) — Richard F. Ferraro
+- [Prophet Song](../../analysis/analysis_mindblowing_261129_0643.md#nov-2be9a08d6685) — Paul Lynch
+- [Race and Ethnicity: An Anthropological Focus on the United States and the World](../../analysis/analysis_changed_261129_0643.md#nov-ff5899f51d2d) — Raymond Scupin
+- [Range](../../analysis/analysis_hnnotable_261129_0643.md#nov-3912dc96734e) — Dorthe Nors
+- [Rebecca](../../analysis/analysis_mindblowing_261129_0643.md#nov-c7331764adac) — Daphne du Maurier
+- [Replay](../../analysis/analysis_mindblowing_261129_0643.md#nov-9432eeb17ad4) — Ken Grimwood
+- [Revelation Space](../../analysis/analysis_mindblowing_261129_0643.md#nov-03bbedf9e91a) — Alastair Reynolds
+- [Riders of the Purple Sage](../../analysis/analysis_mindblowing_261129_0643.md#nov-dc36249c7c2a) — Zane Grey
+- [Scientific Forth](../../analysis/analysis_hnprogram_261129_0643.md#nov-98be6d8e0f27) — Julian V. Noble
+- [Scream with Me](../../analysis/analysis_investigate_261129_0643.md#nov-f6d6e0fcf17c) — Eleanor Johnson
+- [Secret Colors: A Gentle Introduction to Cryptography](../../analysis/analysis_hnprogram_261129_0643.md#nov-7faef58a6ed0) — Martin Kleppmann and Mitch Seymour
+- [See MIPS Run](../../analysis/analysis_hnprogram_261129_0643.md#nov-ae9936f29424) — Dominic Sweetman
+- [Shadow & Claw](../../analysis/analysis_mindblowing_261129_0643.md#nov-b75b383ac552) — Gene Wolfe
+- [Shuggie Bain](../../analysis/analysis_mindblowing_261129_0643.md#nov-eaca0290b56a) — Douglas Stuart
+- [Sketches of the Criminal World: Further Kolyma Stories](../../analysis/analysis_everyone_261129_0643.md#nov-1a3ca41ef076) — Varlam Shalamov
+- [Small Things Like These](../../analysis/analysis_mindblowing_261129_0643.md#nov-4b5cac7a6be4) — Claire Keegan
+- [Software Design for Flexibility](../../analysis/analysis_hnprogram_261129_0643.md#nov-3d74bc801851) — Chris Hanson and Gerald Jay Sussman
+- [Sophie’s Choice](../../analysis/analysis_mindblowing_261129_0643.md#nov-9de0ac4c43cb) — William Styron
+- [SPARC Architecture, Assembly Language Programming, and C](../../analysis/analysis_hnprogram_261129_0643.md#nov-a12fabc6a37e) — Richard P. Paul
+- [Sprawl trilogy](../../analysis/analysis_mindblowing_261129_0643.md#nov-bca8a48f8d3d) — William Gibson
+- [Stalingrad](../../analysis/analysis_mindblowing_261129_0643.md#nov-da309a0b1ad1) — Vasily Grossman
+- [Star Shipped](../../analysis/analysis_hnnotable_261129_0643.md#nov-fd8c88951ec5) — Cat Sebastian
+- [Starfish](../../analysis/analysis_mindblowing_261129_0643.md#nov-81290832ddd4) — Peter Watts
+- [Stations](../../analysis/analysis_hnnotable_261129_0643.md#nov-f7624d75f473) — Louise Kennedy
+- [Stealing Saint Nick: A Legendary Corpse, a Notorious Theft, and the Stories that Shape the World](../../analysis/analysis_npr_261129_0643.md#nov-a34d63d068b1) — M.T. Anderson
+- [Story of the Eye](../../analysis/analysis_mindblowing_261129_0643.md#nov-81576a39a3cd) — Georges Bataille
+- [Sublimation](../../analysis/analysis_hnnotable_261129_0643.md#nov-44ac957bc479) — Isabel J. Kim
+- [Swan Song](../../analysis/analysis_mindblowing_261129_0643.md#nov-4b4eda243aab) — Robert McCammon
+- [Swann’s Way](../../analysis/analysis_mindblowing_261129_0643.md#nov-bc3c4e18e4f1) — Marcel Proust
+- [Sweet Thursday](../../analysis/analysis_weekly_261129_0643.md#nov-ba1df1aebeeb) — John Steinbeck
+- [Swirl & Vortex](../../analysis/analysis_hnnotable_261129_0643.md#nov-81a90ee7dd67) — Larry Levis
+- [Switzy](../../analysis/analysis_hnnotable_261129_0643.md#nov-89b28c48bfdb) — Emma Cline
+- [Sword & Citadel](../../analysis/analysis_mindblowing_261129_0643.md#nov-9021a4087a30) — Gene Wolfe
+- [System Software: An Introduction to Systems Programming](../../analysis/analysis_hnprogram_261129_0643.md#nov-7d689133738d) — Leland L. Beck
+- [Systems Programming](../../analysis/analysis_hnprogram_261129_0643.md#nov-26541858854e) — John J. Donovan
+- [Taipei Story](../../analysis/analysis_hnnotable_261129_0643.md#nov-85c113697986) — R.F. Kuang
+- [Tandia](../../analysis/analysis_mindblowing_261129_0643.md#nov-518169b6cd47) — Bryce Courtenay
+- [Tehanu](../../analysis/analysis_mindblowing_261129_0643.md#nov-d8772fb17137) — Ursula K. Le Guin
+- [Telegraph Avenue](../../analysis/analysis_mindblowing_261129_0643.md#nov-83ba25c5fd9b) — Michael Chabon
+- [Tender Is the Flesh](../../analysis/analysis_mindblowing_261129_0643.md#nov-17862047ed9e) — Agustina Bazterrica
+- [Terms of Endearment](../../analysis/analysis_mindblowing_261129_0643.md#nov-f10f9291e256) — Larry McMurtry
+- [The 13 Clocks](../../analysis/analysis_mindblowing_261129_0643.md#nov-0d4112f2ccc9) — James Thurber
+- [The Abominable](../../analysis/analysis_mindblowing_261129_0643.md#nov-7b52f870ec71) — Dan Simmons
+- [The Acts of Caine](../../analysis/analysis_mindblowing_261129_0643.md#nov-b8772d2bfbb8) — Matthew Woodring Stover
+- [The Afghan](../../analysis/analysis_espionage_261129_0643.md#nov-1ade686b2e95) — Frederick Forsyth
+- [The Alice Network](../../analysis/analysis_espionage_261129_0643.md#nov-cfff15c0e7bc) — Kate Quinn
+- [The Ants](../../analysis/analysis_micro_261129_0643.md#nov-00a2bb219c67) — Bert Hölldobler and Edward O. Wilson
+- [The Art of Biblical Narrative](../../analysis/analysis_civilization_261129_0643.md#nov-2a58f6ffbdf0) — Robert Alter
+- [The Art of Trader Joe’s: Discovering the Hidden Art Gems of America’s Favorite Grocery Store](../../analysis/analysis_dense_261129_0643.md#nov-98e2fbd54055) — Julie Averbach
+- [The Aspect-Emperor](../../analysis/analysis_mindblowing_261129_0643.md#nov-8387f72b660d) — R. Scott Bakker
+- [The Best American Short Stories (series)](../../analysis/analysis_dense_261129_0643.md#nov-bee28b5a8a27) — Various authors and editors, series founded by Edward J. O’Brien
+- [The Best American Short Stories 1994](../../analysis/analysis_dense_261129_0643.md#nov-01dad078dfd1) — Tobias Wolff and Katrina Kenison (editors)
+- [The Blue Book of Nebo](../../analysis/analysis_mindblowing_261129_0643.md#nov-3de64ac0e83c) — Manon Steffan Ros
+- [The Bone People](../../analysis/analysis_mindblowing_261129_0643.md#nov-ebd2202748aa) — Keri Hulme
+- [The Border Trilogy](../../analysis/analysis_mindblowing_261129_0643.md#nov-747ade8cb4f8) — Cormac McCarthy
+- [The Bostonians](../../analysis/analysis_everyonewhy_261129_0643.md#nov-9849217cb57c) — Henry James
+- [The Bounty Trilogy](../../analysis/analysis_sailing_261129_0643.md#nov-91102bc0d0dc) — Charles Nordhoff and James Norman Hall
+- [The Brothers K](../../analysis/analysis_mindblowing_261129_0643.md#nov-41eac7d6b030) — David James Duncan
+- [The Calamities](../../analysis/analysis_mindblowing_261129_0643.md#nov-d87be74bb282) — Chuck Wendig
+- [The Calamity Club](../../analysis/analysis_hnnotable_261129_0643.md#nov-06625764d3f8) — Kathryn Stockett
+- [The Cambridge Encyclopedia of Language](../../analysis/analysis_everyone_261129_0643.md#nov-96a062927237) — David Crystal
+- [The Chalk Man](../../analysis/analysis_mindblowing_261129_0643.md#nov-0e1216ef469f) — C.J. Tudor
+- [The Chaser](../../analysis/analysis_mindblowing_261129_0643.md#nov-088b6a0ad78c) — John Collier
+- [The City and Its Uncertain Walls](../../analysis/analysis_mindblowing_261129_0643.md#nov-d926cd794057) — Haruki Murakami
+- [The Coffee Trader](../../analysis/analysis_micro_261129_0643.md#nov-331f5d83f2e9) — David Liss
+- [The Complex](../../analysis/analysis_hnnotable_261129_0643.md#nov-fd46d73214c1) — Karan Mahajan
+- [The Crying of Lot 49](../../analysis/analysis_mindblowing_261129_0643.md#nov-ed1e3c2bb5b4) — Thomas Pynchon
+- [The Day of the Jackal](../../analysis/analysis_espionage_261129_0643.md#nov-9e1eb9922196) — Frederick Forsyth
+- [The Day of the Owl](../../analysis/analysis_weekly_261129_0643.md#nov-2c52f8740be2) — Leonardo Sciascia
+- [The Deluge](../../analysis/analysis_mindblowing_261129_0643.md#nov-e8166df15c1e) — Stephen Markley
+- [The Design and Implementation of the 4.4BSD Operating System](../../analysis/analysis_hnprogram_261129_0643.md#nov-1129922ad047) — Marshall Kirk McKusick, Keith Bostic, Michael J. Karels and John S. Quarterman
+- [The Disappearers](../../analysis/analysis_hnnotable_261129_0643.md#nov-a3308717b262) — Marlon James
+- [The End of Everything](../../analysis/analysis_hnnotable_261129_0643.md#nov-7b0b214f85b7) — M. John Harrison
+- [The Fifth to Die](../../analysis/analysis_weekly_261129_0643.md#nov-8767154fd7df) — J. D. Barker
+- [The Fireman](../../analysis/analysis_changed_261129_0643.md#nov-5488ce6021df) — Joe Hill
+- [The Forest and the Flame](../../analysis/analysis_mindblowing_261129_0643.md#nov-9d499e705091) — S. C. Wolf
+- [The God of Small Things](../../analysis/analysis_mindblowing_261129_0643.md#nov-13127046b95e) — Arundhati Roy
+- [The Gone-Away World](../../analysis/analysis_mindblowing_261129_0643.md#nov-e47a1acc90f4) — Nick Harkaway
+- [The Haskell School of Expression](../../analysis/analysis_hnprogram_261129_0643.md#nov-393f424aeb13) — Paul Hudak
+- [The Haskell School of Music](../../analysis/analysis_hnprogram_261129_0643.md#nov-8bab983d786f) — Paul Hudak and Donya Quick
+- [The Haunted Mesa](../../analysis/analysis_dense_261129_0643.md#nov-37288b1268dc) — Louis L’Amour
+- [The Heroes](../../analysis/analysis_mindblowing_261129_0643.md#nov-c5e142fc32be) — Joe Abercrombie
+- [The Hill](../../analysis/analysis_hnnotable_261129_0643.md#nov-5800b5e1b388) — Harriet Clark
+- [The History of Love](../../analysis/analysis_mindblowing_261129_0643.md#nov-85e97aec22f5) — Nicole Krauss
+- [The House of the Spirits](../../analysis/analysis_mindblowing_261129_0643.md#nov-1f0069c4d4c8) — Isabel Allende
+- [The Hunchback of Notre-Dame](../../analysis/analysis_mindblowing_261129_0643.md#nov-0a18058b7f45) — Victor Hugo
+- [The Indispensable PC Hardware Book](../../analysis/analysis_hnprogram_261129_0643.md#nov-daa826a3decb) — Hans-Peter Messmer
+- [The Invention of Morel](../../analysis/analysis_mindblowing_261129_0643.md#nov-eb7f58b31ebd) — Adolfo Bioy Casares
+- [The Invisible Life of Addie LaRue](../../analysis/analysis_mindblowing_261129_0643.md#nov-51cd8e685bb2) — V.E. Schwab
+- [The Island of Doctor Moreau](../../analysis/analysis_mindblowing_261129_0643.md#nov-45656e965683) — H. G. Wells
+- [The Jungle](../../analysis/analysis_mindblowing_261129_0643.md#nov-47c7a67ff2c3) — Upton Sinclair
+- [The Keeper](../../analysis/analysis_hnnotable_261129_0643.md#nov-98e078772396) — Tana French
+- [The King Must Die](../../analysis/analysis_mindblowing_261129_0643.md#nov-30a640886c63) — Mary Renault
+- [The Last Magician](../../analysis/analysis_mindblowing_261129_0643.md#nov-f8cb6541a0de) — Lisa Maxwell
+- [The Last Unicorn](../../analysis/analysis_mindblowing_261129_0643.md#nov-b466c7904945) — Peter S. Beagle
+- [The Lathe of Heaven](../../analysis/analysis_mindblowing_261129_0643.md#nov-e7635f01cc2f) — Ursula K. Le Guin
+- [The Library of Babel](../../analysis/analysis_hnprogram_261129_0643.md#nov-55cf053bba05) — Jorge Luis Borges
+- [The Life and Opinions of Tristram Shandy, Gentleman](../../analysis/analysis_mindblowing_261129_0643.md#nov-60a778c49d08) — Laurence Sterne
+- [The Little Friend](../../analysis/analysis_mindblowing_261129_0643.md#nov-ada99d15c4fb) — Donna Tartt
+- [The Little Learner](../../analysis/analysis_hnprogram_261129_0643.md#nov-cacd82250150) — Daniel P. Friedman and Anurag Mendhekar
+- [The Little MLer](../../analysis/analysis_hnprogram_261129_0643.md#nov-db4f75906863) — Matthias Felleisen and Daniel P. Friedman
+- [The Little Prover](../../analysis/analysis_hnprogram_261129_0643.md#nov-31df77efe084) — Daniel P. Friedman and Carl Eastlund
+- [The Little Typer](../../analysis/analysis_hnprogram_261129_0643.md#nov-63d1b1f7eb7d) — Daniel P. Friedman and David Thrane Christiansen
+- [The Lovely Bones](../../analysis/analysis_mindblowing_261129_0643.md#nov-943c2e46ddcd) — Alice Sebold
+- [The Maltese Version](../../analysis/analysis_hnnotable_261129_0643.md#nov-a369f6f24000) — Katy Simpson Smith
+- [The Man Who Was Thursday](../../analysis/analysis_espionage_261129_0643.md#nov-dee9cad58597) — G. K. Chesterton
+- [The Marrow Thieves](../../analysis/analysis_mindblowing_261129_0643.md#nov-eccf62cfbecf) — Cherie Dimaline
+- [The Maze Runner series](../../analysis/analysis_mindblowing_261129_0643.md#nov-9d69b5ed3246) — James Dashner
+- [The Memory Police](../../analysis/analysis_weekly_261129_0643.md#nov-6c22f5ae353e) — Yōko Ogawa
+- [The Merchant and the Alchemist's Gate](../../analysis/analysis_mindblowing_261129_0643.md#nov-a1cd8120ff6c) — Ted Chiang
+- [The Mirror and the Light](../../analysis/analysis_mindblowing_261129_0643.md#nov-8c6aa37e1093) — Hilary Mantel
+- [The Mosquito Coast](../../analysis/analysis_mindblowing_261129_0643.md#nov-5af2a48bb782) — Paul Theroux
+- [The Nature of Code](../../analysis/analysis_hnprogram_261129_0643.md#nov-ab251a2ef4fd) — Daniel Shiffman
+- [The Nature of Computation](../../analysis/analysis_hnprogram_261129_0643.md#nov-cb8dc728d5bb) — Cristopher Moore and Stephan Mertens
+- [The Night Circus](../../analysis/analysis_mindblowing_261129_0643.md#nov-b0799795721f) — Erin Morgenstern
+- [The Notebook Trilogy](../../analysis/analysis_mindblowing_261129_0643.md#nov-9a63e47e88c8) — Ágota Kristóf
+- [The Novel](../../analysis/analysis_mindblowing_261129_0643.md#nov-f2dbd07e436b) — James A. Michener
+- [The Occidental Book of the Dead](../../analysis/analysis_hnnotable_261129_0643.md#nov-35062cbf3496) — T. Geronimo Johnson
+- [The Odessa File](../../analysis/analysis_espionage_261129_0643.md#nov-2268cfcefa94) — Frederick Forsyth
+- [The Origins of Language: An Introduction to Evolutionary Linguistics](../../analysis/analysis_civilization_261129_0643.md#nov-f2f1e4b8a192) — Joanna Dornbierer-Stuart
+- [The Passion According to G.H.](../../analysis/analysis_mindblowing_261129_0643.md#nov-62fa812a2a5c) — Clarice Lispector
+- [The Physics of Sorrow](../../analysis/analysis_mindblowing_261129_0643.md#nov-02d8f12d83e1) — Georgi Gospodinov
+- [The Potato Factory](../../analysis/analysis_mindblowing_261129_0643.md#nov-e03e782d1b3c) — Bryce Courtenay
+- [The Power of One](../../analysis/analysis_mindblowing_261129_0643.md#nov-df8d0ffbe43a) — Bryce Courtenay
+- [The Prince of Nothing](../../analysis/analysis_mindblowing_261129_0643.md#nov-f2e00532bdad) — R. Scott Bakker
+- [The Prince of Tides](../../analysis/analysis_mindblowing_261129_0643.md#nov-c3c702b82fda) — Pat Conroy
+- [The Radiance](../../analysis/analysis_hnnotable_261129_0643.md#nov-4d7d231613c5) — Ayad Akhtar
+- [The Rats](../../analysis/analysis_mindblowing_261129_0643.md#nov-1df4dbf40af0) — James Herbert
+- [The Raw Shark Texts](../../analysis/analysis_mindblowing_261129_0643.md#nov-307f6215c0a9) — Steven Hall
+- [The Reasoned Schemer](../../analysis/analysis_hnprogram_261129_0643.md#nov-666806bf5b64) — Daniel P. Friedman, William E. Byrd and Oleg Kiselyov
+- [The Red Tent](../../analysis/analysis_mindblowing_261129_0643.md#nov-0d825055b5e0) — Anita Diamant
+- [The Renovation](../../analysis/analysis_hnnotable_261129_0643.md#nov-97e40205936c) — Kenan Orhan
+- [The Rings of Saturn](../../analysis/analysis_mindblowing_261129_0643.md#nov-2a9f2f5af901) — W. G. Sebald
+- [The River Is Waiting](../../analysis/analysis_mindblowing_261129_0643.md#nov-bdbab76ce68d) — Wally Lamb
+- [The Rules of Backyard Cricket](../../analysis/analysis_mindblowing_261129_0643.md#nov-8dda29781b13) — Jock Serong
+- [The Scarlet Pimpernel](../../analysis/analysis_mindblowing_261129_0643.md#nov-0be38a3e2b18) — Baroness Orczy
+- [The Schopenhauer Cure](../../analysis/analysis_mindblowing_261129_0643.md#nov-b6957ffc2047) — Irvin D. Yalom
+- [The Sea, the Sea](../../analysis/analysis_mindblowing_261129_0643.md#nov-18d88fa8eef0) — Iris Murdoch
+- [The Secret History](../../analysis/analysis_micro_261129_0643.md#nov-01eafdaa1d18) — Donna Tartt
+- [The Sellout](../../analysis/analysis_mindblowing_261129_0643.md#nov-91a2e9f14199) — Paul Beatty
+- [The Silo Saga](../../analysis/analysis_mindblowing_261129_0643.md#nov-ba0724352697) — Hugh Howey
+- [The Source](../../analysis/analysis_mindblowing_261129_0643.md#nov-d5d3b5421928) — James A. Michener
+- [The Street](../../analysis/analysis_weekly_261129_0643.md#nov-2f86ec7a53b2) — Ann Petry
+- [The Telling](../../analysis/analysis_mindblowing_261129_0643.md#nov-77ac3f3f7292) — Ursula K. Le Guin
+- [The Terror](../../analysis/analysis_mindblowing_261129_0643.md#nov-cd24fb11f2ec) — Dan Simmons
+- [The Things We Never Say](../../analysis/analysis_economist_261129_0643.md#nov-e6d3678d07ad) — Elizabeth Strout
+- [The Three Stigmata of Palmer Eldritch](../../analysis/analysis_mindblowing_261129_0643.md#nov-897b810cac09) — Philip K. Dick
+- [The Unmagical Life of Briar Jones](../../analysis/analysis_hnnotable_261129_0643.md#nov-fbfd7c648658) — Lex Croucher
+- [The Very Hungry Caterpillar](../../analysis/analysis_mindblowing_261129_0643.md#nov-0d8d9292b572) — Eric Carle
+- [The Waves](../../analysis/analysis_mindblowing_261129_0643.md#nov-702ce017f3fc) — Virginia Woolf
+- [The Wonderful Story of Henry Sugar](../../analysis/analysis_mindblowing_261129_0643.md#nov-ef5f6d8d0745) — Roald Dahl
+- [The World According to Garp](../../analysis/analysis_mindblowing_261129_0643.md#nov-a68dfe6fba56) — John Irving
+- [Theo of Golden](../../analysis/analysis_mindblowing_261129_0643.md#nov-5b6d5f765b57) — Allen Levi
+- [Theories of Race and Racism: A Reader](../../analysis/analysis_changed_261129_0643.md#nov-107762e28ddc) — Les Back and John Solomos
+- [There Are Rivers in the Sky](../../analysis/analysis_mindblowing_261129_0643.md#nov-0370c55d6e8d) — Elif Shafak
+- [This Is Where the Serpent Lives](../../analysis/analysis_hnnotable_261129_0643.md#nov-ce12cc2603b2) — Daniyal Mueenuddin
+- [This Way for the Gas, Ladies and Gentlemen](../../analysis/analysis_everyone_261129_0643.md#nov-dad1ce9eafc6) — Tadeusz Borowski
+- [Tigerman](../../analysis/analysis_mindblowing_261129_0643.md#nov-c28b8551237b) — Nick Harkaway
+- [Time Regained](../../analysis/analysis_mindblowing_261129_0643.md#nov-bc71ce39287a) — Marcel Proust
+- [Titus Groan](../../analysis/analysis_mindblowing_261129_0643.md#nov-b7179128dbf7) — Mervyn Peake
+- [Tom’s Crossing](../../analysis/analysis_mindblowing_261129_0643.md#nov-3c23af1be834) — Mark Z. Danielewski
+- [Tower of Babylon](../../analysis/analysis_mindblowing_261129_0643.md#nov-80e723b51fdc) — Ted Chiang
+- [Transcription](../../analysis/analysis_hnnotable_261129_0643.md#nov-81d855e70d89) — Ben Lerner
+- [Trinity](../../analysis/analysis_mindblowing_261129_0643.md#nov-fb48f1b3305a) — Leon Uris
+- [Uncle Tom’s Cabin](../../analysis/analysis_weekly_261129_0643.md#nov-4a6bc33437b3) — Harriet Beecher Stowe
+- [Under the Dome](../../analysis/analysis_mindblowing_261129_0643.md#nov-a548fca0f744) — Stephen King
+- [Understand](../../analysis/analysis_mindblowing_261129_0643.md#nov-21e4c14147ca) — Ted Chiang
+- [UNIX Internals: The New Frontiers](../../analysis/analysis_hnprogram_261129_0643.md#nov-e9866b2a61eb) — Uresh Vahalia
+- [UNIX Systems for Modern Architectures](../../analysis/analysis_hnprogram_261129_0643.md#nov-b75ebc145ebd) — Curt Schimmel
+- [V.](../../analysis/analysis_mindblowing_261129_0643.md#nov-ad3cb3c1817f) — Thomas Pynchon
+- [Washington Square](../../analysis/analysis_everyonewhy_261129_0643.md#nov-6f8d02156ae3) — Henry James
+- [We (the People of the United States)](../../analysis/analysis_hnnotable_261129_0643.md#nov-0021011c6e24) — Joshua Bennett
+- [We Begin at the End](../../analysis/analysis_mindblowing_261129_0643.md#nov-e7adae51952d) — Chris Whitaker
+- [Weavingshaw](../../analysis/analysis_hnnotable_261129_0643.md#nov-fa7938c88006) — Heba Al-Wasity
+- [When Nietzsche Wept](../../analysis/analysis_mindblowing_261129_0643.md#nov-b1b038827e62) — Irvin D. Yalom
+- [Where the Crawdads Sing](../../analysis/analysis_mindblowing_261129_0643.md#nov-1eff2099d3f8) — Delia Owens
+- [Where the Red Fern Grows](../../analysis/analysis_mindblowing_261129_0643.md#nov-2d6993c9454b) — Wilson Rawls
+- [Whistler](../../analysis/analysis_hnnotable_261129_0643.md#nov-9a8307838278) — Ann Patchett
+- [White Oleander](../../analysis/analysis_mindblowing_261129_0643.md#nov-3cd9ab7e767d) — Janet Fitch
+- [Why Am I Like This?](../../analysis/analysis_weekly_261129_0643.md#nov-fe93bfc931ce) — Sabrina Zohar
+- [Wonder Boys](../../analysis/analysis_mindblowing_261129_0643.md#nov-0f3e900bed34) — Michael Chabon
+- [World War Z](../../analysis/analysis_mindblowing_261129_0643.md#nov-af8367cd3359) — Max Brooks
+- [Yesteryear](../../analysis/analysis_hnnotable_261129_0643.md#nov-880e5be42df4) — Caro Claire Burke
+- [Zen of Graphics Programming](../../analysis/analysis_hnprogram_261129_0643.md#nov-291c216ed9de) — Michael Abrash
+- [Zima Blue](../../analysis/analysis_mindblowing_261129_0643.md#nov-773c021a89f0) — Alastair Reynolds
+

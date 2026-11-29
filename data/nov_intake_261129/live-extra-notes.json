@@ -1,0 +1,703 @@
+{
+  "reviewDate": "2026-11-29",
+  "method": "Compared post IDs and individual comment IDs from the 13 approved Reddit sources. Read the rendered comment regions and public Reddit JSON separately. For the three priority threads read additional new/old HTML sorts. For source 317 combined six JSON sort orders, collected all returned more-child IDs, and resolved 111 remaining IDs with Reddit’s public /api/info.json. Compared normalized text on existing, still-readable IDs to catch edits. Checked up to 100 most recent archive IDs per thread. Empty or removed Reddit bodies do not imply a new book. Counts reflect different snapshots and are not necessarily reconciled by subtracting the displayed count.",
+  "scope": "All 13 Reddit posts, including 304–309 and 315–321. Historical analysis/source IDs and archived comment indices remain stable. loc is the source archive index for an edited comment or the Reddit ID for a new comment. New source links use the exact public comment permalink.",
+  "publicJsonNewReadable": 39,
+  "webHtmlOnlyEarlierReadableBodies": 2,
+  "existingJsonCommentEdits": 5,
+  "editIdsWithNewTitle": [
+    "19sbu2utx970h",
+    "19sxk16ix7dd1"
+  ],
+  "supplementarySourceWorkRows": 39,
+  "publicBookEditDetails": [
+    {
+      "source": 306,
+      "id": "19sbu2utx970h",
+      "newMentions": [
+        "Killers of the Flower Moon",
+        "The Wager"
+      ]
+    },
+    {
+      "source": 320,
+      "id": "19sxk16ix7dd1",
+      "newMentions": [
+        "Notes of a Native Son"
+      ]
+    }
+  ],
+  "otherEditedIds": [
+    {
+      "source": 306,
+      "id": "19sbu4g9wfykg",
+      "note": "Rephrased a criticism of the discussion. Book names are unchanged."
+    },
+    {
+      "source": 309,
+      "id": "19sz8mjo2t2f4",
+      "note": "Changed the wording about the US government. Book names are unchanged."
+    },
+    {
+      "source": 317,
+      "id": "19sbhbg2aqwv9",
+      "note": "Corrected a preposition in the already identified García Márquez novel."
+    }
+  ],
+  "coverage": [
+    {
+      "source": 304,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1xtrwdg/best_history_of_insert_boring_but_actually/",
+      "archiveCommentIds": 175,
+      "archiveReadable": 175,
+      "archiveReported": 174,
+      "publicJsonReported": 173,
+      "publicJsonDistinctCommentIds": 173,
+      "publicJsonReadable": 173,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 2,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1xtrwdg/best_history_of_insert_boring_but_actually.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 305,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1xpmsxv/sailing_adventuredisaster_books/",
+      "archiveCommentIds": 42,
+      "archiveReadable": 42,
+      "archiveReported": 42,
+      "publicJsonReported": 42,
+      "publicJsonDistinctCommentIds": 42,
+      "publicJsonReadable": 42,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 0,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1xpmsxv/sailing_adventuredisaster_books.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 306,
+      "url": "https://www.reddit.com/r/nonfictionbookclub/comments/1xqwwzg/what_is_non_fiction_book_that_was_a_concentrated/",
+      "archiveCommentIds": 228,
+      "archiveReadable": 228,
+      "archiveReported": 227,
+      "publicJsonReported": 229,
+      "publicJsonDistinctCommentIds": 222,
+      "publicJsonReadable": 220,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 7,
+      "additionalReadableComments": [
+        "19sosrtl3tznl"
+      ],
+      "existingCommentChangedReadable": 2,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 2,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbookclub/comments/1xqwwzg/what_is_non_fiction_book_that_was_a_concentrated.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 307,
+      "url": "https://www.reddit.com/r/nonfictionbookclub/comments/1xyoa63/nonfiction_on_anthropology_and_civilization/",
+      "archiveCommentIds": 46,
+      "archiveReadable": 46,
+      "archiveReported": 46,
+      "publicJsonReported": 46,
+      "publicJsonDistinctCommentIds": 45,
+      "publicJsonReadable": 45,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 1,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbookclub/comments/1xyoa63/nonfiction_on_anthropology_and_civilization.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 308,
+      "url": "https://www.reddit.com/r/nonfictionbookclub/comments/1xnrlo1/suggest_me_some_nonfiction_i_havent_read_loved/",
+      "archiveCommentIds": 101,
+      "archiveReadable": 101,
+      "archiveReported": 102,
+      "publicJsonReported": 103,
+      "publicJsonDistinctCommentIds": 102,
+      "publicJsonReadable": 102,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 0,
+      "additionalReadableComments": [
+        "19si6a5d9eetc"
+      ],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 2,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbookclub/comments/1xnrlo1/suggest_me_some_nonfiction_i_havent_read_loved.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 309,
+      "url": "https://www.reddit.com/r/nonfictionbookclub/comments/1y1v5ox/i_love_books_about_secret_organizations_like_the/",
+      "archiveCommentIds": 144,
+      "archiveReadable": 144,
+      "archiveReported": 145,
+      "publicJsonReported": 145,
+      "publicJsonDistinctCommentIds": 143,
+      "publicJsonReadable": 143,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 1,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 1,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbookclub/comments/1y1v5ox/i_love_books_about_secret_organizations_like_the.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 315,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/",
+      "archiveCommentIds": 85,
+      "archiveReadable": 85,
+      "archiveReported": 82,
+      "publicJsonReported": 94,
+      "publicJsonDistinctCommentIds": 93,
+      "publicJsonReadable": 93,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 1,
+      "additionalReadableComments": [
+        "19t8fugswdupu",
+        "19t70exb94fk1",
+        "19t6z8k05z5qd",
+        "19t6w8losmnk3",
+        "19t6hivop9oeb",
+        "19t64dgvu3ft0",
+        "19t4fy81b40xs",
+        "19t5dzsf60req",
+        "19t6hl1fa0ate"
+      ],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 15,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best",
+        "new",
+        "old"
+      ]
+    },
+    {
+      "source": 316,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1xxwh23/booksmemoirs_about_disaster_andor_survival/",
+      "archiveCommentIds": 100,
+      "archiveReadable": 100,
+      "archiveReported": 100,
+      "publicJsonReported": 100,
+      "publicJsonDistinctCommentIds": 100,
+      "publicJsonReadable": 100,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 0,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1xxwh23/booksmemoirs_about_disaster_andor_survival.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 317,
+      "url": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/",
+      "archiveCommentIds": 757,
+      "archiveReadable": 754,
+      "archiveReported": 834,
+      "publicJsonReported": 850,
+      "publicJsonDistinctCommentIds": 851,
+      "publicJsonReadable": 739,
+      "publicJsonOnlyRemovedOrDeleted": 87,
+      "archiveOnlyIds": 5,
+      "additionalReadableComments": [
+        "19t60hwvv41cx",
+        "19t4cns18ppt0",
+        "19sx9si3bke01",
+        "19svye9hhjfmp",
+        "19sn7y64ylzvl",
+        "19sn3uamifd9h",
+        "19svpm5rmvnj8",
+        "19svq0ft4n3s5",
+        "19snlb4cy3dup",
+        "19spaw56jfz6p",
+        "19sznk5r3gu03",
+        "19srj64jh6u3o"
+      ],
+      "existingCommentChangedReadable": 1,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 3,
+      "publicJsonUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best",
+        "new",
+        "old"
+      ],
+      "htmlCurrentCountCaveat": "The earlier best-sort HTML preserved two short endorsements under IDs that now return [removed]. Both lack an independent book title."
+    },
+    {
+      "source": 318,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1y673xo/what_nonfiction_book_would_you_recommend_everyone/",
+      "archiveCommentIds": 78,
+      "archiveReadable": 78,
+      "archiveReported": 75,
+      "publicJsonReported": 80,
+      "publicJsonDistinctCommentIds": 78,
+      "publicJsonReadable": 78,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 0,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y673xo/what_nonfiction_book_would_you_recommend_everyone.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 319,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/",
+      "archiveCommentIds": 27,
+      "archiveReadable": 27,
+      "archiveReported": 26,
+      "publicJsonReported": 46,
+      "publicJsonDistinctCommentIds": 41,
+      "publicJsonReadable": 41,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 1,
+      "additionalReadableComments": [
+        "19tbxon6sy0sl",
+        "19taha8s7ukxx",
+        "19t9sz7vv3lvk",
+        "19t9qq77oao3n",
+        "19t95a5hhau83",
+        "19t90px5ks491",
+        "19t8rtp5evb7k",
+        "19t8e5b6274hv",
+        "19t8b88dvccck",
+        "19t94qffsda4h",
+        "19t9mfk5mid1h",
+        "19t9q3sgqmhkw",
+        "19t802nne0w3p",
+        "19t8b1pb3lkzn",
+        "19t8t0gk6vn2a"
+      ],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 15,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    },
+    {
+      "source": 320,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1y188nu/nonfiction_books_everyone_should_read_why/",
+      "archiveCommentIds": 186,
+      "archiveReadable": 186,
+      "archiveReported": 190,
+      "publicJsonReported": 192,
+      "publicJsonDistinctCommentIds": 187,
+      "publicJsonReadable": 187,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 0,
+      "additionalReadableComments": [
+        "19tau4yc8a9uq"
+      ],
+      "existingCommentChangedReadable": 1,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 2,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y188nu/nonfiction_books_everyone_should_read_why.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best",
+        "new",
+        "old"
+      ]
+    },
+    {
+      "source": 321,
+      "url": "https://www.reddit.com/r/nonfictionbooks/comments/1xebnee/under_350_pages/",
+      "archiveCommentIds": 23,
+      "archiveReadable": 23,
+      "archiveReported": 23,
+      "publicJsonReported": 23,
+      "publicJsonDistinctCommentIds": 21,
+      "publicJsonReadable": 21,
+      "publicJsonOnlyRemovedOrDeleted": 0,
+      "archiveOnlyIds": 2,
+      "additionalReadableComments": [],
+      "existingCommentChangedReadable": 0,
+      "newLiveIdsInMoreUnresolved": 0,
+      "addedSourceWorkRows": 0,
+      "publicJsonUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1xebnee/under_350_pages.json?limit=500&sort=new",
+      "publicHtmlSorts": [
+        "best"
+      ]
+    }
+  ],
+  "removedCommentEvidence": {
+    "source": 317,
+    "publicCounts": {
+      "source": 317,
+      "url": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/",
+      "archiveCommentIds": 757,
+      "archiveReadable": 754,
+      "archiveReported": 834,
+      "publicJsonReported": 850,
+      "publicJsonDistinctCommentIds": 851,
+      "publicJsonReadable": 739,
+      "publicJsonOnlyRemovedOrDeleted": 87,
+      "archiveOnlyIds": 5,
+      "additionalReadableComments": [
+        "19t60hwvv41cx",
+        "19t4cns18ppt0",
+        "19sx9si3bke01",
+        "19svye9hhjfmp",
+        "19sn7y64ylzvl",
+        "19sn3uamifd9h",
+        "19svpm5rmvnj8",
+        "19svq0ft4n3s5",
+        "19snlb4cy3dup",
+        "19spaw56jfz6p",
+        "19sznk5r3gu03",
+        "19srj64jh6u3o"
+      ],
+      "existingCommentChangedReadable": 1,
+      "newLiveIdsInMoreUnresolved": 0
+    },
+    "archiveLookupResult": "Arctic Shift returned no bodies for the 87 Reddit-only removed or deleted IDs. The two indexed short endorsements from this set add no title.",
+    "earlierIndexOnlyPermalinks": [
+      "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/comment/19sboqg7mj6qt/",
+      "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/comment/19sbrotwphhb5/"
+    ]
+  },
+  "unresolved": [
+    {
+      "source": 315,
+      "reason": "Read the original comment, observed no thread clarification or title links, and checked public book-specific search results for the reader’s handle. The bare names “Winston and Franklin” and “Plot Twist” remain ambiguous. Identifying likely books from titles alone would add unsupported author matches."
+    },
+    {
+      "source": 317,
+      "id": "19t4cns18ppt0",
+      "reason": "“《403》 – Last Seen Online” is an original-looking Chinese-language speculative-fiction pitch. No book publication, author, or English/Croatian edition could be tied to that exact text. Recorded as an unverified reference outside the ledgers."
+    }
+  ],
+  "repeatOrNonBook": "Reader references already captured from the same source receive no second source/work row. This includes Nudge’s companion nomination of The Undoing Project, a repeat recommendation for Radium Girls, and repeated nominations of Flowers for Algernon, Atlas Shrugged and several other novels. The additional source 306 comment praises Mary Roach without giving a title.",
+  "readableNewBodyDisposition": [
+    {
+      "source": 306,
+      "id": "19sosrtl3tznl",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbookclub/comments/1xqwwzg/what_is_non_fiction_book_that_was_a_concentrated/19sosrtl3tznl/"
+    },
+    {
+      "source": 308,
+      "id": "19si6a5d9eetc",
+      "newSourceEntries": [
+        "Wild Swans",
+        "Street of Eternal Happiness: Big City Dreams Along a Shanghai Road"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbookclub/comments/1xnrlo1/suggest_me_some_nonfiction_i_havent_read_loved/19si6a5d9eetc/"
+    },
+    {
+      "source": 315,
+      "id": "19t8fugswdupu",
+      "newSourceEntries": [
+        "The Ottomans: A Cultural Legacy",
+        "The Endless Country: A Personal Journey Through Turkey’s First Hundred Years"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t8fugswdupu/"
+    },
+    {
+      "source": 315,
+      "id": "19t70exb94fk1",
+      "newSourceEntries": [
+        "The Box",
+        "Outside the Box: How Globalization Changed from Moving Stuff to Spreading Ideas",
+        "The UPS Man",
+        "Cocked and Boozy: An Intoxicating History of the American Revolution"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t70exb94fk1/"
+    },
+    {
+      "source": 315,
+      "id": "19t6z8k05z5qd",
+      "newSourceEntries": [
+        "Philosophy of Physics: A Very Short Introduction"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t6z8k05z5qd/"
+    },
+    {
+      "source": 315,
+      "id": "19t6w8losmnk3",
+      "newSourceEntries": [
+        "The Iliad",
+        "Age of Conquests: The Greek World from Alexander to Hadrian",
+        "Thebes: The Forgotten City of Ancient Greece",
+        "Peerless among Princes: The Life and Times of Sultan Süleyman",
+        "Faces of Muhammad: Western Perceptions of the Prophet of Islam from the Middle Ages to Today"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t6w8losmnk3/"
+    },
+    {
+      "source": 315,
+      "id": "19t6hivop9oeb",
+      "newSourceEntries": [
+        "Out of Africa"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t6hivop9oeb/"
+    },
+    {
+      "source": 315,
+      "id": "19t64dgvu3ft0",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t64dgvu3ft0/"
+    },
+    {
+      "source": 315,
+      "id": "19t4fy81b40xs",
+      "newSourceEntries": [
+        "Psycho-Cybernetics"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t4fy81b40xs/"
+    },
+    {
+      "source": 315,
+      "id": "19t5dzsf60req",
+      "newSourceEntries": [
+        "Exit Party"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t5dzsf60req/"
+    },
+    {
+      "source": 315,
+      "id": "19t6hl1fa0ate",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y2ltsn/what_books_are_you_reading_this_week/19t6hl1fa0ate/"
+    },
+    {
+      "source": 317,
+      "id": "19t60hwvv41cx",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19t60hwvv41cx/"
+    },
+    {
+      "source": 317,
+      "id": "19t4cns18ppt0",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19t4cns18ppt0/"
+    },
+    {
+      "source": 317,
+      "id": "19sx9si3bke01",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19sx9si3bke01/"
+    },
+    {
+      "source": 317,
+      "id": "19svye9hhjfmp",
+      "newSourceEntries": [
+        "Gone with the Wind",
+        "Where the Red Fern Grows"
+      ],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19svye9hhjfmp/"
+    },
+    {
+      "source": 317,
+      "id": "19sn7y64ylzvl",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19sn7y64ylzvl/"
+    },
+    {
+      "source": 317,
+      "id": "19sn3uamifd9h",
+      "newSourceEntries": [
+        "The Blue Book of Nebo"
+      ],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19sn3uamifd9h/"
+    },
+    {
+      "source": 317,
+      "id": "19svpm5rmvnj8",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19svpm5rmvnj8/"
+    },
+    {
+      "source": 317,
+      "id": "19svq0ft4n3s5",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19svq0ft4n3s5/"
+    },
+    {
+      "source": 317,
+      "id": "19snlb4cy3dup",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19snlb4cy3dup/"
+    },
+    {
+      "source": 317,
+      "id": "19spaw56jfz6p",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19spaw56jfz6p/"
+    },
+    {
+      "source": 317,
+      "id": "19sznk5r3gu03",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19sznk5r3gu03/"
+    },
+    {
+      "source": 317,
+      "id": "19srj64jh6u3o",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/suggestmeabook/comments/1xqgry8/looking_for_a_truly_mindblowing_book_your_alltime/19srj64jh6u3o/"
+    },
+    {
+      "source": 319,
+      "id": "19tbxon6sy0sl",
+      "newSourceEntries": [
+        "Wild at Heart: Discovering the Secret of a Man’s Soul"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19tbxon6sy0sl/"
+    },
+    {
+      "source": 319,
+      "id": "19taha8s7ukxx",
+      "newSourceEntries": [
+        "23 Things They Don't Tell You About Capitalism"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19taha8s7ukxx/"
+    },
+    {
+      "source": 319,
+      "id": "19t9sz7vv3lvk",
+      "newSourceEntries": [
+        "Blink",
+        "The Tipping Point: How Little Things Can Make a Big Difference"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t9sz7vv3lvk/"
+    },
+    {
+      "source": 319,
+      "id": "19t9qq77oao3n",
+      "newSourceEntries": [
+        "Manual of Clinical Microbiology"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t9qq77oao3n/"
+    },
+    {
+      "source": 319,
+      "id": "19t95a5hhau83",
+      "newSourceEntries": [
+        "This Is Vegan Propaganda: And Other Lies the Meat Industry Tells You"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t95a5hhau83/"
+    },
+    {
+      "source": 319,
+      "id": "19t90px5ks491",
+      "newSourceEntries": [
+        "The Four Agreements",
+        "Meditations"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t90px5ks491/"
+    },
+    {
+      "source": 319,
+      "id": "19t8rtp5evb7k",
+      "newSourceEntries": [
+        "Supercommunicators: How to Unlock the Secret Language of Connection"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t8rtp5evb7k/"
+    },
+    {
+      "source": 319,
+      "id": "19t8e5b6274hv",
+      "newSourceEntries": [
+        "The Fireman"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t8e5b6274hv/"
+    },
+    {
+      "source": 319,
+      "id": "19t8b88dvccck",
+      "newSourceEntries": [
+        "The Selfish Gene",
+        "Darwin's Dangerous Idea",
+        "The Formation of a Persecuting Society",
+        "The War on Heresy: Faith and Power in Medieval Europe"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t8b88dvccck/"
+    },
+    {
+      "source": 319,
+      "id": "19t94qffsda4h",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t94qffsda4h/"
+    },
+    {
+      "source": 319,
+      "id": "19t9mfk5mid1h",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t9mfk5mid1h/"
+    },
+    {
+      "source": 319,
+      "id": "19t9q3sgqmhkw",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t9q3sgqmhkw/"
+    },
+    {
+      "source": 319,
+      "id": "19t802nne0w3p",
+      "newSourceEntries": [
+        "Empress of the East: How a European Slave Girl Became Queen of the Ottoman Empire"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t802nne0w3p/"
+    },
+    {
+      "source": 319,
+      "id": "19t8b1pb3lkzn",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t8b1pb3lkzn/"
+    },
+    {
+      "source": 319,
+      "id": "19t8t0gk6vn2a",
+      "newSourceEntries": [],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/19t8t0gk6vn2a/"
+    },
+    {
+      "source": 320,
+      "id": "19tau4yc8a9uq",
+      "newSourceEntries": [
+        "Nudge"
+      ],
+      "commentUrl": "https://www.reddit.com/r/nonfictionbooks/comments/1y188nu/nonfiction_books_everyone_should_read_why/19tau4yc8a9uq/"
+    }
+  ]
+}
+

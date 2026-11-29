@@ -1,0 +1,4 @@
+import {writeFileSync} from 'node:fs';
+const urls=['https://www.penguinrandomhouse.com/books/130245/the-pencil-by-henry-petroski/','https://www.simonandschuster.com/books/One-Good-Turn/Witold-Rybczynski/9780684867304','https://www.hachettebookgroup.com/titles/jacqueline-jones-2/a-dreadful-deceit/9780465055678/','https://us.macmillan.com/books/9780374602925/smokeandashes/','https://press.princeton.edu/books/paperback/9780691192246/private-government'];
+for(const url of urls){try{const response=await fetch(url,{signal:AbortSignal.timeout(10000)}),s=await response.text(),host=new URL(url).hostname;console.log(host,response.status,s.length);if(response.ok){writeFileSync('data/nov_intake_261129/raw/'+host+'.retail-sample.html',s);const t=s.replaceAll('&quot;','"');console.log((t.match(/.{0,65}(?:amazon\.com|vendorIds|data-retailer=.{0,3}amazon|amazonKindle).{0,110}/gi)||[]).slice(0,6));}}catch(err){console.log(err.name);}}
+

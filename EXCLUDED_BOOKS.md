@@ -15,14 +15,18 @@
 - 11/22/63 — Stephen King
 - 125 Cool Inventions: Supersmart Machines and Wacky Gadgets You Never Knew You Wanted! — National Geographic Kids
 - 180 Days of Science for Fourth Grade: Practice, Assess, Diagnose — Lauren Homayoun
+- 1Q84 — Haruki Murakami
 - 2001: A Space Odyssey — Arthur C. Clarke
 - 2021 Guide to the Business of Chemistry — American Chemistry Council
 - 2666 — Roberto Bolaño
 - 36 Arguments for the Existence of God — Rebecca Newberger Goldstein
 - 50 in 50 — Harry Harrison
 - 97 Things Every Programmer Should Know — Kevlin Henney
+- A Bad, Bad Place — Frances Crawford
 - A Bell for Adano — John Hersey
+- A Bend in the River — V.S. Naipaul
 - A Book of Abstract Algebra — Charles C. Pinter
+- A Breath of Life — Clarice Lispector
 - A Brief History of Mexico — Lynn Foster
 - A Calendar of Wisdom — Leo Tolstoy
 - A Canticle for Leibowitz — Walter M. Miller Jr.
@@ -41,6 +45,9 @@
 - A Course in Mathematics for Students of Physics, Volume 2 — Paul Bamberg; Shlomo Sternberg
 - A Course of Mathematics for Students of Physics — Paul Bamberg and Shlomo Sternberg
 - A Dance with Dragons — George R. R. Martin
+- A Dangerous Idea — Debbie Levy
+- A Dead White — Wendy S. Walters
+- A Deadly Education — Naomi Novik
 - A Death in the Family — James Agee
 - A Death in the Family (My Struggle #1) — Karl Ove Knausgård
 - A Decade of Research — Xerox Palo Alto Research Center
@@ -68,6 +75,7 @@
 - A Guide To Econometrics — Peter E. Kennedy
 - A Handbook for New Stoics — Massimo Pigliucci
 - A Handbook of Dimensional Measurement — Francis T. Farago; Mark A. Curtis
+- A Harvest of Ash and Blood — D. J. Molles
 - A History of Algebraic and Differential Topology, 1900–1960 — Jean Alexandre Dieudonné
 - A History of Algebraic Geometry — Jean Dieudonne
 - A History of Mathematics — Victor J. Katz
@@ -76,6 +84,7 @@
 - A Knight of the Seven Kingdoms — George R.R. Martin
 - A Little Devil in America — Hanif Abdurraqib
 - A Little History of the World — E.H. Gombrich
+- A Little Java, a Few Patterns — Matthias Felleisen and Daniel P. Friedman
 - A Little Life — Hanya Yanagihara
 - A Madman Dreams of Turing Machines — Janna Levin
 - A Man — Oriana fallaci
@@ -99,9 +108,11 @@
 - A Perfect Vacuum — Stanisław Lem
 - A Philosophy of Software Design — John Ousterhout
 - A Photographer's Life — Annie Leibovitz
+- A Place of Greater Safety — Hilary Mantel
 - A Political Theory Primer
 - A Portrait of the Artist as a Young Man — James Joyce
 - A Practical Guide for Policy Analysis — Eugene Bardach; Eric M. Patashnik
+- A Prayer for Owen Meany — John Irving
 - A Primer of Drug Action — Robert M. Julien
 - A Radical Approach to Lebesgue's Theory of Integration — David M. Bressoud
 - A Radical Approach to Real Analysis — David M. Bressoud
@@ -115,6 +126,7 @@
 - A Shadow Intelligence — Oliver Harris
 - A Short Course in Industrial Design — Eskild Tjalve
 - A Short History of Mathematical Population Dynamics — Nicolas Bacaër
+- A Short Stay in Hell — Steven L. Peck
 - A Shropshire Lad — A. E. Housman
 - A Signal Shattered — Eric S. Nylund
 - A Sociopath's Guide to a Successful Marriage — M.K. Oliver
@@ -124,13 +136,17 @@
 - A Storm of Swords — George R. R. Martin
 - A Story Like the Wind — Laurens van der Post
 - A Streetcar Named Desire — Tennessee Williams
+- A Table for Fortune — William T. Vollmann
+- A Tale of Two Cities — Charles Dickens
 - A Theater of Envy: William Shakespeare — René Girard
 - A Thousand Acres — Jane Smiley
 - A Thousand Splendid Suns — Khaled Hosseini
+- A Town with Half the Lights On — Page Getz
 - A Trajectory Description of Quantum Processes — A. S. Sanz
 - A Treatise on the Binomial Theorem — J. L. Coolidge
 - A Tree Grows in Brooklyn — Betty Smith
 - A Unified Grand Tour of Theoretical Physics — Ian D. Lawrie
+- A Violent Masterpiece — Jordan Harper
 - A Visit from the Goon Squad — Jennifer Egan
 - A Walk Among the Tombstones — Lawrence Block
 - A Wizard of Earthsea
@@ -169,6 +185,7 @@
 - African American Inventors — Otha Richard Sullivan and Jim Haskins
 - After Atlas — Emma Newman
 - After Dark — Haruki Murakami
+- Against the Day — Thomas Pynchon
 - Agency — William Gibson
 - Agents of Dreamland — Caitlín R. Kiernan
 - Agile Principles, Patterns, and Practices in C# — Robert C. Martin; Micah Martin
@@ -194,10 +211,12 @@
 - Algorithmic Game Theory — Noam Nisan, Tim Roughgarden, Eva Tardos and Vijay V. Vazirani
 - Algorithmic Learning in a Random World — Vladimir Vovk; Alex Gammerman; Glenn Shafer
 - Algorithms — Robert Sedgewick
+- Algorithms — Sanjoy Dasgupta, Christos H. Papadimitriou and Umesh V. Vazirani
 - Algorithms + Data Structures = Programs — Niklaus Wirth
 - Algorithms in C — Robert Sedgewick
 - Algorithms in C++ — Robert Sedgewick
 - Algorithms in Pascal — Robert Sedgewick
+- Alhazred — Donald Tyson
 - Alice in Quantumland — Gilmore, Robert; Robert Gilmore; Ji er mo (Gilmore, Robert)
 - Alice in Wonderland — Lewis Carroll
 - Alice's Adventures in Wonderland — Lewis Carroll
@@ -207,21 +226,26 @@
 - All Marketers are Liars — Seth Godin
 - All of Statistics: A Concise Course in Statistical Inference — Larry Wasserman
 - All Quiet on the Western Front — Erich Maria Remarque
+- All Systems Red — Martha Wells
 - All That the Rain Promises and More — David Arora
+- All the Colors of the Dark — Chris Whitaker
 - All the King's Men — Robert Penn Warren
 - All the Light We Cannot See — Anthony Doerr
 - All the Mathematics You Missed: But Need to Know for Graduate School — Thomas A. Garrity
 - All the Pretty Horses (The Border Trilogy, #1) — Cormac McCarthy
 - Altered Carbon — Richard K. Morgan
+- Always Coming Home — Ursula K. Le Guin
 - Amazing Airplanes (Amazing Machines) — Tony Mitton
 - American Born Chinese — Gene Luen Yang
 - American Dirt — Jeanine Cummins
 - American Gods — Neil Gaiman
+- American Hagwon — Min Jin Lee
 - American Pastoral — Philip Roth
 - American Tabloid — James Ellroy
 - Americanah — Chimamanda Ngozi Adichie
 - Amiga ROM Kernel Reference Manual — Commodore-Amiga
 - An American Marriage — Tayari Jones
+- An American Tragedy — Theodore Dreiser
 - An Artist of the Floating World — Kazuo Ishiguro
 - An Elegant Puzzle: Systems of Engineering Management — Will Larson
 - An Elementary Primer for Gauge Theory — K. Moriyasu
@@ -257,6 +281,8 @@
 - And Then There Were None — Agatha Christie
 - Andersonville — MacKinlay Kantor
 - Android Karenina — Leo Tolstoy; Ben H. Winters
+- Angel Down — Daniel Kraus
+- Angelmaker — Nick Harkaway
 - Angels & Demons — Dan Brown
 - Angle of Repose — Wallace Stegner
 - Animal Farm — George Orwell
@@ -268,6 +294,7 @@
 - Antifragile Software: Building Adaptable Software with Microservices — Russ Miles
 - Antigone — Sophocles
 - Antigone, Oedipus the King and Electra — Sophocles
+- Anxiety Is the Dizziness of Freedom — Ted Chiang
 - Anxious People — Fredrik Backman
 - Apple Inside Macintosh, Volumes I, II, and III — Rose, Caroline
 - Applied Cryptography 2nd (second) edition Text Only — Bruce Schneier
@@ -277,11 +304,15 @@
 - Arabian Nights
 - Arcadia — Tom Stoppard
 - Architecture: Form, Space, and Order — Francis D.K. Ching
+- archy and mehitabel — Don Marquis
 - Argentina Culture Smart — Mary Godward and Robert Hamwee
+- ARM System Developer's Guide — Andrew N. Sloss, Dominic Symes and Chris Wright
+- ARM System-on-Chip Architecture — Steve Furber
 - Armor — John Steakley
 - Armstrong: The Adventurous Journey of a Mouse to the Moon — Torben Kuhlmann
 - Arnold: The Education of a Bodybuilder — Arnold Schwarzenegger
 - Arrowsmith — Sinclair Lewis
+- Art Objects: Essays on Ecstasy and Effrontery — Jeanette Winterson
 - Artemis — Andy Weir
 - Artful Sentences — Virginia Tufte
 - Artificial Intelligence: A Modern Approach — Stuart Russell; Peter Norvig
@@ -292,6 +323,7 @@
 - Aspects of Symmetry — Sidney Coleman
 - Assassin's Apprentice — Robin Hobb
 - Assassin's Quest — Robin Hobb
+- Assembly Language Magic — William H. Murray and Chris H. Pappas
 - Asset Management — Andrew Ang
 - At the Mountains of Madness — H. P. Lovecraft
 - Atlas Shrugged — Ayn Rand
@@ -300,6 +332,7 @@
 - Aubrey–Maturin series
 - Aurora — Kim Stanley Robinson
 - Ausgepowert: Das Ende des Olzeitalters als Chance — Marcel Hänggi
+- Austerlitz — W. G. Sebald
 - Automated Democracy — Christian R. Ulbrich/Bruno S. Frey
 - Automatic Control Engineering — Francis H. Raven
 - Avogadro Corp — William Hertling
@@ -316,19 +349,27 @@
 - Barbed Wire Heart
 - Bargaining for Advantage — G. Richard Shell
 - Baroque Cycle
+- Based on a True Story: Not a Memoir — Norm Macdonald
 - Bash Bash Revolution: A Novel — Douglas Lain
 - Basic Algebraic Geometry — Igor R. Shafarevich
 - Basic Category Theory — Tom Leinster
 - Basic Notions of Algebra — Igor R. Shafarevich
+- BASIC Programming (Atari CX2620 manual) — Atari, Inc.
 - Batman: The Dark Knight Returns — Frank Miller
 - Batrachomyomachia
 - Battle Magic — Tamora Pierce
 - Battle Royale — Kōshun Takami
 - Bayesian Data Analysis
 - Bayesian Methods for Hackers — Cameron Davidson-Pilon
+- Beach Music — Pat Conroy
+- Beartown — Fredrik Backman
+- Beasts of Extraordinary Circumstance — Ruth Emmie Lang
 - Beat the Dealer: A Winning Strategy for the Game of Twenty-One — Edward O. Thorp
+- Beat to Quarters — C. S. Forester
 - Beating The Street — Peter Lynch
 - Beautiful Code — Andy Oram; Greg Wilson (editors)
+- Beauty Is a Wound — Eka Kurniawan
+- Beautyland — Marie-Helene Bertino
 - Become a Professional Inventor: The Insider's Guide to Companies Looking for Ideas — Stephen Key
 - Before Columbus: The Americas of 1491 — Charles C. Mann, adapted by Rebecca Stefoff
 - Before the Storm (Star Wars: Black Fleet Crisis, #1) — Michael P. Kube-McDowell
@@ -350,10 +391,12 @@
 - Between Shades of Gray — Ruta Sepetys
 - Beware of Chicken — Casualfarmer
 - Beyond Entrepreneurship — Jim Collins
+- Beyond the Aquila Rift — Alastair Reynolds
 - Beyond The Checkride — Howard Fried
 - Bias in Mental Testing — Arthur R. Jensen
 - Bicycling Science — David Gordon Wilson
 - Bienvenue dans le nouveau monde — Mathilde Ramadier
+- Big History: The Big Bang, Life on Earth, and the Rise of Humanity (course guidebook) — David Christian
 - Big Swiss
 - Bill Bolton — Noel Sainsbury
 - Biochemistry (6th Edition) — Reginald H. Garrett, Charles M. Grisham
@@ -364,21 +407,27 @@
 - Birds Art Life: A Year of Observation — Kyo Maclear
 - Bit-Slice Microprocessor Design — John Mick; Jim Brick
 - Bitter Seeds — Ian Tregillis
+- Black Bag — Luke Kennard
+- Black Beauty — Anna Sewell
 - Black Pioneers of Science and Invention — Louis Haber
 - Black Swan Green — David Mitchell
 - Blandings
 - Blandings Castle series — P. G. Wodehouse
 - Bleak House — Charles Dickens
+- Blinding — Mircea Cărtărescu
 - Blindness — José Saramago
-- Blindsight
+- Blindsight — Peter Watts
 - Bliss Montage — Ling Ma
 - Blood Meridian — Cormac McCarthy
 - Blood Music — Greg Bear
 - Blood on Snow — Jo Nesbø
+- Blood Over Bright Haven — M. L. Wang
 - Blood Song — Anthony Ryan
+- Blood’s a Rover — James Ellroy
 - Bloodhound — Tamora Pierce
 - Bloody Rose — Nicholas Eames
 - Blow Him Away — Marcy Michaels; Marie Desalle
+- Blue Fox: Arm Assembly Internals and Reverse Engineering — Maria Markstedter
 - Blue Mars — Kim Stanley Robinson
 - Bobby Dollar trilogy — Tad Williams
 - Bomb: The Race to Build—and Steal—the World's Most Dangerous Weapon — Steve Sheinkin
@@ -386,6 +435,7 @@
 - Book from the Ground — Xu, Bing
 - Book of Proof — Richard Hammack
 - Boost Your Django DX (2022) — Adam Johnson
+- Borders: Meeting Our Neighbors Around the World — Gudol, illustrated by Haerang
 - Borne — Jeff VanderMeer
 - Boy's Life — Robert R. McCammon
 - Bradbury Stories — Ray Bradbury
@@ -401,7 +451,9 @@
 - Breaking Bias — Anu Gupta
 - Breathing Lessons — Anne Tyler
 - Brief Interviews with Hideous Men — David Foster Wallace
+- Bring Up the Bodies — Hilary Mantel
 - British Propeller Makers of World War I — Bob Gardner
+- Brother Fish — Bryce Courtenay
 - Brownian Motion — Peter Mörters; Yuval Peres
 - Brrm Brrm — Clive James
 - BSD Hacks — Dru Lavigne
@@ -422,6 +474,7 @@
 - Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers — Alexander Osterwalder and Yves Pigneur
 - But What Will People Say? — Sahaj Kaur Kohli
 - Buyology — Martin Lindstrom
+- By Night in Chile — Roberto Bolaño
 - C for Dummies — Dan Gookin
 - C Interfaces and Implementations — David R. Hanson
 - C# Black Book — Matthew A. Telles; Matthew Telles
@@ -440,6 +493,7 @@
 - Cancer Ward — Aleksandr Solzhenitsyn
 - Candide — Voltaire
 - Cannery Row — John Steinbeck
+- Canon — Paige Lewis
 - Captain Corelli’s Mandolin — Louis de Bernières
 - Cardboard Box Engineering: Cool, Inventive Projects for Tinkerers, Makers & Future Scientists — Jonathan Adolph
 - Cashing in on the American Dream — Paul Terhorst
@@ -450,6 +504,8 @@
 - Cathedral — David Macaulay
 - Causality: Models, Reasoning, and Inference — Pearl, J.
 - Celestial Mechanics — Shlomo Sternberg
+- Cello’s Gate — Maurice Africh
+- Centroeuropa — Vicente Luis Mora
 - Century Rain — Alastair Reynolds
 - Cerebus — Dave Sim
 - Cessna 1978 — Cessna Aircraft Company
@@ -459,8 +515,10 @@
 - Chapterhouse: Dune — Frank Herbert
 - Charlie and the Chocolate Factory — Roald Dahl
 - Charlotte's Web — E. B. White
+- Chernobyl, Life, and Other Disasters — Yevgenia Nayberg
 - Childhood's End — Arthur C. Clarke
 - Children of Dune
+- Children of God — Mary Doria Russell
 - Children of the Sky — Vernor Vinge
 - Children of Time — Adrian Tchaikovsky
 - Children of Virtue and Vengeance — Tomi Adeyemi
@@ -475,6 +533,7 @@
 - City of Thieves — David Benioff
 - City: A Story of Roman Planning and Construction — David Macaulay
 - Civilizations — Laurent Binet
+- Classic Game Programming on the NES — Tony Cruise
 - Classical Algebra — Roger Cooke
 - Classical and Modern Integration Theories — Ivan N. Pesin
 - Classical Electrodynamics — John David Jackson
@@ -487,6 +546,7 @@
 - Clochemerle — Gabriel Chevallier
 - Closely Watched Trains — Bohumil Hrabal
 - Cloud Atlas — David Mitchell
+- Cloud Cuckoo Land — Anthony Doerr
 - Cloudsplitter — Russell Banks
 - CLR via C# — Jeffrey Richter
 - Coaching Agile Teams — Lyssa Adkins
@@ -494,6 +554,7 @@
 - Cocoa Programming for Mac OS X — Aaron Hillegass
 - Code Complete — Steve McConnell
 - Code Craft — Pete Goodliffe
+- Code Optimization: Effective Memory Usage — Kris Kaspersky
 - Code Reading — Diomidis Spinellis
 - Coder to Developer — Mike Gunderloy
 - Codex Seraphinianus — Luigi Serafini
@@ -537,6 +598,8 @@
 - Computer Graphics: Principles and Practice — James D. Foley; Andries van Dam; Steven K. Feiner; John F. Hughes
 - Computer Networking: A Top-Down Approach — James F. Kurose; Keith W. Ross
 - Computer Networks — Andrew S. Tanenbaum
+- Computer Organization and Design — David A. Patterson and John L. Hennessy
+- Computer System Design: System-on-Chip — Michael J. Flynn and Wayne Luk
 - Computer Systems: A Programmer's Perspective — Randal E. Bryant; David R. O'Hallaron
 - Computers, Rigidity, and Moduli — Shmuel Weinberger
 - Computing the Continuous Discretely — Matthias Beck; Sinai Robins
@@ -560,9 +623,11 @@
 - Contemporary Abstract Algebra — Joseph A. Gallian
 - Continental Drift — Russell Banks
 - Continuous Delivery: Reliable Software Releases Through Build, Test, and Deployment Automation — Jez Humble and David Farley
+- Contrapposto — Dave Eggers
 - Contrarian Investment Strategies — David Dreman
 - Conversations — Sally Rooney; Katia Banovic
 - Cooking as Courtship (Under Structure) — Susan Wiegand
+- Cool Machine — Colson Whitehead
 - Cool Tools
 - Coordinate Measuring Machines and Systems — John A. Bosch; Robert J. Hocken; Paulo H. Pereira
 - Coraline — Neil Gaiman
@@ -590,13 +655,18 @@
 - Critical Thinking Skills for Dummies — Martin Cohen
 - Critical Thinking: A Concise Guide — Tracy Bowell; Gary Kemp
 - Critical Thinking: The Basics — Stuart Hanscomb
+- Crossing the Wine-Dark Sea — Emily Wilson
+- Crossing to Safety — Wallace Stegner
+- Crow Lake — Mary Lawson
 - Crucial Conversations — Kerry Patterson et al.
 - Crush It! — Gary Vaynerchuk
+- Cry to Heaven — Anne Rice
 - Cryptonomicon — Neal Stephenson
 - Crystal Nights — Greg Egan
 - Crystal Star
+- Crystallizing Public Opinion — Edward Bernays
 - Cuentos Completos — Jorge Luis Borges
-- Culture series
+- Culture series — Iain M. Banks
 - Curso de Análise, Volume 1 — Elon Lages Lima
 - Curso de Análise, Volume 2 — Elon Lages Lima
 - Curves and Angles — Brad Leithauser
@@ -607,7 +677,9 @@
 - Cyrano de Bergerac — Edmond Rostand
 - Cyteen — C.J. Cherryh
 - Daemon — Daniel Suarez
+- Daisy Miller — Henry James
 - Dalva — Jim Harrison
+- Damascus Station — David McCloskey
 - Dances — Nicole Cuffy
 - Dances with Wolves — Michael Blake
 - Danny, the Champion of the World — Roald Dahl
@@ -619,12 +691,14 @@
 - Data Access Patterns — Clifton Nock
 - Data Analysis with Open Source Tools — Philipp K. Janert
 - Data Science for Business: What you need to know about data mining and data-analytic thinking — Foster Provost and Tom Fawcett
+- Data Structures and Algorithms — Alfred V. Aho, John E. Hopcroft and Jeffrey D. Ullman
 - Data Structures and C Programs — Christopher J. Van Wyk
 - Data-Driven Marketing — Mark Jeffery
 - Database Management Systems — Raghu Ramakrishnan; Johannes Gehrke
 - Database System Concepts — Abraham Silberschatz; Henry F. Korth; S. Sudarshan
 - Daughter of the Moon Goddess — Sue Lynn Tan
 - David Bowie Made Me Gay: 100 Years of LGBT Music — Darryl W. Bullock
+- David Copperfield — Charles Dickens
 - Days at the Morisaki Bookshop — Satoshi Yagisawa
 - De Architectura — Vitruvius
 - De Re Metallica — Georgius Agricola
@@ -634,15 +708,17 @@
 - Dear Founder — Maynard Webb
 - Death and Croissants
 - Death in the Clouds — Agatha Christie
+- Death in the Jungle — Candace Fleming
 - Death Note
 - Death of a Salesman — Arthur Miller
 - Death's End — Cixin Liu
 - Debugging the Development Process — Steve Maguire
-- Decameron
+- Decameron — Giovanni Boccaccio
 - Declare
 - Decolonizing Trauma Work — Renee Linklater
 - Deep Learning — Ian Goodfellow, Yoshua Bengio, Aaron Courville
 - Deep Learning: A Visual Approach — Andrew Glassner
+- Defending Jacob — William Landay
 - Delta-V — Daniel Suarez
 - DeMark Indicators — Jason Perl
 - Demigods and Semi-Devils — Jin Yong
@@ -666,7 +742,7 @@
 - Dhalgren — Samuel R. Delany
 - Diagonalization and Self-Reference — Raymond M. Smullyan
 - Dialogue on the Two Chief World Systems — Galileo Galilei
-- Diaspora
+- Diaspora — Greg Egan
 - Dictator (Cicero Trilogy) — Robert Harris
 - Die with Zero — Bill Perkins
 - Diet for a Small Planet — Frances Moore Lappé
@@ -688,21 +764,25 @@
 - Discrete Mathematics for Computer Scientists — J. K. Truss
 - Discriminants, Resultants, and Multidimensional Determinants — I. M. Gelfand; M. M. Kapranov; A. V. Zelevinsky
 - Discworld series — Terry Pratchett
+- Disgrace — J. M. Coetzee
 - Dishoom
 - Disquisitiones Arithmeticae — Carl Friedrich Gauss
 - Distant Waves — Suzanne Weyn
 - Div, Grad, Curl, and All That — H. M. Schey
+- Divergent series — Veronica Roth
 - Divine Proportions — Norman J. Wildberger
 - DK Life Stories: Katherine Johnson — Ebony Joy Wilkins and Charlotte Ager
 - Do Androids Dream Of Electric Sheep? — Philip K. Dick
 - Doing Bayesian Data Analysis — John Kruschke
 - Doll-E 1.0 — Shanda McCloskey
+- Domain — James Herbert
 - Domain-Driven Design: Tackling Complexity in the Heart of Software — Eric Evans
 - Don Juan — Lord George Gordon Byron
 - Don Quixote — Miguel de Cervantes; Edith Grossman (translator)
 - Don't Make Me Think — Steve Krug
 - Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability — Steve Krug
 - Don't Think of an Elephant! — George Lakoff
+- Doomsday Book — Connie Willis
 - Dotcom Secrets: The Underground Playbook for Growing Your Company Online — Russell Brunson
 - Double your Profits — Bob Fifer
 - Dr. Bloodmoney — Philip K. Dick
@@ -712,6 +792,8 @@
 - Dream and Reality — Iyokan; Surrounded By Enemies
 - Dream Count — Chimamanda Ngozi Adichie
 - Dreams of Steel
+- Drive Your Plow Over the Bones of the Dead — Olga Tokarczuk
+- Drop City — T. C. Boyle
 - Drug Interdiction
 - Dune — Frank Herbert
 - Dune Messiah — Frank Herbert
@@ -722,6 +804,7 @@
 - Dynamical Systems — George D. Birkhoff
 - Dynamical Systems in Neuroscience: The Geometry of Excitability and Bursting — Eugene M. Izhikevich
 - Dynamics for Physicists — Faber
+- Earth 7 — Deb Olin Unferth
 - Earthsea
 - Earthsea series — Ursula K. Le Guin
 - East of Eden — John Steinbeck
@@ -736,10 +819,12 @@
 - Effective Coaching: Lessons from the Coach’s Coach — Myles Downey
 - Effective Java — Joshua Bloch
 - Effective Programming: More Than Writing Code — Jeff Atwood
+- Effingers — Gabriele Tergit
 - Effortless Mastery — Kenny Werner
 - Ego, Hunger and Aggression — Frederick S. Perls
 - Eiffel — Bertrand Meyer
 - Einstein's Dreams — Alan P. Lightman
+- El infierno — Carlos Martínez Moreno
 - Eleanor Oliphant Is Completely Fine — Gail Honeyman
 - Electric Warfare — Jason Carlisle
 - Electricity and Magnetism — Edward M. Purcell
@@ -760,6 +845,7 @@
 - Elon Musk and the Quest for a Fantastic Future: Young Readers' Edition — Ashlee Vance
 - Eloquent Javascript: A Modern Introduction to Programming — Marijn Haverbeke
 - Eloquent Ruby — Russ Olsen
+- Embassytown — China Miéville
 - Emma — Jane Austen
 - Emmy Noether: The Most Important Mathematician You've Never Heard Of — Helaine Becker; Kari Rust (illustrator)
 - Emperor Mage — Tamora Pierce
@@ -776,6 +862,7 @@
 - Engineering Design — Gerhard Pahl; Wolfgang Beitz
 - Engineering General Intelligence, Volume 1 — Ben Goertzel; Cassio Pennachin; Nil Geisweiller
 - Engineering General Intelligence, Volume 2 — Ben Goertzel; Cassio Pennachin; Nil Geisweiller
+- Enormity — Nick Milligan
 - Enough Rope to Shoot Yourself in the Foot — Allen I. Holub
 - Enterprise Integration Patterns — Gregor Hohpe; Bobby Woolf
 - Enterprise Patterns and MDA — Jim Arlow; Ila Neustadt
@@ -792,12 +879,14 @@
 - Essential .NET — Don Box; Chris Sells
 - Essentialism — Greg McKeown
 - Ethan Frome — Edith Wharton
+- Etna — Paul Yoon
 - Etudes for Programmers — Charles Wetherell
 - Euclid and His Modern Rivals — Charles Lutwidge Dodgson
 - Euclid's Elements — Euclid
 - Euler — William Dunham
 - Euler's Gem — David S. Richeson
 - Eunoia — Christian Bok
+- Europe Central — William T. Vollmann
 - Evaluating Learning Algorithms — Nathalie Japkowicz
 - Eve’s Hollywood — Eve Babitz
 - Everything Flows
@@ -812,9 +901,11 @@
 - Excession — Iain M. Banks
 - Executive Orders — Tom Clancy
 - Exercises for the Feynman Lectures — Richard P. Feynman
+- Exercises in Programming Style — Cristina Videira Lopes
 - Exercises in Style — Raymond Queneau
 - Exhalation — Ted Chiang
 - Existence — David Brin
+- Exit Party — Emily St. John Mandel
 - Exodus — Leon Uris
 - Expectations Investing — Michael Mauboussin
 - Expeditionary Force series — Craig Alanson
@@ -824,6 +915,7 @@
 - Expert Secrets — Russell Brunson
 - Exploratory Data Analysis — John Wilder Tukey
 - Exponential Organizations — Salim Ismail
+- Extracurricular — Rachel Lynn Solomon
 - Extrapolation, Interpolation, and Smoothing of Stationary Time Series — Norbert Wiener
 - Extreme Programming Explained: Embrace Change (The XP Series) — Kent Beck
 - Extremely Loud and Incredibly Close — Jonathan Safran Foer
@@ -847,6 +939,7 @@
 - Feynman's Thesis: A New Approach to Quantum Theory — Richard P. Feynman; Laurie M. Brown (editor)
 - Fiasco — Stanisław Lem
 - Ficciones — Jorge Luis Borges
+- Field Notes from an Extinction — Eoghan Walls
 - Field Theoretic Renormalization Group and Critical Behavior Theory and Stochastic Dynamics — Vasil’ev
 - Fields — Warren Siegel
 - Fierce Love — Jacqui Lewis
@@ -862,6 +955,7 @@
 - First Law cycle — Joe Abercrombie
 - First Test — Tamora Pierce
 - Flaggermusmannen — Jo Nesbø
+- Flashlight — Susan Choi
 - Flatland: A Romance of Many Dimensions — Edwin A. Abbott
 - Flintknapping: Making & Understanding Stone Tools — John C. Whittaker
 - Flowers for Algernon — Daniel Keyes
@@ -870,6 +964,7 @@
 - Fluid-Dynamic Drag — Sighard F. Hoerner
 - Fluid-Dynamic Lift — Sighard F. Hoerner; Henry V. Borst
 - Flying IFR — Richard L. Collins
+- Fonda on Film: The Political Movies of Jane Fonda — Nelson Pressley
 - Foolproof Fish
 - For Whom the Bell Tolls — Ernest Hemingway
 - Foreign Affairs — Alison Lurie
@@ -886,6 +981,7 @@
 - Foundation's Edge — Isaac Asimov
 - Foundations of Analysis — Edmund Landau
 - Foundations of Mechanical Accuracy — Wayne R. Moore
+- Foundations of Multithreaded, Parallel, and Distributed Programming — Gregory R. Andrews
 - Foundations of Programming — Karl Seguin
 - Foundations of Quantum Mechanics — Josef M. Jauch
 - Foundations of Stable Homotopy Theory — David Barnes; Constanze Roitzheim
@@ -895,20 +991,25 @@
 - Fourier Analysis — T. W. Körner
 - Fourth Wing — Rebecca Yarros
 - Fractal Worlds — Michael Frame & Amelia Urry
+- Fractals, Visualization, and J — Clifford A. Reiter
 - Framework Design Guidelines — Krzysztof Cwalina; Brad Abrams
 - Frank Stewart's Bridge Club — Frank Stewart
 - Frankenstein — Mary Shelley
 - Friendly Introduction to Number Theory — Joseph Silverman
 - Friendship Is Optimal
 - Frisco Kid — Jack London
+- Frog and Toad Are Friends — Arnold Lobel
 - Frogs into Princes — Richard Bandler; John Grinder
 - From Clocks to Chaos — Leon Glass; Michael C. Mackey
+- From Here to Eternity — James Jones
 - From Kant to Hilbert — William Ewald (editor)
 - From Mathematics to Generic Programming — Alexander A. Stepanov; Daniel E. Rose
 - From Threshold to Threshold — Paul Celan
 - Fujiwara Teika’s Hundred-Poem Sequence of the Shōji Era, 1200 — Robert H. Brower; Fujiwara no Teika
 - Full Catastrophe Living: Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness — Jon Kabat-Zinn
+- Functional Design and Architecture — Alexander Granin
 - Functional Differential Geometry — Gerald Jay Sussman
+- Functional Programming in Scala — Paul Chiusano and Rúnar Bjarnason
 - Functions of Bounded Variation and Free Discontinuity Problems — Luigi Ambrosio; Nicola Fusco; Diego Pallara
 - Fundamental Principles of Optical Lithography: The Science of Microfabrication — Chris Mack
 - Fundamentals of Astrophysics — S. Owocki
@@ -939,6 +1040,7 @@
 - Gates of Fire: An Epic Novel of the Battle of Thermopylae — Steven Pressfield
 - Gaudy Night — Dorothy L. Sayers
 - Gauge Fields, Knots, and Gravity — John C. Baez; Javier P. Muniain
+- Geek Love — Katherine Dunn
 - General Relativity — Robert M. Wald
 - General Relativity: The Theoretical Minimum — Leonard Susskind & André Cabannes
 - General Theory of Relativity — Paul A. M. Dirac
@@ -956,6 +1058,7 @@
 - Getting Past No — William Ury
 - Getting Real — 37signals (Jason Fried; David Heinemeier Hansson; Matthew Linderman)
 - Getting to Yes — Roger Fisher; William Ury
+- Ghostwritten — David Mitchell
 - Gideon the Ninth — Tamsyn Muir
 - Gilead — Marilynne Robinson
 - Gilgamesh — Stephen Mitchell; Mitchell, Stephen
@@ -967,19 +1070,26 @@
 - Global Business — Mike W. Peng (source identity conditional)
 - Global Health — A Lindstrand, S Bergstrom, H Rosling
 - Global Strategy — Mike W. Peng
+- Gnomon — Nick Harkaway
+- Go Ask Alice — Beatrice Sparks
 - Go Set a Watchman — Harper Lee
 - Go the F—k to Sleep — Adam Mansbach; Ricardo Cortés (illustrator)
 - Go-Toba no in Gokuden — Emperor Go-Toba
 - God Emperor of Dune
+- God's Debris — Scott Adams
+- God’s Fool — Mark Slouka
 - Gödel's Proof — Ernest Nagel; James R. Newman
+- Going Solo — Roald Dahl
 - Goldratt's Rules of Flow
 - Golem XIV — Stanislaw Lem
 - Gone with the Wind — Margaret Mitchell
 - Good Clean Fun — Nick Offerman
 - Good Eats
 - Good Omens — Pratchett and Gaiman
+- Good People — Patmeena Sabit
 - Good Thinking
 - Goodbye to Berlin
+- Goshawk Squadron — Derek Robinson
 - Graphics Programming Black Book — Michael Abrash
 - Graphics Programming in Windows — Charles Petzold
 - Gravitation — Charles W. Misner; Kip S. Thorne; John Archibald Wheeler
@@ -991,6 +1101,7 @@
 - Green Rider — Kristen Britain
 - Grendel — John Gardner
 - Grid Systems in Graphic Design — Josef Müller-Brockmann
+- Griffin & Sabine — Nick Bantock
 - Grokking Algorithms — Aditya Bhargava
 - Grothendieck–Serre Correspondence — Alexander Grothendieck; Jean-Pierre Serre
 - Group Theory and Physics — Shlomo Sternberg
@@ -1020,6 +1131,7 @@
 - Hard Rain Falling — Don Carpenter
 - Hard Times — Charles Dickens
 - Hard-Boiled Wonderland and the End of the World — Haruki Murakami
+- Harlot’s Ghost — Norman Mailer
 - Harrow the Ninth — Tamsyn Muir
 - Harry Potter — J. K. Rowling
 - Harry Potter and the Chamber of Secrets — J.K. Rowling
@@ -1035,14 +1147,20 @@
 - Head First Design Patterns — Eric Freeman, Bert Bates, Kathy Sierra, Elisabeth Robson
 - Heart of Darkness — Joseph Conrad
 - Hearts In Atlantis — Stephen King
+- Heather — Caitlin Mullen
+- Heavy Wizardry 101 — David Martínez Oliveira
+- Hell Is the Absence of God — Ted Chiang
 - Helping: How to Offer, Give, and Receive Help (Humble Leadership) — Edgar H. Schein
 - Heretics of Dune — Frank Herbert
+- Hex — Thomas Olde Heuvelt
 - Hidden Empire — Kevin Anderson
 - Hierarchy — James Islington
 - High Fidelity — Nick Hornby
 - High Growth Handbook — Elad Gil
 - High Performance Django (2015) — Peter Baumgartner
 - High-Dimensional Probability — Roman Vershynin
+- High-Rise — J. G. Ballard
+- Higher-Order Perl — Mark Jason Dominus
 - Hire With Your Head — Lou Adler
 - Hiring Smart — Pierre Mornell
 - His Dark Materials — Philip Pullman
@@ -1058,14 +1176,17 @@
 - Hooked — Nir Eyal
 - Hopping Over The Rabbit Hole — Anthony Scaramucci
 - Hopscotch — Julio Cortázar
+- Horatio Hornblower — C. S. Forester
 - Hornblower Saga — C.S. Forester
 - Horrible Histories Blood Curdling Box (Horrible Histories Collections) — Terry Deary
 - House Made of Dawn — N. Scott Momaday
 - House of Chains — Steven Erikson
-- House of Leaves
+- House of Leaves — Mark Z. Danielewski
 - How An Economy Grows and Why It Crashes — Peter D. Schiff; Andrew J. Schiff
+- How Black Music Took Over the World — Melvin Gibbs
 - How Companies Win — Rick Kash
 - How I Raised Myself from Failure to Success in Selling — Frank Bettger
+- How It Feels to Be Alive — Megan O’Grady
 - How not to write a novel — Howard Mittelmark; Sandra Newman
 - How Technology Works — DK
 - How Things Work — Bloomfield
@@ -1095,6 +1216,8 @@
 - How to Talk so Little Kids Will Listen — Joanna Faber, Julie King
 - How to Think About Weird Things — Theodore Schick; Lewis Vaughn
 - How to Think Like a Computer Scientist: Learning with Python — Allen B. Downey; Jeffrey Elkner; Chris Meyers
+- How to Win Friends and Influence People — Dale Carnegie
+- How to Write Parallel Programs — Nicholas Carriero and David Gelernter
 - Howl's Moving Castle — Diana Wynne Jones
 - Hug Your Haters — Jay Baer
 - Human Acts — Han Kang
@@ -1102,6 +1225,7 @@
 - Human Resource Exploitation Training Manual — Central Intelligence Agency
 - Humboldt's Gift — Saul Bellow
 - Hunter's Run — George R. R. Martin; Gardner Dozois; Daniel Abraham
+- Hunting by Stars — Cherie Dimaline
 - Hydrodynamics and Hydromagnetic Stability — Chandrasekhar
 - Hyouka
 - Hyperefficient: Optimize Your Brain to Transform the Way You Work — Mithu Storoni
@@ -1109,6 +1233,7 @@
 - I Am America (And So Can You!) — Stephen Colbert
 - I Am Pilgrim — Terry Hayes
 - I Have No Mouth, and I Must Scream 
+- I Know This Much Is True — Wally Lamb
 - I Remember Lemuria!
 - I Who Have Never Known Men — Jacqueline Harpman
 - I Will Teach You To Be Rich — Ramit Sethi
@@ -1130,11 +1255,12 @@
 - Impro — Keith Johnstone
 - In Ascension — Martin MacInnes
 - In Montmartre — Sue Roe
+- In Search of Lost Time — Marcel Proust
 - In the Blood — Jack Carr
 - In-Process Quality Control for Manufacturing — Barkman, William E.
 - Independence Day — Richard Ford
 - Indistractable — Nir Eyal
-- Infinite Jest
+- Infinite Jest — David Foster Wallace
 - Info-Ops: Build the Right Thing — Daniel Markham
 - Information Technology Project Management — Kathy Schwalbe
 - Information Theory, Inference, and Learning Algorithms — David J. C. MacKay
@@ -1197,14 +1323,17 @@
 - Iron Council — China Miéville
 - Iron Flame — Rebecca Yarros
 - Ironweed — William Kennedy
+- Ishi, Last of His Tribe — Theodora Kroeber
 - Ishmael — Daniel Quinn
 - Island — Aldous Huxley
 - Islands in the Net — Bruce Sterling
 - It — Stephen King
 - It Can’t Happen Here — Sinclair Lewis
 - It Ends with Us — Colleen Hoover
+- It Will Come Back to You — Sigrid Nunez
 - It's About Damn Time — Arlan Hamilton
 - It's About TIME! — James R. Ball; Jennifer A. Kuchta
+- It’s Beginning to Look a Lot Like Murder — Ally Carter
 - It's Earnings That Count — Hewitt Heiserman
 - It's Not All About Me: The Top Ten Techniques for Building Quick Rapport with Anyone — Robin Dreeke
 - It's Not How Good You Are - It's How Good You Want To Be — Paul Arden
@@ -1212,6 +1341,7 @@
 - Izzy Gizmo — Pip Jones and Sara Ogilvie
 - J R — William Gaddis
 - Jack Reacher (series) — Lee Child; later Andrew Child
+- Jacob's Room — Virginia Woolf
 - Jade City — Fonda Lee
 - Jane Eyre — Charlotte Brontë
 - Japanese Court Poetry — Robert H. Brower and Earl Miner
@@ -1226,16 +1356,23 @@
 - Jeppesen Instrument Commercial — Staff
 - Jerusalem — Alan Moore
 - Jewish Cooking for Dummies
+- Jitterbug Perfume — Tom Robbins
 - Joan of Arc — Mark Twain
+- John of John — Douglas Stuart
 - Jonathan Livingston Seagull — Richard Bach
 - Jonathan Strange and Mr. Norrell — Susanna Clarke
+- Joseph and His Brothers — Thomas Mann
 - Journey to the Center of the Earth — Jules Verne
+- Journey to the End of the Night — Louis-Ferdinand Céline
 - JPod — Douglas Coupland
 - Judgment in Managerial Decision Making — Max Bazerman
 - JUnit in Action — Vincent Massol
-- Jurassic Park
+- Jurassic Park — Michael Crichton
+- Just a Highland Fling — Naina Kumar
 - Just Like Rube Goldberg: The Incredible True Story of the Man Behind the Machines — Sarah Aronson
+- Kafka on the Shore — Haruki Murakami
 - Kaikeyi — Vaishnavi Patel
+- Kane and Abel — Jeffrey Archer
 - Katherine Johnson — Thea Feldman and Alyssa Petersen
 - Kawasaki Klr650 1987-2006 — Clymer Publications
 - Keep the Aspidistra Flying — George Orwell
@@ -1243,7 +1380,10 @@
 - Khana Mihirer Dhipi — Bani Basu
 - Kill Decision — Daniel Suarez
 - Kill It with Fire — Marianne Bellotti
+- Killing Commendatore — Haruki Murakami
+- Killing Spree — Jorie Graham
 - Kiln People — David Brin
+- Kin — Tayari Jones
 - Kindred — Octavia E. Butler
 - King Instrument Rating Knowledge Test Course — King Schools
 - King Lear — William Shakespeare
@@ -1260,9 +1400,11 @@
 - Kulang na Silya — Ricky Lee
 - L.A. Confidential — James Ellroy
 - L’immaterialità del materiale: Claudio Silvestrin — Franco Bertoni; Germano Celant (eds.)
+- La horde du contrevent — Alain Damasio
 - La Prochaine Peste (The Next Plague) — Serge Morand
 - Labyrinths — Jorge Luis Borges
 - Lady Knight — Tamora Pierce
+- Lair — James Herbert
 - Land — Maggie O'Farrell
 - Land of Lisp — Conrad Barski
 - Lando Calrissian Adventures
@@ -1270,17 +1412,21 @@
 - Laser Metrology and Machine Performance II — Hope, A.D. G.T. Smith, D.M.S. Blackshaw
 - Last and First Men — Olaf Stapledon
 - Last Horizon
+- Last of the Breed — Louis L’Amour
 - Late Bloomer — Mazey Eddings
+- Latency — Pekka Enberg
 - Laura Dean Keeps Breaking Up with Me — Mariko Tamaki
 - Law and Economics — Cooter and Ulen
 - Law of Attraction — Michael J. Losier
 - Laws of UX: Using Psychology to Design Better Products & Services — Jon Yablonski
+- Lázár — Nelio Biedermann
 - Le Chant du Départ — Max Gallo
 - Leadership and Self-Deception — The Arbinger Institute
 - Leadership Coaching: From Personal Insights to Organisational Performance — Graham Lee
 - Leadership Embodiment: How the Way We Sit and Stand Can Change the Way We Think and Speak — Wendy Palmer; Janet Crawford
 - Leading from the Emerging Future: From Ego-System to Eco-System Economies — C. Otto Scharmer and Katrin Kaufer
 - Leapfrog — Nathalie Molina Nino
+- Leaphorn and Chee series — Tony Hillerman and Anne Hillerman
 - Learn to Play Go — Janice Kim
 - Learn You a Haskell for Great Good! — Miran Lipovaca
 - Learning C# 2005 — Jesse Liberty; Brian MacDonald
@@ -1288,6 +1434,7 @@
 - Learning How to Learn — Barbara Oakley
 - Learning Modern Algebra from Early Attempts to Prove Fermat's Last Theorem — Al Cuoco; Joseph Rotman
 - Learning Python — Mark Lutz
+- Learning the vi Editor — Linda Lamb
 - Leave It to Psmith
 - Lebesgue's Theory of Integration — Thomas Hawkins
 - Leçons de mathématiques d'aujourd'hui — Éric Charpentier; Nicolas Nikolski (editors; collective lecture series)
@@ -1312,6 +1459,7 @@
 - Less Than Zero — Bret Easton Ellis
 - Lessons in Chemistry — Bonnie Garmus
 - Lest Darkness Fall — L. Sprague de Camp
+- Let Over Lambda — Doug Hoyte
 - Let's Talk — Therese Huston
 - Leviathan Wakes — James S. A. Corey
 - Lexicon Urthus — Michael Andre-Driussi
@@ -1327,6 +1475,7 @@
 - Light (Kefahuchi Tract, #1) — M. John Harrison
 - Light and Electron Microscopy — Elizabeth M. Slayter; Henry S. Slayter
 - Lila — Robert M. Pirsig
+- Lilith’s Brood (Xenogenesis trilogy) — Octavia E. Butler
 - Lincoln in the Bardo — George Saunders
 - Linear Algebra — Elizabeth S. Meckes and Mark Meckes
 - Linear Algebra — Jim Hefferon
@@ -1340,6 +1489,7 @@
 - Little First Stickers Diggers and Cranes: An Entertaining Sticker Activity Book About Construction for Children (Ages 3-5) — Hannah Watson
 - Little Prisons — Ilona Bannister
 - Little Women — Louisa May Alcott
+- Little, Big — John Crowley
 - Local Quantum Physics: Fields, Particles, Algebras — Rudolf Haag
 - Logic — Wilfrid Hodges
 - Logic and Knowledge — Bertrand Russell
@@ -1356,9 +1506,12 @@
 - Lord of Mysteries
 - Lord of the Flies — William Golding
 - Lore of Running — Timothy Noakes
+- Lost Lambs — Madeline Cash
 - Love Among the Chickens
 - Love in the Palm of His Hand, Vol. 1 — Rinteku
 - Love in the Palm of His Hand, Vol. 2 — Rinteku
+- Love in the Time of Cholera — Gabriel García Márquez
+- Love Me to Death — Allison Brennan
 - Love, Theoretically — Ali Hazelwood
 - Lucy 3: Lucy and the Rise of the Parabola — Anandajit Goswami
 - Lyra’s Oxford — Philip Pullman
@@ -1381,9 +1534,12 @@
 - Making a Good Brain Great — Daniel G. Amen
 - Making History — Stephen Fry
 - Malazan Book of the Fallen — Steven Erikson
+- Malice — Keigo Higashino
+- Man in the Holocene — Max Frisch
 - Man’yoshu — Various poets, traditionally compiled by Ōtomo no Yakamochi
 - Managing Gigabytes — Ian H. Witten; Alistair Moffat; Timothy C. Bell
 - Manfish: A Story of Jacques Cousteau — Jennifer Berne, Éric Puybaret
+- Manual of Clinical Microbiology — American Society for Microbiology, various editors
 - Manufacturing Engineering and Technology — Serope Kalpakjian
 - Manufacturing Intelligence — Wright, Paul Kenneth and D.A. Bourne
 - Manufacturing Processes for Design Professionals — Rob Thompson
@@ -1394,6 +1550,7 @@
 - Martin Dressler: The Tale of an American Dreamer — Steven Millhauser
 - Marvelous Mattie: How Margaret E. Knight Became an Inventor — Emily Arnold McCully
 - Mary Had a Little Lab — Sue Fliess and Petros Bouloubasis
+- Mason & Dixon — Thomas Pynchon
 - Mass Effect: Revelation — Drew Karpyshyn
 - Master and Commander (Vol. Book 1) (Aubrey/Maturin Novels) — Patrick O'Brian
 - Mastering C++ — Unspecified author
@@ -1429,7 +1586,9 @@
 - Matterhorn — Karl Marlantes
 - Matthew Barney & Elizabeth Peyton: Blood of Two — Angus Cook; Matthew Barney; Elizabeth Peyton
 - Maui Revealed — Andrew Doughty
+- Max Havelaar — Multatuli
 - Max Trescott's G1000 Glass Cockpit Handbook with WAAS 4th Edition — Max Trescott
+- May We Feed the King — Rebecca Perry
 - MCAT Biology (Examkrackers) — Jonathan Orsay
 - McTeague — Frank Norris
 - Mean Spirit — Linda Hogan
@@ -1446,6 +1605,7 @@
 - Memories of Ice — Steven Erikson
 - Memory as a Programming Concept in C and C++ — Frantisek Franek
 - Memos From The Chairman — Alan Greenberg
+- Men Against the Sea — Charles Nordhoff and James Norman Hall
 - Men Are from Mars, Women Are from Venus — John Gray
 - Metal Cutting — Edward M. Trent
 - Methods of Modern Mathematical Physics — Michael Reed and Barry Simon
@@ -1467,9 +1627,11 @@
 - Min kamp Series — Karl Ove Knausgård
 - Mind-Body Problem — Rebecca Goldstein
 - Mindfulness in Plain English — Henepola Gunaratana
+- Mirror Mirror — Gregory Maguire
 - Mistakes That Worked: 40 Familiar Inventions & How They Came to Be — Charlotte Foltz Jones and John O'Brien
 - Mistborn — Brandon Sanderson
 - Mistborn series — Brandon Sanderson
+- Mitch Rapp series — Vince Flynn
 - Moby-Dick — Herman Melville
 - Moby-Dick Or, the Whale
 - Modelling Extremal Events — Paul Embrechts; Claudia Klüppelberg; Thomas Mikosch
@@ -1485,9 +1647,11 @@
 - Modernist Cuisine — Nathan Myhrvold, Chris Young, Maxime Bilet
 - Molecular Biology of the Cell — Bruce Alberts; Alexander Johnson; Julian Lewis; David Morgan; Martin Raff; Keith Roberts; Peter Walter
 - Molecular Thermodynamics — Donald A. McQuarrie; John D. Simon
+- Mona’s Eyes — Thomas Schlesser
 - Money — Tony Robbins
 - Monk & Robot — Becky Chambers
 - Monsters of Men
+- Monstrous Regiment — Terry Pratchett
 - Moonshine beyond the Monster — Terry Gannon
 - More Effective C# — Bill Wagner
 - More Effective C++ — Scott Meyers
@@ -1508,11 +1672,14 @@
 - Mr. Fox — Helen Oyeyemi
 - Mr. Kafka and Other Tales from the Time of the Cult — Bohumil Hrabal
 - Mr. Penumbra's 24-Hour Bookstore — Robin Sloan
+- Mr. Vertigo — Paul Auster
 - Mrs Dalloway — Woolf
 - Mucusless Diet Healing System — Arnold Ehret
+- Muévelo: The Enduring Legacy of Latin Music Across Borders — Verónica Bayetti Flores and Miriam Zoila Pérez
 - Multivariable Calculus — George Cain and James Herod
 - Murder on the Orient Express — Agatha Christie
 - Musashi — Eiji Yoshikawa; Charles S. Terry
+- Music Against the Night — Yiyun Li
 - Mutiny on the Bounty — Charles Nordhoff; James Norman Hall (probable source identity)
 - My Best Mathematical and Logic Puzzles (Dover Recreational Math) — Martin Gardner
 - My Crazy Inventions Sketchbook: 50 Awesome Drawing Activities for Young Inventors — Lisa Regan and Andrew Rae
@@ -1523,10 +1690,13 @@
 - My Side of the Mountain — George
 - Mythos - The Greek Myths Retold (Stephen Fry's Great Mythology, #1) — Stephen Fry
 - Naive Set Theory — Paul R. Halmos
+- Naked Lunch — William S. Burroughs
 - Nanotechnology—Integrated Processing Systems for Ultra-Precision and Ultra-Fine Products — Taniguchi, N., ed.
 - Napoleon and Modern War — Napoleon and Col. Lanza
+- Narcissus and Goldmund — Hermann Hesse
 - NASA Mathematician Katherine Johnson — Heather E. Schwartz
 - Near-Field Optics: Theory, Instrumentation, and Applications — Michael A. Paesler; Patrick J. Moyer
+- Nectar in a Sieve — Kamala Markandaya
 - Needful Things — Stephen King
 - Net Force — Steve Perry
 - Net Zero by 2050: A Roadmap for the Global Energy Sector — International Energy Agency
@@ -1567,6 +1737,7 @@
 - North Woods — Daniel Mason
 - Northern Lights — Philip Pullman
 - Norwegian Wood — Haruki Murakami
+- Nostromo — Joseph Conrad
 - Notes from Underground — Fyodor Dostoevsky
 - Notes on Fermat's Last Theorem — A. J. Van Der Poorten
 - Notes on the Synthesis of Form — Christopher Alexander
@@ -1593,10 +1764,13 @@
 - Obviously Awesome — April Dunford
 - Ocean Flying — Louise Sacchi
 - October The First Is Too Late — Fred Hoyle
+- Of Human Bondage — W. Somerset Maugham
 - Of Mice and Men — John Steinbeck
+- Off the Reservation — Stephen Graham Jones
 - Office Hours with a Geometric Group Theorist — Matt Clay; Dan Margalit (editors)
 - Official (ISC)2 Guide to the CISSP CBK — Various (ISC)2 authors
 - Ogilvy on Advertising — David Ogilvy
+- Ohio — Stephen Markley
 - Oil 101 — Morgan Downey
 - Old Man’s War — John Scalzi
 - Olive Kitteridge — Elizabeth Strout
@@ -1609,9 +1783,11 @@
 - On Knots — Louis Kauffman
 - On Lisp — Paul Graham
 - On Machine Intelligence — Donald Michie
+- On Morrison — Namwali Serpell
 - On Numbers and Games — John H. Conway
 - On Power — Robert A. Caro
 - On Protracted War — Mao Zedong
+- On the Beach — Nevil Shute
 - On the Calculation of Volume I — Solvej Balle
 - On the Calculation of Volume II — Solvej Balle
 - On the Calculation of Volume III — Solvej Balle
@@ -1626,6 +1802,7 @@
 - One to Many — Jason Fladlien
 - Only the Longest Threads — Tasneem Zehra Husain
 - Open City — Teju Cole
+- Open Throat — Henry Hoke
 - Open-Channel Hydraulics — Ven Te Chow
 - Operating System Concepts — Abraham Silberschatz
 - Operating Systems: Design and Implementation — Andrew S. Tanenbaum
@@ -1635,6 +1812,7 @@
 - Organic Chemistry in Its Applications to Agriculture and Physiology — Justus von Liebig
 - Origami Design Secrets — Robert J. Lang
 - Origin — Dan Brown
+- Orlando — Virginia Woolf
 - Orwell's Revenge — Peter W. Huber
 - Oryx and Crake — Margaret Atwood
 - Oscar: The Style, Inspiration and Life of Oscar de la Renta — Sarah Mower
@@ -1645,6 +1823,7 @@
 - Outer Dark — Cormac McCarthy
 - Outer Order, Inner Calm — Gretchen Rubin
 - Outlaws of the Marsh — Shi Nai’an
+- Oxford English Dictionary — Oxford University Press
 - p-adic Analysis Compared with Real — Svetlana Katok
 - p-adic Numbers: An Introduction — Fernando Q. Gouvêa
 - Pachinko — Min Jin Lee
@@ -1658,7 +1837,11 @@
 - Parallel and Concurrent Programming in Haskell — Simon Marlow
 - Parker O-Ring Handbook — Parker Hannifin Corporation
 - Particle Physics and Introduction to Field Theory — T. D. Lee
+- Partita — Barbara Kingsolver
+- Partitions (Kitne Pakistan) — Kamleshwar
+- Passengers — Alexander Maksik
 - Patriot Games — Tom Clancy
+- Patriotic Gore — Edmund Wilson
 - Pattern Recognition — William Gibson
 - Pattern Recognition and Machine Learning — Christopher Bishop
 - Patterns of Enterprise Application Architecture — Martin Fowler
@@ -1666,9 +1849,13 @@
 - Paul Halmos: Celebrating 50 Years of Mathematics — John Ewing, F.W. Gehring
 - Payments Systems in the U.S. — Scott Loftesness
 - Payments Systems in the U.S.A — Carol Coye Benson
+- Peace Like a River — Leif Enger
 - Peek Inside how a Fire Truck works: An Interactive Introduction to Firefighters Who Save the Day for Children (Ages 3-5) — Lara Bryan
+- People of the Book — Geraldine Brooks
 - Perdido Street Station — China Miéville
+- Perelandra — C. S. Lewis
 - Perfidia: A novel — James Ellroy
+- Perfume: The Story of a Murderer — Patrick Süskind
 - Perhaps the Stars — Ada Palmer
 - Perl Best Practices — Damian Conway
 - Perl Testing: A Developer's Notebook — Ian Langworth; chromatic
@@ -1756,6 +1943,7 @@
 - Proficient Motorcycling — David L. Hough
 - Profit First: Transform Your Business from a Cash-Eating Monster to a Money-Making Machine — Mike Michalowicz
 - Program = Proof — Samuel Mimram
+- Programmer's Guide to the EGA, VGA, and Super VGA Cards — Richard F. Ferraro
 - Programmer's Guide to the IBM PC — Peter Norton
 - Programming C# — Jesse Liberty
 - Programming Collective Intelligence — Toby Segaran
@@ -1777,6 +1965,7 @@
 - Proofs of the Cantor-Bernstein Theorem — Arie Hinkis
 - Proofs that Really Count: The Art of Combinatorial Proof — Arthur T. Benjamin and Jennifer Quinn
 - Properties and Application of Diamond — Wilks, J. and E. Wilks
+- Prophet Song — Paul Lynch
 - Protocols: An Operating Manual for the Human Body — Andrew Huberman
 - Proving History — Richard C. Carrier
 - Proxima — Stephen Baxter
@@ -1822,6 +2011,7 @@
 - Quo Vadis — Henryk Sienkiewicz
 - Rabbit at Rest — John Updike
 - Rabbit Is Rich — John Updike
+- Race and Ethnicity: An Anthropological Focus on the United States and the World — Raymond Scupin
 - Racing Weight — Matt Fitzgerald
 - Radiance — Carter Scholz
 - Radiance — Catherynne M. Valente; Catherynne M. Valente; Heath Miller
@@ -1832,6 +2022,7 @@
 - Rainbow Six — Tom Clancy
 - Random Walk and the Heat Equation — Gregory F. Lawler
 - Random Walks and Electric Networks — Peter G. Doyle; J. Laurie Snell
+- Range — Dorthe Nors
 - Rant — Chuck Palahniuk
 - Rapid Development — Steve McConnell
 - Rapid Interpretation of EKGs — Dale Dubin
@@ -1850,6 +2041,7 @@
 - Reality in Advertising — Rosser Reeves
 - Reamde — Neal Stephenson
 - Reaper's Gale — Steven Erikson
+- Rebecca — Daphne du Maurier
 - Record of a Space Born Few
 - Recruiting — Ryan Breslow
 - Recursion — Blake Crouch
@@ -1879,10 +2071,13 @@
 - Renormalization Methods: A Guide for Beginners — McComb
 - Rental House — Weike Wang
 - Repairman Jack (series) — F. Paul Wilson
+- Replay — Ken Grimwood
 - Representation Theory — a First Course — William Fulton and Joe Harris
 - Resource Flows: The Material Basis of Industrial Economies — Albert Adriaanse et al.
+- Revelation Space — Alastair Reynolds
 - Revolutionary Road — Richard Yates
 - Rewire Your Brain: Think Your Way to a Better Life — John B. Arden
+- Riders of the Purple Sage — Zane Grey
 - Rifters trilogy — Peter Watts
 - Ring — Koji Suzuki
 - Ring — Stephen Baxter
@@ -1925,18 +2120,22 @@
 - Schismatrix Plus — Bruce Sterling
 - Science Year by Year: A Visual History, from Stone Tools to Space Travel — DK
 - Scientific Advertising — Claude C. Hopkins
+- Scientific Forth — Julian V. Noble
+- Scream with Me — Eleanor Johnson
 - Scrooge's Cryptic Carol — Gilmore, Robert; R. S. Gilmore
 - Sea of Tranquility — Emily St. John Mandel
 - Sea/Shadow trilogies
 - Search and Screening
-- Second Apocalypse
+- Second Apocalypse — R. Scott Bakker
 - Second Foundation — Isaac Asimov
+- Secret Colors: A Gentle Introduction to Cryptography — Martin Kleppmann and Mitch Seymour
 - Secret Sauce — Austen Allred & Vin Clancy
 - Secrets of Closing the Sale — Zig Ziglar
 - Secrets of Power Negotiating — Roger Dawson
 - Secrets of the Sommeliers — Rajat Parr & Jordan Mackay
 - Security Analysis — Benjamin Graham
 - See Inside How Things Work: A Usborne Flap Book Revealing Car Engines, Submarines, and Machines for Kids (Ages 6-9) — Conrad Mason
+- See MIPS Run — Dominic Sweetman
 - Seeds in the Heart — Donald Keene
 - Seeker — Arwen Elys Dayton
 - Seiobo There Below — László Krasznahorkai
@@ -1955,6 +2154,7 @@
 - Seven Surrenders — Ada Palmer
 - Seveneves — Neal Stephenson
 - Shades of Magic trilogy — V. E. Schwab
+- Shadow & Claw — Gene Wolfe
 - Shadow Games — Glen Cook
 - Shadow of the Sun — Sylvia Pell
 - Shadows Linger
@@ -1974,6 +2174,7 @@
 - Ship of Magic — Robin Hobb
 - Shock and Vibration Isolation Handbook — Cyril M. Harris; Charles E. Crede
 - Shōgun — James Clavell
+- Shuggie Bain — Douglas Stuart
 - Siddhartha — Hermann Hesse
 - Sideways — Rex Pickett
 - Signal to Noise — Eric S. Nylund
@@ -1988,10 +2189,12 @@
 - Six Not-So-Easy Pieces — Richard Feynman
 - Six of Crows — Leigh Bardugo
 - Sixty Stories — Donald Barthelme
+- Sketches of the Criminal World: Further Kolyma Stories — Varlam Shalamov
 - Skin Tight — Carl Hiaasen
 - Slaughterhouse-Five — Kurt Vonnegut
 - Slow Horses / Slough House series — Mick Herron
 - Small Gods — Terry Pratchett
+- Small Things Like These — Claire Keegan
 - Smalltalk Best Practice Patterns — Kent Beck
 - Smalltalk-80: The Language and Its Implementation — Adele Goldberg; David Robson
 - Smart Brevity — Jim VandeHei; Mike Allen; Roy Schwartz
@@ -2002,6 +2205,7 @@
 - So Big — Edna Ferber
 - So Late in the Day — Claire Keegan
 - SOA in Practice — Nicolai M. Josuttis
+- Software Design for Flexibility — Chris Hanson and Gerald Jay Sussman
 - Software Engineering at Google — Titus Winters, Tom Manshreck & Hyrum Wright
 - Software Engineering Economics — Barry W. Boehm
 - Software Engineering: A Practitioner's Approach — Roger S. Pressman
@@ -2020,6 +2224,7 @@
 - Something Wicked This Way Comes — Ray Bradbury
 - Sometimes a Great Notion — Ken Kesey
 - Sono un ottimista globale — Bill Gates; Massimo Franco
+- Sophie’s Choice — William Styron
 - Sophie's World — Jostein Gaarder
 - Sorrows of Werther — Johann Wolfgang von Goethe
 - Sourcebook in the Mathematics of Ancient Greece and the Eastern Mediterranean — Victor J. Katz; Clemency Montelle (editors)
@@ -2030,6 +2235,7 @@
 - Space-Filling Curves — Hans Sagan
 - Spacetime and Geometry — Sean M. Carroll
 - Spacetime Physics: Introduction to Special Relativity — Edwin F. Taylor
+- SPARC Architecture, Assembly Language Programming, and C — Richard P. Paul
 - Speaker for the Dead — Orson Scott Card
 - Special Relativity — A. P. French
 - Special Relativity and Classical Field Theory: The Theoretical Minimum — Leonard Susskind & Art Friedman
@@ -2040,17 +2246,21 @@
 - SPIN Selling: Situation Problem Implication Need-payoff — Neil Rackham
 - Spin Sucks — Gini Dietrich
 - Spook Country — William Gibson
+- Sprawl trilogy — William Gibson
 - Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days — Jake Knapp, John Zeratsky, Braden Kowitz
 - Spy the Lie: Former CIA Officers Teach You How to Detect Deception — Philip Houston, Michael Floyd, Susan Carnicero, Don Tennant
 - SQL for Smarties — Joe Celko
 - Squire — Tamora Pierce
 - Stability and Chaos in Celestial Mechanics — Alessandra Celletti
 - Stairway Walks in San Francisco — Adah Bakalinsky
+- Stalingrad — Vasily Grossman
 - Stamped: Racism, Antiracism, and You — Jason Reynolds; Ibram X. Kendi
 - Stand On Zanzibar — John Brunner
 - Stand Out: How to Find Your Breakthrough Idea and Build a Following Around It — Dorie Clark
 - Staples Plus 5
 - Star Maker — Olaf Stapledon
+- Star Shipped — Cat Sebastian
+- Starfish — Peter Watts
 - Starship Troopers — Robert A. Heinlein
 - Starship's Mage — Glynn Stewart
 - Start Small, Stay Small — Rob Walling and Mike Taber
@@ -2061,6 +2271,7 @@
 - Starting Strength — Mark Rippetoe; Lon Kilgore
 - Startup Playbook — Sam Altman
 - Station Eleven — Emily St. John Mandel
+- Stations — Louise Kennedy
 - Statistical Consequences of Fat Tails — Nassim Nicholas Taleb
 - Statistical Decision Theory and Bayesian Analysis — James O. Berger
 - Statistical Inference — George Casella; Roger L. Berger
@@ -2073,6 +2284,7 @@
 - Statistical Thermodynamics — Hill
 - Statistics — David Freedman, Robert Pisani, Roger Purves
 - Statistics As Principled Argument — Robert P. Abelson
+- Stealing Saint Nick: A Legendary Corpse, a Notorious Theft, and the Stories that Shape the World — M.T. Anderson
 - Steering the Craft — Ursula K. Le Guin
 - Stella Maris — Cormac McCarthy
 - Stellar Interiors — Hansen and Kawaler
@@ -2086,6 +2298,7 @@
 - Stop Asking Questions — Andrew Warner
 - Stories of Your Life & Others — Ted Chiang
 - Story — Robert McKee
+- Story of the Eye — Georges Bataille
 - Story of Your Life — Ted Chiang
 - Storynomics — Robert McKee; Thomas Gerace
 - Storyworthy — Matthew Dicks
@@ -2105,6 +2318,7 @@
 - Structured Design — Edward Yourdon; Larry L. Constantine
 - Structured Programming — Edsger W. Dijkstra; Ole-Johan Dahl; C. A. R. Hoare
 - Stuck? Diagrams Help. — Abby Covert
+- Sublimation — Isabel J. Kim
 - Successful Investing is a Process — Jacques Lussier
 - Sum — David Eagleman
 - Sunrise on the Reaping — Suzanne Collins
@@ -2117,32 +2331,46 @@
 - Surreal Numbers — Donald E. Knuth
 - Surviving Climate Anxiety: A Guide to Coping, Healing, and Thriving — Thomas Doherty
 - Suttree — Cormac McCarthy
+- Swan Song — Robert McCammon
+- Swann’s Way — Marcel Proust
 - Sweet Dreams, Sarah: From Slavery to Inventor — Vivian Kirkfield, Chris Ewald
+- Sweet Thursday — John Steinbeck
+- Swirl & Vortex — Larry Levis
 - Swiss Graphic Design — Richard Hollis
+- Switzy — Emma Cline
+- Sword & Citadel — Gene Wolfe
 - Sword of Shannara — Terry Brooks; Terry Brroks
 - Synchronization: A Universal Concept in Nonlinear Sciences — Arkady Pikovsky; Michael Rosenblum; Jürgen Kurths
 - Synthetic Biology: A Primer — Geoff Baldwin and colleagues
 - System Design from Provably Correct Constructs — James Martin
+- System Software: An Introduction to Systems Programming — Leland L. Beck
 - Systems Medicine — Uri Alon
+- Systems Programming — John J. Donovan
+- Taipei Story — R.F. Kuang
 - Taking the Work Out of Networking — Karen Wickre
 - Tale of Genji
 - Tales of Ise — Helen Craig McCullough
 - Tales of the South Pacific — James A. Michener
 - Talk Like TED — Carmine Gallo
 - Talking To Humans — Giff Constable
+- Tandia — Bryce Courtenay
 - Tau Zero — Poul Anderson
 - TCP/IP Illustrated, Volume 1: The Protocols — W. Richard Stevens
 - Teach Your Child to Read in 100 Easy Lessons — Siegfried Engelmann; Phyllis Haddox; Elaine Bruner
 - Teach Yourself ABAP in 21 Days — Ken Greenwood
 - Technical Analysis of the Financial Markets — John Murphy
 - Techniques of Systems Analysis
+- Tehanu — Ursula K. Le Guin
 - Teichmüller Theory, Volume 1 — John H. Hubbard
 - Teixcalaan — Arkady Martine
+- Telegraph Avenue — Michael Chabon
 - Tell Me I'm An Artist — Chelsea Martin
 - Telling Tales — Ann Cleeves
 - Tempt Me at Twilight — Lisa Kleypas
+- Tender Is the Flesh — Agustina Bazterrica
 - Tender Is the Night — F. Scott Fitzgerald
 - Tenth of December — George Saunders
+- Terms of Endearment — Larry McMurtry
 - Terra Ignota — Ada Palmer
 - Terraform: Watch/Worlds/Burn
 - Terrier — Tamora Pierce
@@ -2152,6 +2380,7 @@
 - Tested Advertising Methods — John Caples
 - The 1-Page Marketing Plan: Get New Customers, Make More Money, And Stand out From The Crowd — Allan Dib
 - The 100 Greatest Advertisements: Who Wrote Them and What They Did — Julian Lewis Watkins
+- The 13 Clocks — James Thurber
 - The 22 Immutable Laws of Marketing — Al Ries
 - The 4 Disciplines of Execution: Achieving Your Wildly Important Goals — Chris McChesney, Sean Covey, Jim Huling
 - The 4 Hour Work Week — Tim Ferriss
@@ -2159,16 +2388,20 @@
 - The 4-Hour Chef — Timothy Ferriss
 - The 5 AM Club — Robin Sharma
 - The ABC Murders — Agatha Christie
+- The Abominable — Dan Simmons
 - The Accursed Kings — Maurice Druon
 - The ACT Workbook for Kids — Tamar D. Black
+- The Acts of Caine — Matthew Woodring Stover
 - The Adventures of Amina al-Sirafi — Shannon Chakraborty
 - The Adventures of Hajji Baba of Ispahan — James Morier
 - The Adventures of Tom Sawyer — Mark Twain
 - The Aeneid — Virgil
+- The Afghan — Frederick Forsyth
 - The Age of Innocence — Edith Wharton
 - The Agony and the Ecstasy — Irving Stone
 - The Alchemist — Paulo Coelho
 - The Algebraist — Iain M. Banks
+- The Alice Network — Kate Quinn
 - The Amazing Adventures of Kavalier & Clay — Michael Chabon
 - The Amazing Maurice and His Educated Rodents — Terry Pratchett
 - The Amber Spyglass — Philip Pullman
@@ -2177,12 +2410,14 @@
 - The Andromeda Strain — Michael Crichton
 - The Annapolis Book of Seamanship — John Rousmaniere
 - The Annotated Turing — Charles Petzold
+- The Ants — Bert Hölldobler and Edward O. Wilson
 - The Apple II Circuit Description — Winston D. Gayler
 - The Architecture of Concurrent Programs — Per Brinch Hansen
 - The Arrival — Shaun Tan
 - The Art and Craft of Problem Solving 1st Edition — Paul Zeitz
 - The Art of Agile Development — James Shore
 - The Art of Asking — Amanda Palmer
+- The Art of Biblical Narrative — Robert Alter
 - The Art of Computer Programming — Donald E. Knuth
 - The Art of Edena — Moebius
 - The Art of Electronics — Paul Horowitz; Winfield Hill
@@ -2199,12 +2434,14 @@
 - The Art of Spirited Away — Hayao Miyazaki
 - The Art of the Metaobject Protocol — Gregor Kiczales
 - The Art of the Pitch — Peter Coughter
+- The Art of Trader Joe’s: Discovering the Hidden Art Gems of America’s Favorite Grocery Store — Julie Averbach
 - The Art of Ukraine — Alisa Lozhkina
 - The Art of Unix Programming — Eric S. Raymond
 - The Art of Writing Advertising — Denis Higgins
 - The Ashley Book of Knots — Clifford W. Ashley
 - The Ashtadhyayi — Pāṇini
 - The Ask and the Answer 
+- The Aspect-Emperor — R. Scott Bakker
 - The Attention Revolution — B. Alan Wallace
 - The Autumn of the Patriarch
 - The AWK Programming Language — Alfred V. Aho
@@ -2218,6 +2455,8 @@
 - The Bee Sting — Paul Murray
 - The Bell Jar — Sylvia Plath
 - The Berlin Stories — Christopher Isherwood
+- The Best American Short Stories (series) — Various authors and editors, series founded by Edward J. O’Brien
+- The Best American Short Stories 1994 — Tobias Wolff and Katrina Kenison (editors)
 - The Beyond — Jeffrey Ford
 - The Bible of Options Strategies — Guy Cohen
 - The Big Sleep — Raymond Chandler
@@ -2229,9 +2468,11 @@
 - The Black Fleet Crisis
 - The Blacktongue Thief — Christopher Buehlman
 - The Blade Itself — Joe Abercrombie
+- The Blue Book of Nebo — Manon Steffan Ros
 - The Blue Bottle Craft of Coffee — James Freeman
 - The Bluest Eye — Toni Morrison
 - The Bogleheads’ Guide to Investing — Taylor Larimore; Mel Lindauer; Michael LeBoeuf
+- The Bone People — Keri Hulme
 - The Bonehunters — Steven Erikson
 - The Bonfire of the Vanities — Tom Wolfe
 - The Boo-Boos That Changed the World: A True Story about an Accidental Invention (Really!) — Barry Wittenstein and Chris Hsu
@@ -2248,8 +2489,11 @@
 - The Book Thief — Markus Zusak
 - The Book Woman of Troublesome Creek — Kim Michele Richardson
 - The Books of Jacob — Olga Tokarczuk
+- The Border Trilogy — Cormac McCarthy
 - The Borderers
 - The Boron Letters — Gary C. Halbert; Bond Halbert
+- The Bostonians — Henry James
+- The Bounty Trilogy — Charles Nordhoff and James Norman Hall
 - The Bourne Identity — Robert Ludlum
 - The Boy Who Invented the Popsicle: The Cool Science Behind Frank Epperson's Famous Frozen Treat — Anne Renaud, Milan Pavlovi?
 - The Boy Who Invented TV: The Story of Philo Farnsworth — Kathleen Krull, Greg Couch
@@ -2260,6 +2504,7 @@
 - The Brief Wondrous Life of Oscar Wao — Junot Díaz
 - The Broken Earth — NK Jemisin
 - The Broken Empire — Mark Lawrence
+- The Brothers K — David James Duncan
 - The Brothers Karamazov — Fyodor Dostoevsky
 - The Bullet Journal Method: Track the Past, Order the Present, Design the Future — Ryder Carroll
 - The Burial at Thebes: Sophocles' Antigone — Seamus Heaney
@@ -2269,9 +2514,12 @@
 - The C++ Programming Language — Bjarne Stroustrup
 - The C++ Standard Library — Nicolai M. Josuttis
 - The Caine Mutiny — Herman Wouk
+- The Calamities — Chuck Wendig
+- The Calamity Club — Kathryn Stockett
 - The Calculus Story — David Acheson
 - The Call of Cthulhu — H. P. Lovecraft
 - The Call of the Wild — Jack London
+- The Cambridge Encyclopedia of Language — David Crystal
 - The Cambridge Introduction to Creative Writing — David Morley
 - The Canterbury Tales — Chaucer
 - The Cardinal of the Kremlin — Tom Clancy
@@ -2282,7 +2530,9 @@
 - The Catcher in the Rye — J. D. Salinger
 - The Causal Angel — Hannu Rajaniemi
 - The Centurions — Jean Larteguy
+- The Chalk Man — C.J. Tudor
 - The Charisma Myth — Olivia Fox Cabane
+- The Chaser — John Collier
 - The Chicken from Minsk — Yuri B. Chernyak
 - The Child's Discovery of Space — Jean Sauvy
 - The Chronicles of Narnia — CS Lewis
@@ -2291,11 +2541,13 @@
 - The Circle Opens books 1-4 — Tamora Pierce
 - The Circus of Dr. Lao — Charles G. Finney
 - The City & the City — China Miéville
+- The City and Its Uncertain Walls — Haruki Murakami
 - The City of Ember — DuPrau
 - The Clan of the Cave Bear — Jean M. Auel
 - The Clockwork Rocket — Greg Egan
 - The Clockwork Rocket (Orthogonal) — Greg Egan
 - The Coaching Habit — Michael Bungay Stanier
+- The Coffee Trader — David Liss
 - The Collected Poems of Audre Lorde — Audre Lorde
 - The Collected Stories of Katherine Anne Porter — Katherine Anne Porter
 - The Collected Tales of Nikolai Gogol — Nikolai Gogol
@@ -2311,6 +2563,7 @@
 - The Complete Stories — Franz Kafka
 - The Complete Works of HP Lovecraft — HP Lovecraft
 - The Complete Works of Isaac Babel — Isaac Babel
+- The Complex — Karan Mahajan
 - The Computational Beauty of Nature — Gary William Flake
 - The Confessions of Nat Turner — William Styron
 - The Confessor — Daniel Silva
@@ -2323,6 +2576,7 @@
 - The Craft of Prolog — Richard A. O'Keefe
 - The Crayon Man: the True Story of the Invention of Crayola Crayons — Natascha Biebow and Steven Salerno
 - The Crippled God — Steven Erikson
+- The Crying of Lot 49 — Thomas Pynchon
 - The Culting of Brands — Douglas Atkin
 - The Culture Code — Clotaire Rapaille
 - The Curious Incident of the Dog in the Night-Time — Mark Haddon
@@ -2332,6 +2586,8 @@
 - The Dark Forest — Liu Cixin
 - The Dark Side of the Moon — Martin Suter
 - The Dark Tower — Stephen King
+- The Day of the Jackal — Frederick Forsyth
+- The Day of the Owl — Leonardo Sciascia
 - The Day-Glo Brothers: The True Story of Bob and Joe Switzer's Bright Ideas and Brand-New Colors — Chris Barton, Tony Persiani
 - The Deadline — Tom DeMarco
 - The Death of Grass — John Christopher
@@ -2339,8 +2595,10 @@
 - The Declaration of Independence/Constitution of the United States — Continental Congress; United States Constitutional Convention
 - The Deed of Paksenarrion — Elizabeth Moon
 - The Deer and the Cauldron — Jin Yong
+- The Deluge — Stephen Markley
 - The Dervish House — Ian McDonald
 - The Design and Evolution of C++ — Bjarne Stroustrup
+- The Design and Implementation of the 4.4BSD Operating System — Marshall Kirk McKusick, Keith Bostic, Michael J. Karels and John S. Quarterman
 - The Design Thinking Playbook — Michael Lewrick; Patrick Link; Larry Leifer
 - The Development of Prime Number Theory: From Euclid to Hardy and Littlewood — Władysław Narkiewicz
 - The Devil’s Dictionary — Ambrose Bierce
@@ -2353,6 +2611,7 @@
 - The Diamond of Darkhold
 - The Diaries of Adam and Eve — Mark Twain
 - The Dirty Guide to Wine — Alice Feiring
+- The Disappearers — Marlon James
 - The Dispossessed — Ursula K. Le Guin
 - The Divine Comedy — Dante Alighieri
 - The Doctor with an Eye for Eyes: The Story of Dr. Patricia Bath — Julia Finley Mosca, Daniel Rieley
@@ -2382,6 +2641,7 @@
 - The Empire of Ashes — Anthony Ryan
 - The Empty Box and The Zeroth Maria
 - The End of Error — John L. Gustafson
+- The End of Everything — M. John Harrison
 - The Entrepreneur's Manual — White, Richard M.
 - The Erwin Tomash Library on the History of Computing: An Annotated and Illustrated Catalog — Erwin Tomash and Michael R. Williams
 - The Expanse series — James S. A. Corey
@@ -2394,8 +2654,10 @@
 - The Fellowship of the Ring — J. R. R. Tolkien
 - The Feynman Lectures on Physics — Richard P. Feynman; Robert B. Leighton; Matthew Sands
 - The Fifth Science, Exurb1a
+- The Fifth to Die — J. D. Barker
 - The Fine Art of Small Talk — Debra Fine
 - The Fionavar Tapestry — Guy Gavriel Kay
+- The Fireman — Joe Hill
 - The First 20 Hours — Josh Kaufman
 - The First 90 Days: Critical Success Strategies for New Leaders at All Levels — Michael Watkins
 - The First Fifteen Lives of Harry August — Claire North
@@ -2407,6 +2669,7 @@
 - The Flavor Bible — Karen Page
 - The Flying Circus of Physics — Jearl Walker
 - The Food Lab — López-Alt
+- The Forest and the Flame — S. C. Wolf
 - The Forever War — Joe Haldeman
 - The Formation and Logic of Quantum Mechanics — Mituo Taketani; Masayuki Nagasaki
 - The FORTRAN Coloring Book — Roger E. Kaufman
@@ -2438,6 +2701,7 @@
 - The Goal — Eliyahu Goldratt
 - The Goal: A Business Graphic Novel — Eliyahu M. Goldratt; Dwight Jon Zimmerman; Dean Motter
 - The God Engines — John Scalzi
+- The God of Small Things — Arundhati Roy
 - The Godfather — Mario Puzo
 - The Gods Themselves — Isaac Asimov
 - The Golden Compass — Philip Pullman
@@ -2446,6 +2710,7 @@
 - The Goldfinch — Donna Tartt
 - The Golf Omnibus — P. G. Wodehouse
 - The Gone World — Tom Sweterlitsch
+- The Gone-Away World — Nick Harkaway
 - The Good Earth — Pearl S. Buck
 - The Gormenghast Novels — Mervyn Peake
 - The Gospel of the Flying Spaghetti Monster — Bobby Henderson
@@ -2465,7 +2730,10 @@
 - The Handbook of European Intellectual Property Management: Developing, Managing and Protecting Your Company's Intellectual Property — Adam Jolly
 - The Handbook of Rationality — Markus Knauff; Wolfgang Spohn (editors)
 - The Handmaid’s Tale — Margaret Atwood
+- The Haskell School of Expression — Paul Hudak
+- The Haskell School of Music — Paul Hudak and Donya Quick
 - The Hate U Give — Angie Thomas
+- The Haunted Mesa — Louis L’Amour
 - The Headspace Guide to Meditation and Mindfulness — Andy Puddicombe
 - The Heart — Maylis de Kerangal
 - The Heart of the Hunter — Laurens van der Post
@@ -2474,9 +2742,12 @@
 - The Heaven Sword and Dragon Saber — Jin Yong
 - The Help — Kathryn Stockett
 - The Herbal Home Remedy Book — Joyce A. Wardwell
+- The Heroes — Joe Abercrombie
 - The Heroic Age of American Invention — L. Sprague de Camp
+- The Hill — Harriet Clark
 - The Historical Development of Quantum Theory — Jagdish Mehra; Helmut Rechenberg
 - The Historical Development of the Calculus — C. H. Edwards
+- The History of Love — Nicole Krauss
 - The History of Mathematics: A Reader — John Fauvel; Jeremy Gray (editors)
 - The History of Mathematics: An Introduction — David Burton
 - The Hitchhiker’s Guide to the Galaxy — Douglas Adams
@@ -2484,7 +2755,9 @@
 - The Hours — Michael Cunningham
 - The House in the Cerulean Sea — T.J. Klune
 - The House of God — Samuel Shem
+- The House of the Spirits — Isabel Allende
 - The Humane Interface — Jef Raskin
+- The Hunchback of Notre-Dame — Victor Hugo
 - The Hunger Games — Suzanne Collins
 - The Hunt for Red October — Tom Clancy
 - The Hunters — James Salter
@@ -2496,15 +2769,21 @@
 - The Illuminatus! Trilogy — Robert Shea; Robert Anton Wilson
 - The Illustrated Encyclopedia of 20th Century Weapons and Warfare — Bernard Fitzsimons (editor)
 - The Immortalists: Charles Lindbergh, Dr. Alexis Carrel, and Their Daring Quest to Live Forever — Chloe Benjamin
+- The Indispensable PC Hardware Book — Hans-Peter Messmer
 - The Insulted and Humiliated — Fyodor Dostoevsky
 - The Intentional Engineer — Jeff Perry
 - The Interpretation of Financial Statements — Benjamin Graham
 - The Interpretation of Object-Oriented Programming Languages — I. Craig
+- The Invention of Morel — Adolfo Bioy Casares
 - The Invincible — Stanisław Lem
+- The Invisible Life of Addie LaRue — V.E. Schwab
 - The Iron Dragon’s Daughter — Michael Swanwick
+- The Island of Doctor Moreau — H. G. Wells
 - The Japanese Family Storehouse
 - The Joy of Abstraction: an Exploration of Math, Category Theory, and Life — Eugenia Cheng
 - The Judging Eye — R. Scott Bakker
+- The Jungle — Upton Sinclair
+- The Keeper — Tana French
 - The Keepers of the House — Shirley Ann Grau
 - The Kelly Capital Growth Investment Criterion — Leonard C. Maclean
 - The Kill Artist — Daniel Silva
@@ -2512,6 +2791,7 @@
 - The Killing Zone — Paul A Craig
 - The Kindly Ones
 - The Kinetic Theory of Gases — Stephen G. Brush
+- The King Must Die — Mary Renault
 - The Kingkiller Chronicle — Patrick Rothfuss
 - The Kite Runner — Khaled Hosseini
 - The Knife of Never Letting Go 
@@ -2519,8 +2799,11 @@
 - The Labyrinth of the Spirits — Carlos Ruiz Zafón
 - The Last — Hanna Jameson
 - The Last Days of Night — Graham Moore
+- The Last Magician — Lisa Maxwell
 - The Last Question — Isaac Asimov
 - The Last Samurai — Helen DeWitt
+- The Last Unicorn — Peter S. Beagle
+- The Lathe of Heaven — Ursula K. Le Guin
 - The Laundry Files — Charles Stross
 - The Left Hand of Darkness — Ursula K. Le Guin
 - The Legacy of Leonhard Euler — Lokenath Debnath
@@ -2529,7 +2812,9 @@
 - The Leviathan — Rosie Andrews
 - The Liar Paradox and the Towers of Hanoi: The Ten Greatest Math Puzzles of All Time — Marcel Danesi
 - The Library at Mount Char — Scott Hawkins
+- The Library of Babel — Jorge Luis Borges
 - The Licanius Trilogy — James Islington
+- The Life and Opinions of Tristram Shandy, Gentleman — Laurence Sterne
 - The Life-Changing Magic of Not Giving a F*ck — Sarah Knight
 - The Life-Changing Magic of Tidying Up — Marie Kondo
 - The Lifecycle of Software Objects — Ted Chiang
@@ -2542,8 +2827,13 @@
 - The Little Book of Investing Like the Pros — Joshua Pearl
 - The Little Book That Still Beats the Market — Joel Greenblatt
 - The Little Engine That Could — Watty Piper
+- The Little Friend — Donna Tartt
+- The Little Learner — Daniel P. Friedman and Anurag Mendhekar
+- The Little MLer — Matthias Felleisen and Daniel P. Friedman
 - The Little Prince — Antoine de Saint-Exupéry
+- The Little Prover — Daniel P. Friedman and Carl Eastlund
 - The Little Schemer — Daniel P. Friedman; Matthias Felleisen
+- The Little Typer — Daniel P. Friedman and David Thrane Christiansen
 - The Liveship Traders trilogy — Robin Hobb
 - The Lizard King — Jamie Weinstein; Will Rahn
 - The Locked Tomb series — Tamsyn Muir
@@ -2555,6 +2845,7 @@
 - The Lost Daughter — Elena Ferrante
 - The Lost World — Arthur Conan Doyle
 - The Love of Singular Men — Victor Heringer
+- The Lovely Bones — Alice Sebold
 - The Low Down on Going Down — Marcy Michaels; Marie Desalle
 - The Luxury Strategy — Jean-Noël Kapferer and Vincent Bastien
 - The Machine Stops — E.M. Forster
@@ -2563,14 +2854,17 @@
 - The Magnificent Ambersons — Booth Tarkington
 - The Magus — John Fowles
 - The Making of a Manager — Julie Zhuo
+- The Maltese Version — Katy Simpson Smith
 - The Mamba Mentality: How I Play — Kobe Bryant
 - The Mambo Kings Play Songs of Love — Oscar Hijuelos
 - The Man Who Folded Himself — David Gerrold
+- The Man Who Was Thursday — G. K. Chesterton
 - The Man Without Qualities — Robert Musil
 - The Manager's Path: A Guide for Tech Leaders Navigating Growth and Change — Camille Fournier
-- The MANIAC
+- The MANIAC — Benjamín Labatut
 - The Mansion — William Faulkner
 - The March North — Graydon Saunders
+- The Marrow Thieves — Cherie Dimaline
 - The Martian — Andy Weir
 - The Martian Chronicles — Ray Bradbury
 - The Marvelous Thing That Came from a Spring: The Accidental Invention of the Toy That Swept the Nation — Gilbert Ford
@@ -2583,8 +2877,11 @@
 - The Mathematics of Politics — E. Arthur Robinson Jr.; Daniel H. Ullman
 - The Mathematics of Time — Stephen Smale
 - The Mature Optimization Handbook
+- The Maze Runner series — James Dashner
 - The Meaning of Quantum Theory — Jim Baggott
 - The Melancholy of Haruhi Suzumiya
+- The Memory Police — Yōko Ogawa
+- The Merchant and the Alchemist's Gate — Ted Chiang
 - The Metamorphosis — Franz Kafka
 - The Metamorphosis of Prime Intellect — Roger Williams
 - The Metropolitan Man
@@ -2592,11 +2889,13 @@
 - The Millennium Whole Earth Catalog — Howard Rheingold
 - The Mind Illuminated — John Yates; Matthew Immergut; Jeremy Graves
 - The Ministry for the Future — Kim Stanley Robinson
+- The Mirror and the Light — Hilary Mantel
 - The Mistborn Saga
 - The Modern Table
 - The Mom Test — Rob Fitzpatrick
 - The Monkey Wrench Gang — Edward Abbey
 - The Moon Is a Harsh Mistress — Robert A. Heinlein
+- The Mosquito Coast — Paul Theroux
 - The Most Magnificent Thing — Ashley Spires
 - The Mote in God’s Eye — Larry Niven; Jerry Pournelle
 - The Motive — Patrick M. Lencioni
@@ -2609,6 +2908,8 @@
 - The Name of the Wind — Patrick Rothfuss
 - The Narrow Road to the Deep North — Richard Flanagan
 - The Natural Way to Draw — Kimon Nicolaïdes
+- The Nature of Code — Daniel Shiffman
+- The Nature of Computation — Cristopher Moore and Stephan Mertens
 - The Nature of Mathematical Modeling — Neil Gershenfeld
 - The Nature of the Beast — Louise Penny
 - The Neapolitan Novels — Elena Ferrante
@@ -2625,12 +2926,17 @@
 - The New York Trilogy — Paul Auster
 - The Next Whole Earth Catalog — Stewart Brand
 - The Nickel Boys — Colson Whitehead
+- The Night Circus — Erin Morgenstern
 - The Nightingale — Kristin Hannah
 - The Non-Designer's Design Book — Robin Williams; Robin Williams
 - The Non-Runner's Marathon Trainer — David A. Whitsett
+- The Notebook Trilogy — Ágota Kristóf
+- The Novel — James A. Michener
 - The Nude — Kenneth Clark
 - The Obsolete Employee — Michael Russer
+- The Occidental Book of the Dead — T. Geronimo Johnson
 - The Ocean at the End of the Lane — Neil Gaiman
+- The Odessa File — Frederick Forsyth
 - The Odyssey — Homer; Emily Wilson (translator)
 - The Old Man and the Sea — Ernest Hemingway
 - The Old New Thing — Raymond Chen
@@ -2641,6 +2947,7 @@
 - The Optimist's Daughter — Eudora Welty
 - The Oresteia: Agamemnon; The Libation Bearers; The Eumenides — Aeschylus
 - The Origins of Genome Architecture — Michael Lynch
+- The Origins of Language: An Introduction to Evolutionary Linguistics — Joanna Dornbierer-Stuart
 - The Origins of Order — Stuart A. Kauffman
 - The Orphan Master's Son — Adam Johnson
 - The Outsider — Albert Camus
@@ -2653,6 +2960,7 @@
 - The Paper Menagerie and Other Stories — Ken Liu
 - The Paris Apartment — Lucy Foley
 - The Park Bench — Christophe Chabouté
+- The Passion According to G.H. — Clarice Lispector
 - The Pea and the Sun — Leonard M. Wapner
 - The Peace War — Vernor Vinge
 - The People of Sparks
@@ -2665,6 +2973,7 @@
 - The Phoenix Project — Gene Kim; Kevin Behr; George Spafford
 - The Phoenix Project (A Novel About IT, DevOps, and Helping Your Business Win) — Gene Kim
 - The Physical Principles of Thermonuclear Explosives, Inertial Confinement Fusion, and the Quest for Fourth Generation Nuclear Weapons
+- The Physics of Sorrow — Georgi Gospodinov
 - The Physics of the Manhattan Project — B. Cameron Reed
 - The Physiognomy — Jeffrey Ford
 - The Picture of Dorian Gray — Oscar Wilde
@@ -2678,11 +2987,13 @@
 - The Portrait of a Lady — Henry James
 - The Post-Office Girl — Stefan Zweig
 - The Postman — David Brin
+- The Potato Factory — Bryce Courtenay
 - The Power — Naomi Alderman
 - The Power and the Glory — Graham Greene
 - The Power of Full Engagement — Jim Loehr
 - The Power of Intuition: How to Use Your Gut Feelings to Make Better Decisions at Work — Gary Klein
 - The Power of Logic — Frances Howard-Snyder; Daniel Howard-Snyder; Ryan Wasserman
+- The Power of One — Bryce Courtenay
 - The Power of the Dog — Don Winslow
 - The Powers of the Earth — Travis J.I. Corcoran
 - The Practice of Adaptive Leadership: Tools and Tactics for Changing your Organisation and the World — Ronald A. Heifetz; Alexander Grashow; Marty Linsky
@@ -2690,6 +3001,8 @@
 - The Practice of Programming — Brian W. Kernighan
 - The Pragmatic Programmer — Andrew Hunt; David Thomas
 - The Presentation Secrets of Steve Jobs: How to Be Insanely Great in Front of Any Audience — Carmine Gallo
+- The Prince of Nothing — R. Scott Bakker
+- The Prince of Tides — Pat Conroy
 - The Princess Bride — William Goldman
 - The Princeton Companion to Applied Mathematics — Nicholas J. Higham et al. (editors)
 - The Princeton Companion to Mathematics — Timothy Gowers; June Barrow-Green; Imre Leader (editors)
@@ -2703,27 +3016,36 @@
 - The Punishings — H. R. Bellicosa
 - The Quantum Theory: Origins and Ideas — Carl S. Helrich
 - The Rachel Incident — Caroline O'Donoghue
+- The Radiance — Ayad Akhtar
 - The Ragged-Trousered Philanthropists — Robert Tressell
 - The Rain Forests of Home — Peter K. Schoonmaker
 - The Random House Handbook — Frederick Crews
 - The Rapture of the Nerds — Cory Doctorow; Charles Stross
+- The Rats — James Herbert
+- The Raw Shark Texts — Steven Hall
 - The Razor’s Edge — W. Somerset Maugham
 - The Real and the Complex — Jeremy J. Gray
 - The Real Estate Game — William J. Poorvu
 - The Realm of the Gods — Tamora Pierce
+- The Reasoned Schemer — Daniel P. Friedman, William E. Byrd and Oleg Kiselyov
 - The Red and the Black — Stendhal
+- The Red Tent — Anita Diamant
 - The Remains of the Day — Kazuo Ishiguro
+- The Renovation — Kenan Orhan
 - The Rest of Us Just Live Here
 - The Return of the Condor Heroes — Jin Yong
 - The Return of the King — J. R. R. Tolkien
 - The Richest Man in Babylon — George Clason
+- The Rings of Saturn — W. G. Sebald
 - The Rising Sea: Foundations of Algebraic Geometry — Ravi Vakil
+- The River Is Waiting — Wally Lamb
 - The Road — Cormac McCarthy
 - The Road Home — Jim Harrison
 - The Robert Collier Letter Book — Robert Collier
 - The Rose Society — Marie Lu
 - The Rosie Effect — Graeme Simsion
 - The Rosie Project — Graeme Simsion
+- The Rules of Backyard Cricket — Jock Serong
 - The Rules of Fortune — Danielle Prescod
 - The Rum Diary — Hunter S. Thompson
 - The Sailor Who Fell from Grace with the Sea — Yukio Mishima
@@ -2731,7 +3053,9 @@
 - The Salmon of Doubt: Hitchhiking the Galaxy One Last Time — Douglas Adams
 - The Sandman — Neil Gaiman
 - The Satanic Verses — Salman Rushdie
+- The Scarlet Pimpernel — Baroness Orczy
 - The Scelbi-Byte Primer — Nat Wadsworth
+- The Schopenhauer Cure — Irvin D. Yalom
 - The Science of Hitting — Ted Williams and John Underwood
 - The Science of Scaling — Benjamin Hardy; Blake Erickson
 - The Science of Storytelling — Will Storr
@@ -2739,15 +3063,18 @@
 - The Scribe Method — Tucker Max; Zach Obront
 - The Sea of Fertility — Yukio Mishima
 - The Sea-Wolf — Jack London
+- The Sea, the Sea — Iris Murdoch
 - The Search for the Elements — Isaac Asimov
 - The Seasoned Schemer — Daniel P. Friedman; Matthias Felleisen
 - The Seasons of Thomas Tebo — John Nagenda
 - The Second Sleep — Robert Harris
 - The Secret Commonwealth — Philip Pullman
+- The Secret History — Donna Tartt
 - The Secret of Selling Anything — Harry Browne
 - The Secret Science Alliance and the Copycat Crook — Eleanor Davis
 - The Secret Subway — Shana Corey and Red Nose Studio
 - The Secrets of Story — Matt Bird
+- The Sellout — Paul Beatty
 - The Sense of Structure — George Gopen
 - The Sense of Style — Steven Pinker
 - The Seven Husbands of Evelyn Hugo — Taylor Jenkins Reid
@@ -2768,6 +3095,7 @@
 - The Signature of All Things — Elizabeth Gilbert
 - The Silent Patient — Alex Michaelides
 - The Silmarillion — J. R. R. Tolkien
+- The Silo Saga — Hugh Howey
 - The Sirens of Titan — Kurt Vonnegut
 - The Site Reliability Workbook: Practical Ways to Implement SRE — Betsy Beyer
 - The Smiling Proud Wanderer — Jin Yong
@@ -2779,6 +3107,7 @@
 - The Sopranos Sessions — Matt Zoller Seitz & Alan Sepinwall
 - The Sorcerer’s House — Gene Wolfe; Dirk Berger; Tim Powers
 - The Sound and the Fury — William Faulkner
+- The Source — James A. Michener
 - The Sparrow — Mary Doria Russell
 - The Specialist — Charles Sale
 - The Spy Who Came In From The Cold — John le Carré
@@ -2798,6 +3127,7 @@
 - The Story of Spin — Sin-Itiro Tomonaga
 - The Strange Bird — Jeff VanderMeer
 - The Stranger — Albert Camus
+- The Street — Ann Petry
 - The Structure and Evolution of Stars — Eldridge and Tout
 - The Structure of Magic — Richard Bandler; John Grinder
 - The Subtle Knife — Philip Pullman
@@ -2814,18 +3144,22 @@
 - The Tartar Steppe — Dino Buzzati
 - The Tattooist of Auschwitz (The Tattooist of Auschwitz, #1) — Heather Morris
 - The TCP/IP Guide — Charles Kozierok
+- The Telling — Ursula K. Le Guin
 - The Temple of the Golden Pavilion — Yukio Mishima
 - The Ten Thousand Doors of January — Alix E. Harrow
 - The Terminal List — Jack Carr
 - The Terraformers
+- The Terror — Dan Simmons
 - The Theoretical Minimum — Leonard Susskind and collaborators
 - The Theoretical Minimum: What You Need to Know to Start Doing Physics — Leonard Susskind & George Hrabovsky
 - The Things They Carried — Tim O'Brien
+- The Things We Never Say — Elizabeth Strout
 - The Third Manifesto — C. J. Date; Hugh Darwen
 - The Thousand and One Nights
 - The Thousand Autumns of Jacob De Zoet — David Mitchell
 - The Thousandfold Thought — R. Scott Bakker
 - The Three Musketeers series — Alexandre Dumas
+- The Three Stigmata of Palmer Eldritch — Philip K. Dick
 - The Three-Body Problem — Cixin Liu
 - The Three-Body Problem (Remembrance of Earth’s Past, #1) — Liu Cixin
 - The Three-Body Problem (Trilogy) — Liu Cixin
@@ -2853,11 +3187,13 @@
 - The Unholy Consult
 - The Unicorn Project — Gene Kim
 - The UNIX Programming Environment — Brian W. Kernighan
+- The Unmagical Life of Briar Jones — Lex Croucher
 - The Unpublished David Ogilvy — David Ogilvy, edited by Joel Raphaelson
 - The Unstoppable Garrett Morgan: Inventor, Entrepreneur, Hero — Joan Dicicco, Ebony Glenn
 - The Up-and-Under series — A. Deborah Baker
 - The Upward Spiral: Using Neuroscience to Reverse the Course of Depression, One Small Change at a Time — Alex Korb
 - The Utopians trilogy
+- The Very Hungry Caterpillar — Eric Carle
 - The Visual Display of Quantitative Information — Edward R. Tufte
 - The Wallet of Kai Lung — Ernest Bramah
 - The Wallet of Kai Lung (Kai Lung #1) — Ernest Bramah
@@ -2866,6 +3202,7 @@
 - The War of the Worlds — H. G. Wells
 - The Warden — Anthony Trollope
 - The Water Knife — Paolo Bacigalupi
+- The Waves — Virginia Woolf
 - The Way of Kings — Brandon Sanderson
 - The Way of the Linguist — Steve Kaufmann
 - The Way Things Work Now — David Macaulay
@@ -2887,7 +3224,9 @@
 - The Wise Man’s Fear — Patrick Rothfuss
 - The Witches: Three Tales of Sorcery — Françoise Mallet-Joris
 - The Wizardry Compiled — Rick Cook
+- The Wonderful Story of Henry Sugar — Roald Dahl
 - The Word for World Is Forest — Ursula K. Le Guin
+- The World According to Garp — John Irving
 - The World Copper Factbook 2021 — International Copper Study Group
 - The World Is Not Enough — Zoé Oldenbourg
 - The World of Edena — Moebius
@@ -2898,13 +3237,16 @@
 - The Yearling — Marjorie Kinnan Rawlings
 - The Young Elites series — Marie Lu
 - The Zenith Angle — Bruce Sterling
+- Theo of Golden — Allen Levi
 - Theoretical Aerodynamics — L. M. Milne-Thomson
 - Theoretical Astrophysics Volumes 1, 2, and 3 — Padmanabhan
 - Theoretical Concepts in Physics — M. S. Longair
+- Theories of Race and Racism: A Reader — Les Back and John Solomos
 - Theory of Bastards — Audrey Schulman
 - Theory of Games and Economic Behavior — John von Neumann; Oskar Morgenstern
 - Theory of Groups and Quantum Mechanics — Hermann Weyl
 - Theory of Oscillators — A. A. Andronov; A. A. Vitt; S. E. Khaikin
+- There Are Rivers in the Sky — Elif Shafak
 - There Is No Antimemetics Division — qntm
 - There There — Tommy Orange
 - Thermal Physics — Kittel and Cromer
@@ -2923,6 +3265,8 @@
 - Thinking with Type — Ellen Lupton
 - This Is How You Lose the Time War — Amal El-Mohtar; Max Gladstone
 - This Is Marketing — Seth Godin
+- This Is Where the Serpent Lives — Daniyal Mueenuddin
+- This Way for the Gas, Ladies and Gentlemen — Tadeusz Borowski
 - Three Famous Short Novels — William Faulkner
 - Three Jews — Yuri Mukhin
 - Three Men in a Boat — Jerome K. Jerome
@@ -2930,9 +3274,11 @@
 - Thud! (Discworld, #34; City Watch, #7) — Terry Pratchett
 - Thus Spoke Zarathustra — Friedrich Nietzsche
 - Tigana — Guy Gavriel Kay
+- Tigerman — Nick Harkaway
 - TIHKAL
 - Till We Have Faces — C. S. Lewis
 - Time — Stephen Baxter
+- Time Regained — Marcel Proust
 - Timeless Thomas: How Thomas Edison Changed Our Lives — Gene Barretta
 - Timeline of World History — Matt Baker; John Andrews (editors)
 - Timelines of World History: A Gorgeously Illustrated Guide with Key Dates from the Stone Age to the Year 2000 for Children (Ages 9-12) (Where's the...) — Jane Chisholm
@@ -2943,11 +3289,13 @@
 - Tipping Points — Liz Wheeler
 - Titan — Robert Kroese
 - Titanium Noir — Nick Harkaway
+- Titus Groan — Mervyn Peake
 - To Kill a Mockingbird — Harper Lee
 - To the Lighthouse — Virginia Woolf
 - Toilet Training in Less Than A Day — Nathan Azrin
 - Toll the Hounds — Steven Erikson
 - Tom Swan and the Head of St. George — Christian Cameron
+- Tom’s Crossing — Mark Z. Danielewski
 - Tomorrow, and Tomorrow, and Tomorrow — Gabrielle Zevin
 - Too Like the Lightning — Palmer
 - Topics in Algebra — I. N. Herstein
@@ -2956,10 +3304,12 @@
 - Topology, Geometry and Gauge Fields: Foundations — Gregory L. Naber
 - Total Immersion: The Revolutionary Way To Swim Better, Faster, and Easier — Terry Laughlin
 - Total Value Optimization: Transforming Your Global Supply Chain Into a Competitive Weapon — Steven J. Bowen
+- Tower of Babylon — Ted Chiang
 - Traction — Gino Wickman
 - Trader Vic — Victor Sperandeo
 - Trading Under Fire — Major Gonzo
 - Trance-formations — Richard Bandler; John Grinder
+- Transcription — Ben Lerner
 - Trapped in a Video Game: The Complete Series — Dustin Brady
 - Traveler's Gate — Will Wight
 - Travels with My Aunt — Graham Greene
@@ -2967,6 +3317,7 @@
 - Tress of the Emerald Sea — Brandon Sanderson
 - Tribology and Mechanics of Magnetic Storage Devices — Bhushan, Bharat
 - Tribology: Friction and Wear of Engineering Materials — Ian M. Hutchings
+- Trinity — Leon Uris
 - Trout Fishing in America — Richard Brautigan
 - True Believer — Jack Carr
 - True Grit — Charles Portis
@@ -2991,9 +3342,12 @@
 - UML Distilled — Martin Fowler
 - Un Lun Dun — China Miéville
 - Uncle Petros and Goldbach's Conjecture — Apostolos Doxiadis
+- Uncle Tom’s Cabin — Harriet Beecher Stowe
 - Uncommon Type: Some Stories — Tom Hanks
 - Unconventional Success — David F. Swensen
+- Under the Dome — Stephen King
 - Undermajordomo Minor — Patrick deWitt
+- Understand — Ted Chiang
 - Understanding Physics — Isaac Asimov
 - Understanding Semiconductors — Corey Richard
 - Underworld — Don DeLillo
@@ -3002,6 +3356,8 @@
 - Unitary Group Representations in Physics, Probability, and Number Theory — George Mackey
 - Universe: The Definitive Visual Guide — DK; Martin Rees (consultant)
 - Unix and Linux System Administration Handbook — Evi Nemeth, Garth Snyder, et al.
+- UNIX Internals: The New Frontiers — Uresh Vahalia
+- UNIX Systems for Modern Architectures — Curt Schimmel
 - Unravelling Complexity — ed. Shyam Wuppuluri & Francisco Doria
 - Unsheltered — Barbara Kingsolver
 - Unsong
@@ -3012,6 +3368,7 @@
 - Useful Belief — Chris Helder
 - Utopia — Thomas More
 - V for Vendetta — Alan Moore; David Lloyd
+- V. — Thomas Pynchon
 - Vacuum Mechatronics — Beni, Gerardo
 - Valid — Chris Bergeron
 - VALIS — Philip K. Dick
@@ -3040,6 +3397,7 @@
 - Ward — Wildbow
 - Ware Tetralogy — Rudy Rucker
 - Warlock — Oakley Hall
+- Washington Square — Henry James
 - Wasp Factory — Iain Banks
 - Watchmen — Alan Moore; Dave Gibbons
 - Watership Down — Richard Adams
@@ -3047,10 +3405,13 @@
 - Way Station — Clifford D. Simak
 - Wayfarers series — Becky Chambers
 - Ways of Seeing — John Berger
+- We (the People of the United States) — Joshua Bennett
 - We Are Legion (We Are Bob) — Dennis E. Taylor
+- We Begin at the End — Chris Whitaker
 - We Have Always Lived in the Castle — Shirley Jackson
 - We Need To Talk: How to Have Conversations That Matter — Celeste Headlee
 - Wealth of Wisdom — Tom McCullough
+- Weavingshaw — Heba Al-Wasity
 - Web Typography
 - Wedge’s Gamble
 - Weekend Language — Andy Craig & Dave Yewman
@@ -3060,9 +3421,14 @@
 - What We Talk About When We Talk About Love — Raymond Carver
 - When Cultures Collide: Leading Across Cultures — Richard Lewis
 - When I Say No, I Feel Guilty — Manuel J. Smith
+- When Nietzsche Wept — Irvin D. Yalom
 - When We Cease to Understand the World — Benjamín Labatut
+- Where the Crawdads Sing — Delia Owens
+- Where the Red Fern Grows — Wilson Rawls
 - Whisky Classified — Wishart, David Dr
+- Whistler — Ann Patchett
 - White Noise — Don DeLillo
+- White Oleander — Janet Fitch
 - Who — Geoff Smart
 - Who Can Be Happy and Free in Russia — Nikolay A. Nekrasov
 - Who Moved My Cheese? — Spencer Johnson
@@ -3075,6 +3441,7 @@
 - Whole Earth Catalog — Stewart Brand (editor)
 - Whole Earth Epilog — Stewart Brand
 - Whoosh!: Lonnie Johnson's Super-Soaking Stream of Inventions — Chris Barton, Don Tate
+- Why Am I Like This? — Sabrina Zohar
 - Why Are We Yelling?: The Art of Productive Disagreement — Buster Benson
 - Why's Poignant Guide to Ruby — Why The Lucky Stiff
 - Wie der Bundesrat die Schweiz regiert: Und weshalb es trotzdem funktioniert — Walter Thurnherr
@@ -3097,6 +3464,7 @@
 - Women in Science: 50 Fearless Pioneers Who Changed the World — Rachel Ignotofsky
 - Women Who Count: Honoring African American Women Mathematicians — Shelly M. Jones
 - Wonder — R. J. Palacio
+- Wonder Boys — Michael Chabon
 - Wool — Hugh Howey
 - Wool series — Hugh Howey
 - Words That Work: It’s Not What You Say, It’s What People Hear — Frank I. Luntz
@@ -3104,6 +3472,7 @@
 - Working Effectively with Legacy Code — Michael Feathers
 - World Energy Investment — International Energy Agency
 - World Energy Outlook — International Energy Agency
+- World War Z — Max Brooks
 - Worm (Parahumans, #1)
 - Write Useful Books — Rob Fitzpatrick
 - Writing Efficient Programs — Jon Bentley
@@ -3119,6 +3488,7 @@
 - Yamaha XJ600 SECA II 92-98 (Clymer Motorcycle Repair) — Clymer Publications
 - Yellowface — R. F. Kuang
 - Yes! 50 Scientifically Proven Ways to Be Persuasive — Noah J. Goldstein; Steve J. Martin; Robert B. Cialdini
+- Yesteryear — Caro Claire Burke
 - You Can Negotiate Anything — Herb Cohen
 - You, Inc - The Art of Selling Yourself — Harry Beckwith and Christine Clifford Beckwith
 - Your Memory — Kenneth L. Higbee
@@ -3126,5 +3496,7 @@
 - Yumi and the Nightmare Painter — Brandon Sanderson
 - Zen of Assembly Language — Michael Abrash
 - Zen of Code Optimization — Michael Abrash
+- Zen of Graphics Programming — Michael Abrash
 - Zero History — William Gibson
+- Zima Blue — Alastair Reynolds
 - 空ろの箱と零のマリア 1 — Eiji Mikage

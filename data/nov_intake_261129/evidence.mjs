@@ -1,0 +1,9 @@
+import fs from 'node:fs';
+const d='data/nov_intake_261129',r=n=>JSON.parse(fs.readFileSync(d+'/'+n)),wr=(f,x)=>fs.writeFileSync(d+'/'+f,JSON.stringify(x,null,2));
+const clean=s=>(s||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&#0?39;|&apos;/g,"'").replace(/&quot;/g,'"').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim(),norm=s=>clean(s).toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim(),base=s=>norm(s.split(/:| — | \(/)[0]).replace(/^(a|an|the) /,'');
+let shop=fs.readFileSync(d+'/raw/bookshop.txt','utf8').split(/<article\s+class="product-list__wrapper"/).slice(1).map(z=>{let s=z.split('</article>')[0];return {name:clean(s.match(/<h2 class="product-list__title">([\s\S]+?)<\/h2>/)?.[1]),author:clean(s.match(/class="product-list__author">([\s\S]+?)<\/div>/)?.[1]),isbn:s.match(/href="\/book\/(\d{13})/)?.[1],year:s.match(/<time datetime="(\d{4})/)?.[1],review:clean(s.match(/class="product-list__description">([\s\S]+?)<\/div>/)?.[1]),format:clean(s.match(/class="product-list__binding">([\s\S]+?)<\/div>/)?.[1])};});
+const rows=r('editorial.json'),data=[];function match(a,b){return base(a.title)===base(b.title)&&norm(a.author).split(' ').some(t=>t.length>2&&norm(b.author).split(' ').includes(t));}
+for(const b of rows){let v=data.find(z=>match(z,b));if(!v){v={title:b.title,author:b.author,sources:[],entries:[]};data.push(v);}v.sources.push(b.source);v.entries.push(b);}
+for(const x of data){const selected=shop.find(s=>match(x,{title:s.name,author:s.author}));if(selected)x.shop={...selected,url:'https://brooklinebooksmith.com/book/'+selected.isbn};x.name=x.shop?.name.split(/: A Novel$/i)[0]||x.title;}
+wr('editorial-works.json',data);
+console.log('editorial identities',data.length,'Brookline matches',data.filter(x=>x.shop).length);

@@ -1,0 +1,37 @@
+import fs from 'node:fs';
+const root='data/nov_intake_261129/',load=n=>JSON.parse(fs.readFileSync(root+n+'.json')),save=(n,v)=>fs.writeFileSync(root+n+'.json',JSON.stringify(v,null,2)+'\n');
+const hosts=new Set(['www.penguinrandomhouse.com','www.hachettebookgroup.com','www.simonandschuster.com','us.macmillan.com','www.hachettebooks.com','www.penguinrandomhousehighereducation.com','www.hup.harvard.edu','wwnorton.com','www.wwnorton.com','www.basicbooks.com','www.beacon.org','www.harpercollins.com','www.bloomsbury.com','www.penguinrandomhouseaudio.com','www.routledge.com','www.penguinrandomhouse.ca','www.hmhbooks.com','theexperimentpublishing.com','www.publicaffairsbooks.com','press.princeton.edu','www.grandcentralpublishing.com','www.littlebrown.com','www.pegasusbooks.com','www.harperacademic.com','www.hachette.co.uk','www.penguin.co.uk','www.penguinrandomhousehighereducation.com','www.penguinrandomhouseinternational.com']);
+const norm=s=>String(s||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim(),main=s=>norm(String(s||'').split(/[:—]/)[0]).replace(/^(the|an|a) /,''),source=z=>z.sourceIds||[],isbn10=x=>{if(!/^978\d{10}$/.test(x))return null;let s=x.slice(3,12),sum=[...s].reduce((sum,c,i)=>sum+(10-i)*Number(c),0),last=(11-sum%11)%11;return s+(last===10?'X':String(last));};
+const unresolved=new Set(load('purchase-links-attempts').filter(x=>!x.resolved).map(x=>x.id)),works=load('decisions').filter(z=>unresolved.has(z.id)&&!source(z).some(s=>[311,312,313,314].includes(s))),lookup=new Map(works.map(z=>[main(z.title)+'|'+norm(z.author),z])),fields=load('accepted-fields'),urls=new Map(),authority=new Map();
+function add(z,u,f){
+ try{let a=new URL(u);if(a.protocol!=='https:'||!hosts.has(a.hostname)||a.pathname.split('/').filter(Boolean).length<2||/\.(pdf|jpe?g|zip|png|xml)$|\/(?:author[s]?|search|events|collection[s]?|press-room|articles?|blog)\//i.test(a.pathname))return;
+ const key=z.id+' '+a.hostname;let list=authority.get(key)||new Set();a.hash='';a.search='';
+ const val=a.href.replace(/\/$/,'');if(list.size>=2&&!list.has(val))return;list.add(val);authority.set(key,list);if(!urls.has(val))urls.set(val,new Set());urls.get(val).add(z.id);
+ }catch{}
+}
+for(let z of works){for(let u of z.review.evidence.split(/\s+/))add(z,u);for(let x of fields.filter(o=>o.id===z.id))add(z,x.url);}
+for(let f of fs.readdirSync(root+'raw/metadata')){let doc=JSON.parse(fs.readFileSync(root+'raw/metadata/'+f,'utf8'));for(let [t,a] of doc.books||[]){let z=lookup.get(main(t)+'|'+norm(a));if(!z)continue;for(let c of doc.citations||[])if((' '+norm(c.title)+' ').includes(' '+main(t)+' '))add(z,c.url);}}
+const products=new Map(),attempts=new Map();let entries=[...urls],byId=new Map(works.map(z=>[z.id,z]));
+const decode=s=>String(s||'').replace(/&(?:amp|quot|#39|apos|lt|gt);/g,k=>({'&amp;':'&','&quot;':'"','&#39;':"'",'&apos;':"'",'&lt;':'<','&gt;':'>'}[k])).replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n));
+const safeText=s=>decode(String(s||'').replace(/<[^>]+>/g,' ')).replace(/\s+/g,' ').trim();
+const pri=z=>[/(?:paperback|softcover|softback)/i.test(z.format)?0:/(?:hardcover|hardback|cloth)/i.test(z.format)?1:2,z.url.includes('amazon.de/')?0:1];
+function better(a,b){let x=pri(a),y=pri(b);return x[0]<y[0]||x[0]===y[0]&&x[1]<y[1];}
+function addProof(w,u,format,evidenceURL,evidence,publisher,method){
+ if(!format||!u||!/^https:\/\/www\.amazon\.(de|com)\/dp\/[A-Z0-9]{10}$/.test(u))return;
+ const item={id:w.id,title:w.title,author:w.author,url:u,format:format+'; publisher identifies the Amazon edition, stock unconfirmed',evidenceURL,sourceText:evidence,retrieved:'2026-11-29',verificationMethod:method,publisher};
+ if(!products.has(w.id)||better(item,products.get(w.id)))products.set(w.id,item);
+}
+const suitable=(w,t,a)=>{let k=main(t),want=main(w.title);if(!k||!want||!(k===want||norm(t)===norm(w.title)))return false;let surnames=String(w.author).replace(/\s*\((?:editor|ed\.)\)\s*/gi,'').split(/;| and |, /).map(v=>norm(v).split(' ').at(-1)).filter(x=>x&&x.length>=3);return surnames.some(v=>(' '+norm(a)+' ').includes(' '+v+' '));};
+function readPage(w,url,html){
+ for(let m of html.matchAll(/var format\d+\s*=\s*(\{[^\n]+?\});/gi)){let data;try{data=JSON.parse(m[1]);}catch{continue;}for(const b of Object.values(data)){let asin=b.vendorIds?.Amazon,isbn=String(b.isbn||''),format=b.format?.name||b.format?.description;if(!suitable(w,b.title,b.author)||!format||!/paperback|hardcover|ebook|hardback|softcover/i.test(format)||!asin||!/^([A-Z0-9]{10})$/.test(asin)||(/^\d/.test(asin)&&isbn10(isbn)&&isbn10(isbn)!==asin)||/large print|abridged|spanish edition|german edition|teacher.s guide/i.test(b.title+' '+(b.format?.description||'')))continue;addProof(w,'https://www.amazon.com/dp/'+asin,format,url,[b.title,b.author,format,'ISBN '+isbn,'Amazon vendor ID '+asin].join(' | '),'Penguin Random House','publisher-supplied Amazon product identifier');}}
+ const ld=[];function flat(o){if(!o||typeof o!=='object')return;if(Array.isArray(o))o.forEach(flat);else{if(o['@type']&&[o['@type']].flat().some(y=>/Book|Product/i.test(y)))ld.push(o);if(o['@graph'])flat(o['@graph']);}}
+ for(let m of html.matchAll(/<script\b[^>]*ld\+json[^>]*>([\s\S]*?)<\/script>/gi)){try{flat(JSON.parse(m[1]));}catch{}}
+ const links=[...html.matchAll(/href\s*=\s*["'](https?:\/\/(?:www\.)?amazon\.(?:com|de)\/[^"'\s<>]*)["']/gi)].map(m=>decode(m[1])).map(u=>({u,id:u.match(/\/(?:dp|gp\/product)\/([a-z0-9]{10})/i)?.[1]})).filter(o=>o.id);
+ for(let b of ld){const a=[b.author||b.creator||[]].flat().map(y=>typeof y==='string'?y:y.name).join(' and '),isbn=String(b.isbn||b.sku||b.gtin13||'').replace(/[^0-9X]/ig,''),format=String(b.bookFormat||'').split('/').at(-1);if(!suitable(w,b.name||b.headline,a)||!format||!/paperback|hardcover|ebook|hardback|softcover/i.test(format))continue;
+ for(let {u,id} of links){if(isbn10(isbn)!==id)continue;const market=new URL(u).hostname.replace(/^www\./,'');addProof(w,'https://www.'+market+'/dp/'+id,format,url,[b.name,a,format,'ISBN '+isbn,'Publisher retailer link '+u].join(' | '),new URL(url).hostname,'publisher link to matching Amazon product');}}
+}
+if(process.argv.includes('--plan')){console.log(works.length,'titles',urls.size,'publisher pages',Object.entries(Object.groupBy(entries,x=>new URL(x[0]).hostname)).map(([h,l])=>[h,l.length]));process.exit();}
+let index=0,failures=new Map();
+await Promise.all(Array.from({length:4},async()=>{while(index<entries.length){let [url,ids]=entries[index++],host=new URL(url).hostname;if((failures.get(host)||0)>=3){attempts.set(url,{status:'publisher inaccessible in prior requests',ids:[...ids]});continue;}try{const res=await fetch(url,{signal:AbortSignal.timeout(9500),headers:{'User-Agent':'Mozilla/5.0 (compatible; public bibliography edition check)'}});let status=res.status;attempts.set(url,{status,ids:[...ids]});if(!res.ok){if([403,429].includes(status))failures.set(host,1+(failures.get(host)||0));continue;}if(!hosts.has(new URL(res.url).hostname))continue;let text=await res.text();if(text.length>6000000)continue;for(let id of ids)readPage(byId.get(id),res.url,text);}catch(e){attempts.set(url,{status:e.name,ids:[...ids]});}}}));
+save('purchase-publisher-community',[...products.values()]);save('purchase-publisher-community-attempts',Object.fromEntries(attempts));console.log('Publisher checks',attempts.size,'positive editions',products.size);
+

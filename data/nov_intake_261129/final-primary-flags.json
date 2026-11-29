@@ -1,0 +1,95 @@
+[
+  {
+    "id": null,
+    "title": "Batavia",
+    "field": "amazon",
+    "url": "https://www.amazon.com/Batavia-Peter-FitzSimons/dp/1864711345",
+    "count": 1767,
+    "reason": "The title and author match the catalog entry q0561, but the accepted metadata is unlinked.",
+    "replacement": {
+      "id": "q0561",
+      "title": "Batavia",
+      "author": "Peter FitzSimons",
+      "field": "amazon",
+      "count": 1767,
+      "url": "https://www.amazon.com/Batavia-Peter-FitzSimons/dp/1864711345",
+      "retrieved": "2026-11-29",
+      "heading": "Batavia: FitzSimons, Peter: 9781864711349: Amazon.com: Books",
+      "sourceText": "FitzSimons (Author). 4.4 out of 5 stars (1,767)."
+    }
+  },
+  {
+    "id": "nov-db0b1ba0cf4b",
+    "title": "Vanishing Sands",
+    "field": "references",
+    "url": "https://librarycatalog.ecu.edu/catalog/6644337",
+    "count": 33,
+    "reason": "The accepted record uses an obsolete identity and omits Norma J. Longo and Hannah L. Hayes. Match the corrected six-author identity to the same ECU volume.",
+    "replacement": {
+      "id": "nov-9f2a0d30477b",
+      "title": "Vanishing Sands: Losing Beaches to Mining",
+      "author": "Orrin H. Pilkey, Norma J. Longo, William J. Neal, Nelson G. Rangel-Buitrago, Keith C. Pilkey and Hannah L. Hayes",
+      "field": "references",
+      "count": 33,
+      "url": "https://librarycatalog.ecu.edu/catalog/6644337",
+      "edition": "https://librarycatalog.ecu.edu/catalog/6644337",
+      "format": "print volume",
+      "retrieved": "2026-11-29",
+      "heading": "Vanishing Sands: Losing Beaches to Mining — ECU Libraries",
+      "sourceText": "Includes bibliographical references (pages [201]-233) and index.",
+      "ranges": [
+        {
+          "start": 201,
+          "end": 233,
+          "label": "Bibliographical references"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nov-718efd5849e6",
+    "title": "Narrative of the Most Extraordinary and Distressing Shipwreck of the Whale-Ship Essex",
+    "field": "pages",
+    "url": "https://mysite.du.edu/~ttyler/ploughboy/1821%20-%20Owen%20Chase%20-%20Essex%20Narrative.htm",
+    "count": 128,
+    "reason": "The source is Tom Tyler's personal whaling anthology, misidentified as a publisher record. The same historical W. B. Gilley edition and count appear in Open Library.",
+    "replacement": {
+      "field": "pages",
+      "count": 128,
+      "edition": "OL59224141M",
+      "format": "print volume",
+      "year": 1821,
+      "url": "https://openlibrary.org/works/OL43456631W/Narrative_of_the_most_extraordinary_and_distressing_shipwreck_of_the_whale-ship_Essex_of_Nantucket?edition=key%3A%2Fbooks%2FOL59224141M&mode=all",
+      "retrieved": "2026-11-29",
+      "heading": "Narrative of the Most Extraordinary and Distressing Shipwreck of the Whale-Ship Essex — Owen Chase",
+      "sourceText": "1821. W.B. Gilley. Pages: 128."
+    }
+  },
+  {
+    "id": "nov-b3218524bed9",
+    "title": "Sea People: The Puzzle of Polynesia",
+    "field": "pages",
+    "url": "https://books.google.com/books/about/Sea_People.html?id=YYlfDwAAQBAJ",
+    "count": 384,
+    "reason": "The cited ISBN 9780062060891 is for Harper's ebook. The UK hardback carries the same author, alternate subtitle, and page count.",
+    "replacement": {
+      "field": "pages",
+      "count": 384,
+      "edition": "9780008339012",
+      "format": "hardcover",
+      "year": 2019,
+      "url": "https://books.google.com/books?id=0YtKvwEACAAJ",
+      "retrieved": "2026-11-29",
+      "heading": "Sea People: In Search of the Ancient Navigators of the Pacific — Christina Thompson",
+      "sourceText": "Christina Thompson. William Collins, 2019. 384 pages. ISBN 0008339015, 9780008339012."
+    }
+  },
+  {
+    "id": "nov-56229cb8a033",
+    "title": "Suing the Kremlin",
+    "field": "pages",
+    "url": "https://books.google.com/books/about/Suing_the_Kremlin.html?id=PS12EQAAQBAJ",
+    "count": 294,
+    "reason": "Swift Press identifies the cited ISBN 9781800755079 as the ebook. The hardcover is 9781800755062. Its publisher's advance catalog gives 304 pages, a postpublication bookseller reports 294, and a separate Google Books record reports 306. The ebook cannot establish a verified print-edition count. Publisher identifiers: https://swiftpress.com/book/suing-the-kremlin/ ."
+  }
+]

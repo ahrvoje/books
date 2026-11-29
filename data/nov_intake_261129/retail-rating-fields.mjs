@@ -1,0 +1,8 @@
+import fs from 'node:fs';
+const dir='data/nov_intake_261129/',read=n=>JSON.parse(fs.readFileSync(dir+n+'.json')),accepted=read('accepted-fields').filter(x=>x.field==='amazon'),seen=new Set(accepted.map(v=>v.id)),rejects=read('metadata-manual-rejects'),products=read('purchase-complete'),idx=new Map(),hits=new Map();
+const asin=u=>u?.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})(?:[\/?%#]|$)/i)?.[1];
+for(const p of products)if(!seen.has(p.id)&&/^https:\/\/(?:www\.)?amazon\.com\//i.test(p.url)&&asin(p.url))idx.set(asin(p.url),p);
+for(const f of fs.readdirSync(dir+'raw/metadata')){let raw=read('raw/metadata/'+f.slice(0,-5));for(const c of raw.citations||[]){if(!/^https?:\/\/(?:www\.)?amazon\.com\//i.test(c.url))continue;let id=asin(c.url),w=idx.get(id);if(!w||hits.has(w.id)||/audiobook|audible/i.test(w.format+' '+c.title)||/and Shadows on the Grass/i.test(c.title))continue;let s=c.content||'',vals=[...s.matchAll(/\b([0-9][0-9,]*)\s+global ratings\b/gi)],m=vals[0];if(!m||new Set(vals.map(v=>v[1])).size!==1)continue;let count=Number(m[1].replaceAll(',',''));if(rejects.some(r=>r.title===w.title&&r.field==='amazon'&&asin(r.url)===id&&r.count===count))continue;let src=s.slice(0,750)+'\n[...]\n'+s.slice(Math.max(0,m.index-190),m.index+200);hits.set(w.id,{id:w.id,title:w.title,author:w.author,field:'amazon',count,edition:id,format:w.format,url:'https://www.amazon.com/dp/'+id,heading:c.title,sourceText:src,retrieved:raw.at?.slice(0,10)||'2026-11-29',file:f,editionEvidence:w.evidenceURL});}}
+fs.writeFileSync(dir+'retail-rating-fields.json',JSON.stringify([...hits.values()],null,2)+'\n');console.log([...hits.values()].map(z=>[z.title,z.author,z.count,z.heading]));
+
+
