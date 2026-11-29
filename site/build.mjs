@@ -259,9 +259,9 @@ export function portableDataset(dataset) {
       edition: edition(b.edition),
       bonusAssessment: pick(b.bonusAssessment, 'reason'),
       referencePages: {
-        ...pick(b.referencePages, 'pages confidence url limitation reason'),
+        ...pick(b.referencePages, 'pages confidence url limitation reason translatedEdition'),
         edition: pick(b.referencePages.edition, 'id'),
-        ranges: b.referencePages.ranges?.map(r => pick(r, 'label start end'))
+        ranges: b.referencePages.ranges?.map(r => pick(r, 'label start end sourcePage'))
       }
     }))
   };

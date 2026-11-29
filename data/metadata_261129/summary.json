@@ -1,0 +1,104 @@
+{
+  "baseline": "data/nov_intake_261129/compiled.json",
+  "report": "analysis/analysis_metagaps_261129_1259.md",
+  "baselineGaps": {
+    "amazon": 3737,
+    "pages": 568,
+    "reference": 3532
+  },
+  "targets": {
+    "amazon": 1192,
+    "pages": 181,
+    "reference": 1127
+  },
+  "counts": {
+    "amazon": 1192,
+    "pages": 181,
+    "reference": 1127
+  },
+  "accepted": 2500,
+  "books": 2236,
+  "recordedOpenRouterUSD": 1.370969579717199,
+  "usdPerAccepted": 0.0005483878318868796,
+  "requests": 1719,
+  "translatedEstimates": 170,
+  "referenceLanguages": {
+    "ita": 4,
+    "ger": 55,
+    "chi": 2,
+    "pol": 35,
+    "hrv": 7,
+    "cze": 14,
+    "tha": 1,
+    "vie": 1,
+    "mon": 1,
+    "spa": 27,
+    "glg": 1,
+    "fre": 18,
+    "rus": 1,
+    "grc": 1,
+    "dut": 1,
+    "dan": 1
+  },
+  "correctedExistingFields": [
+    {
+      "id": "intake-0328",
+      "field": "pages",
+      "previous": 1,
+      "current": 302
+    }
+  ],
+  "scoresChanged": 1938,
+  "sourceCounts": {
+    "reference": {
+      "uri.gbv.de": 153,
+      "Library of Congress": 222,
+      "www.gbv.de": 188,
+      "archive.org": 29,
+      "swbplus.bsz-bw.de": 20,
+      "catalog.library.cornell.edu": 61,
+      "d-nb.info": 37,
+      "OpenRouter search citations from this run": 20,
+      "clio.columbia.edu": 98,
+      "Previously saved search citations": 21,
+      "books.google.com": 42,
+      "digitale-objekte.hbz-nrw.de": 1,
+      "huggingface.co": 21,
+      "data.bn.org.pl": 44,
+      "openlibrary.org": 16,
+      "aleph.nkp.cz": 1,
+      "hnb.nsk.hr": 7,
+      "eu06.alma.exlibrisgroup.com": 1,
+      "www.loc.gov": 4,
+      "www.obalkyknih.cz": 17,
+      "sru.api.melinda.kansalliskirjasto.fi": 4,
+      "catalogo.bne.es": 28,
+      "bibsys.alma.exlibrisgroup.com": 8,
+      "catalogue.bnf.fr": 16,
+      "doi.org": 12,
+      "toc.library.ethz.ch": 10,
+      "swisscovery.slsp.ch": 13,
+      "www.ub.unibas.ch": 7,
+      "dn720002.ca.archive.org": 1,
+      "catalog.hathitrust.org": 1,
+      "urn.ub.unibe.ch": 5,
+      "www.govinfo.gov": 1,
+      "integration.unisg.ch": 4,
+      "soeg.kb.dk": 3,
+      "ia601601.us.archive.org": 1,
+      "scans.hebis.de": 1,
+      "na03.alma.exlibrisgroup.com": 9
+    },
+    "pages": {
+      "Library of Congress": 181
+    },
+    "amazon": {
+      "McAuley Lab Amazon Reviews 2023": 1192
+    }
+  },
+  "costByFieldUSD": {
+    "amazon": 0.023294056499999997,
+    "pages": 0.0037296151199999986,
+    "reference": 1.343945908097199
+  }
+}
