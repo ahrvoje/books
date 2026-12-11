@@ -25,11 +25,14 @@
 | 50 in 50 — Harry Harrison | 1 |
 | 97 Things Every Programmer Should Know — Kevlin Henney | 2 |
 | A Bad, Bad Place — Frances Crawford | 1 |
+| A Beautiful Loan — Mary Costello | 1 |
 | A Bell for Adano — John Hersey | 1 |
 | A Bend in the River — V.S. Naipaul | 1 |
 | A Book of Abstract Algebra — Charles C. Pinter | 1 |
+| A Book of Days — Patti Smith | 1 |
 | A Breath of Life — Clarice Lispector | 1 |
 | A Brief History of Mexico — Lynn Foster | 1 |
+| A Burning — Megha Majumdar | 1 |
 | A Calendar of Wisdom — Leo Tolstoy | 1 |
 | A Canticle for Leibowitz — Walter M. Miller Jr. | 2 |
 | A Casino Odyssey in Cyberspace — Roger Williams | 1 |
@@ -53,8 +56,9 @@
 | A Death in the Family — James Agee | 2 |
 | A Death in the Family (My Struggle #1) — Karl Ove Knausgård | 1 |
 | A Decade of Research — Xerox Palo Alto Research Center | 1 |
-| A Deepness in the Sky — Vernor Vinge | 5 |
+| A Deepness in the Sky — Vernor Vinge | 6 |
 | A Desolation Called Peace — Arkady Martine | 1 |
+| A Different Kind of Tension: New and Selected Stories — Jonathan Lethem | 1 |
 | A Discipline of Programming — Edsger Wybe Dijkstra | 1 |
 | A Far Off Place — Laurens van der Post | 1 |
 | A Farewell to Arms — Ernest Hemingway | 4 |
@@ -62,7 +66,7 @@
 | A Few Lessons from Sherlock Holmes — Peter Bevelin | 1 |
 | A Field Guide to the North American Prairie — Stephen R. Jones; Ruth Carol Cushman | 1 |
 | A Fine Balance — Rohinton Mistry | 2 |
-| A Fire Upon the Deep — Vernor Vinge | 9 |
+| A Fire Upon the Deep — Vernor Vinge | 10 |
 | A First Course in Algebraic Topology — Czes Kosniowski | 1 |
 | A First Course in General Relativity — B. F. Schutz | 1 |
 | A First Course in Linear Algebra — Robert A. Beezer | 1 |
@@ -74,6 +78,7 @@
 | A Gentleman in Moscow — Amor Towles | 5 |
 | A Glastonbury Romance — John Cowper Powys | 1 |
 | A Good Scent from a Strange Mountain — Robert Olen Butler | 1 |
+| A Guardian and a Thief — Megha Majumdar | 1 |
 | A Guide To Econometrics — Peter E. Kennedy | 2 |
 | A Handbook for New Stoics — Massimo Pigliucci | 1 |
 | A Handbook of Dimensional Measurement — Francis T. Farago; Mark A. Curtis | 1 |
@@ -100,6 +105,7 @@
 | A Minor Momentousness in the History of Love (in) One Story | 1 |
 | A Monster Calls | 1 |
 | A New Hope — Robyn Carr | 1 |
+| A New New Me — Helen Oyeyemi | 1 |
 | A Non-Random Walk Down Wall Street — Andrew W. Lo; A. Craig MacKinlay | 1 |
 | A Painter of Our Time — John Berger | 1 |
 | A Panorama of Pure Mathematics, as seen by N. Bourbaki — Jean Dieudonne | 1 |
@@ -108,7 +114,7 @@
 | A Path Through the Jungle — Steve Peters | 1 |
 | A Pattern Language — Christopher Alexander | 8 |
 | A Perfect Vacuum — Stanisław Lem | 2 |
-| A Philosophy of Software Design — John Ousterhout | 5 |
+| A Philosophy of Software Design — John Ousterhout | 6 |
 | A Photographer's Life — Annie Leibovitz | 1 |
 | A Place of Greater Safety — Hilary Mantel | 1 |
 | A Political Theory Primer | 1 |
@@ -140,7 +146,9 @@
 | A Streetcar Named Desire — Tennessee Williams | 1 |
 | A Table for Fortune — William T. Vollmann | 2 |
 | A Tale of Two Cities — Charles Dickens | 1 |
+| A Tender Age — Chang-rae Lee | 1 |
 | A Theater of Envy: William Shakespeare — René Girard | 1 |
+| A Third Commonness: Essays on Poetry, Poetics and the Natural World — Robert Hass | 1 |
 | A Thousand Acres — Jane Smiley | 2 |
 | A Thousand Splendid Suns — Khaled Hosseini | 6 |
 | A Town with Half the Lights On — Page Getz | 1 |
@@ -148,10 +156,12 @@
 | A Treatise on the Binomial Theorem — J. L. Coolidge | 1 |
 | A Tree Grows in Brooklyn — Betty Smith | 2 |
 | A Unified Grand Tour of Theoretical Physics — Ian D. Lawrie | 1 |
-| A Violent Masterpiece — Jordan Harper | 1 |
+| A Very Cold Winter — Fausta Cialente | 1 |
+| A Violent Masterpiece — Jordan Harper | 2 |
 | A Visit from the Goon Squad — Jennifer Egan | 3 |
 | A Walk Among the Tombstones — Lawrence Block | 1 |
 | A Wizard of Earthsea | 2 |
+| A Wooded Shore: And Other Stories — Thomas McGuane | 1 |
 | A Wrinkle in Time — Madeleine L'Engle | 2 |
 | Abel's Theorem in Problems and Solutions — V. B. Alekseev | 1 |
 | Abhajaner Mahabharat — Mahbub Lilen | 1 |
@@ -163,7 +173,7 @@
 | Absolution — Jeff Vandermeer | 1 |
 | Abstract Algebra — David S. Dummit; Richard M. Foote | 1 |
 | Abstract Algebra — I. N. Herstein | 1 |
-| Accelerando | 2 |
+| Accelerando | 3 |
 | Accelerando (Singularity) — Charles Stross | 5 |
 | Accidence Will Happen — Oliver Kamm | 2 |
 | ACT for Treating Children — Tamar D. Black | 1 |
@@ -187,6 +197,7 @@
 | African American Inventors — Otha Richard Sullivan and Jim Haskins | 1 |
 | After Atlas — Emma Newman | 1 |
 | After Dark — Haruki Murakami | 2 |
+| After Midnight: Thirteen Tales for the Dark Hours — Daphne du Maurier | 1 |
 | Against the Day — Thomas Pynchon | 1 |
 | Agency — William Gibson | 1 |
 | Agents of Dreamland — Caitlín R. Kiernan | 1 |
@@ -195,10 +206,12 @@
 | Agile Software Development, Principles, Patterns, and Practices — Robert C. Martin | 1 |
 | Agile Software Development: The Cooperative Game — Alistair Cockburn | 1 |
 | AI 2041: Ten Visions for Our Future — Kai-Fu Lee; Chen Qiufan | 2 |
+| Air — Christian Kracht | 1 |
 | Airborne Electronic Hardware Design Assurance — Randall Fulton; Roy Vandermolen | 1 |
 | Airframe — Michael Crichton | 1 |
 | Airplane Performance Stability and Control — Courtland D. Perkins | 1 |
 | Alanna | 1 |
+| Albion’s Glory: A Celebration of Twentieth Century English Composers — Stephen H. Smith | 1 |
 | Alcoholics Anonymous — Alcoholics Anonymous World Services | 1 |
 | Alecto the Ninth — Tamsyn Muir | 1 |
 | Algebra — Michael Artin | 1 |
@@ -220,34 +233,41 @@
 | Algorithms in Pascal — Robert Sedgewick | 1 |
 | Alhazred — Donald Tyson | 1 |
 | Alice in Quantumland — Gilmore, Robert; Robert Gilmore; Ji er mo (Gilmore, Robert) | 1 |
-| Alice in Wonderland — Lewis Carroll | 3 |
+| Alice in Wonderland — Lewis Carroll | 4 |
 | Alice's Adventures in Wonderland — Lewis Carroll | 3 |
 | Aliss at the Fire — Jon Fosse | 1 |
 | Alkali-activated Cements and Concretes — Caijun Shi; Pavel V. Krivenko; Della Roy | 1 |
 | All About Love — bell hooks | 1 |
 | All Marketers are Liars — Seth Godin | 1 |
+| All My Puny Sorrows — Miriam Toews | 1 |
 | All of Statistics: A Concise Course in Statistical Inference — Larry Wasserman | 1 |
 | All Quiet on the Western Front — Erich Maria Remarque | 6 |
 | All Systems Red — Martha Wells | 1 |
 | All That the Rain Promises and More — David Arora | 1 |
+| All That We See or Seem — Ken Liu | 1 |
+| All the Birds in the Sky — Charlie Jane Anders | 2 |
 | All the Colors of the Dark — Chris Whitaker | 1 |
 | All the King's Men — Robert Penn Warren | 4 |
 | All the Light We Cannot See — Anthony Doerr | 7 |
 | All the Mathematics You Missed: But Need to Know for Graduate School — Thomas A. Garrity | 1 |
 | All the Pretty Horses (The Border Trilogy, #1) — Cormac McCarthy | 5 |
+| All Them Dogs — Djamel White | 1 |
 | Altered Carbon — Richard K. Morgan | 4 |
 | Always Coming Home — Ursula K. Le Guin | 1 |
 | Amazing Airplanes (Amazing Machines) — Tony Mitton | 1 |
 | American Born Chinese — Gene Luen Yang | 1 |
 | American Dirt — Jeanine Cummins | 1 |
+| American Flash Fiction — David L. Ulin, editor | 1 |
 | American Gods — Neil Gaiman | 5 |
-| American Hagwon — Min Jin Lee | 1 |
+| American Hagwon — Min Jin Lee | 2 |
 | American Pastoral — Philip Roth | 4 |
 | American Tabloid — James Ellroy | 1 |
 | Americanah — Chimamanda Ngozi Adichie | 3 |
 | Amiga ROM Kernel Reference Manual — Commodore-Amiga | 1 |
+| Amity — Nathan Harris | 1 |
 | An American Marriage — Tayari Jones | 1 |
 | An American Tragedy — Theodore Dreiser | 1 |
+| An Arrow in Flight — Mary Lavin | 1 |
 | An Artist of the Floating World — Kazuo Ishiguro | 2 |
 | An Elegant Puzzle: Systems of Engineering Management — Will Larson | 3 |
 | An Elementary Primer for Gauge Theory — K. Moriyasu | 1 |
@@ -270,6 +290,8 @@
 | An Introduction to the History of Mathematics — Howard Eves | 1 |
 | An Invitation to Algebraic Geometry — Karen E. Smith | 1 |
 | An Officer and a Spy — Robert Harris | 1 |
+| An Oral History of Atlantis: Stories — Ed Park | 2 |
+| Analog Days — Damion Searls | 1 |
 | Analysis by Its History — Ernst Hairer; G. Wanner | 2 |
 | Analysis, Manifolds, and Physics — Yvonne Choquet-Bruhat | 1 |
 | Analytical Mechanics — Hand and Finch | 1 |
@@ -287,9 +309,10 @@
 | Angelmaker — Nick Harkaway | 1 |
 | Angels & Demons — Dan Brown | 3 |
 | Angle of Repose — Wallace Stegner | 2 |
-| Animal Farm — George Orwell | 9 |
+| Animal Farm — George Orwell | 10 |
 | Anna Karenina — Leo Tolstoy | 10 |
 | Anne of Green Gables — L. M. Montgomery | 3 |
+| Annie John — Jamaica Kincaid | 2 |
 | Annihilation — Jeff VanderMeer | 5 |
 | ANSI Common Lisp — Paul Graham | 3 |
 | Anthem — Ayn Rand | 3 |
@@ -305,6 +328,7 @@
 | Apprenticeship Patterns — Dave H. Hoover; Adewale Oshineye | 1 |
 | Arabian Nights | 1 |
 | Arcadia — Tom Stoppard | 1 |
+| Archipelago — Natalie Bakopoulos | 1 |
 | Architecture: Form, Space, and Order — Francis D.K. Ching | 3 |
 | archy and mehitabel — Don Marquis | 1 |
 | Argentina Culture Smart — Mary Godward and Robert Hamwee | 1 |
@@ -329,9 +353,11 @@
 | Asset Management — Andrew Ang | 1 |
 | At the Mountains of Madness — H. P. Lovecraft | 2 |
 | Atlas Shrugged — Ayn Rand | 14 |
-| Atomic Habits — James Clear | 15 |
+| Atomic Habits — James Clear | 17 |
+| Atonement — Ian McEwan | 1 |
 | Attempts — Dan John | 1 |
 | Aubrey–Maturin series | 1 |
+| August, September, October — Craig Morgan Teicher | 1 |
 | Aurora — Kim Stanley Robinson | 1 |
 | Ausgepowert: Das Ende des Olzeitalters als Chance — Marcel Hänggi | 1 |
 | Austerlitz — W. G. Sebald | 1 |
@@ -341,11 +367,15 @@
 | Awaken the Giant Within — Tony Robbins | 5 |
 | Awakening Joy — James Baraz, Shoshana Alexander | 1 |
 | Awakening Through Love — John Makransky | 1 |
+| Axe in Blossom — Franz Wright | 1 |
 | Axiomatic — Greg Egan | 3 |
+| Babel — R. F. Kuang | 1 |
+| Baby in a Box — Sarah Braunstein | 1 |
 | Back to Barbary Lane — Armistead Maupin | 1 |
 | Back to Basics: A Complete Guide to Traditional Skills — Abigail R. Gehring | 1 |
 | Backgammon — Paul Magriel; Renée Magriel Roberts | 1 |
 | Backpacking California — Wilderness Press | 1 |
+| Bad Bad Girl — Gish Jen | 1 |
 | Bad Wisdom — Bill Drummond; Mark Manning / Zodiac Mindwarp | 1 |
 | Bangkok 8 — John Burdett | 1 |
 | Barbed Wire Heart | 1 |
@@ -366,6 +396,7 @@
 | Beach Music — Pat Conroy | 1 |
 | Beartown — Fredrik Backman | 1 |
 | Beasts of Extraordinary Circumstance — Ruth Emmie Lang | 1 |
+| Beasts of the Sea — Iida Turpeinen | 1 |
 | Beat the Dealer: A Winning Strategy for the Game of Twenty-One — Edward O. Thorp | 1 |
 | Beat to Quarters — C. S. Forester | 1 |
 | Beating The Street — Peter Lynch | 1 |
@@ -378,20 +409,24 @@
 | Before We Go — Dan John | 1 |
 | Beginning C# 3.0 — Jack J. Purdum | 1 |
 | Beginning iPhone Development — Dave Mark; Jeff LaMarche | 1 |
+| Beginning Middle End — Valeria Luiselli | 1 |
 | Beginning Visual C++ — Ivor Horton | 1 |
 | Behavioral Genetics, Plomin | 1 |
 | Being Logical — D. Q. McInerny | 2 |
 | Being With Dying — Joan Halifax | 1 |
+| Beings — Ilana Masad | 1 |
 | Beloved — Toni Morrison | 4 |
 | Ben Franklin's Big Splash: The Mostly True Story of His First Invention — Barb Rosenstock, S.D. Schindler | 1 |
 | Ben Hogan’s Five Lessons — Ben Hogan | 1 |
 | Beowulf — Anonymous | 2 |
 | Beowulf — Seamus Heaney | 1 |
 | Beowulf: A Translation and Commentary, together with Sellic Spell — Unknown | 2 |
+| Best of Enemies — James Graham | 1 |
 | Bet With the Best — Andrew Beyer | 1 |
 | Betrayal — Harold Pinter | 1 |
 | Between Shades of Gray — Ruta Sepetys | 1 |
 | Beware of Chicken — Casualfarmer | 1 |
+| Beyond All Reasonable Doubt, Jesus Is Alive!: Stories — Melissa Lozada-Oliva | 1 |
 | Beyond Entrepreneurship — Jim Collins | 1 |
 | Beyond the Aquila Rift — Alastair Reynolds | 1 |
 | Beyond The Checkride — Howard Fried | 1 |
@@ -399,6 +434,7 @@
 | Bicycling Science — David Gordon Wilson | 1 |
 | Bienvenue dans le nouveau monde — Mathilde Ramadier | 1 |
 | Big History: The Big Bang, Life on Earth, and the Rise of Humanity (course guidebook) — David Christian | 1 |
+| Big Kiss, Bye-Bye — Claire-Louise Bennett | 1 |
 | Big Swiss | 1 |
 | Bill Bolton — Noel Sainsbury | 1 |
 | Biochemistry (6th Edition) — Reginald H. Garrett, Charles M. Grisham | 1 |
@@ -409,16 +445,18 @@
 | Birds Art Life: A Year of Observation — Kyo Maclear | 1 |
 | Bit-Slice Microprocessor Design — John Mick; Jim Brick | 1 |
 | Bitter Seeds — Ian Tregillis | 1 |
-| Black Bag — Luke Kennard | 1 |
+| Bitter Sweet — Hattie Williams | 1 |
+| Black Bag — Luke Kennard | 2 |
 | Black Beauty — Anna Sewell | 1 |
 | Black Pioneers of Science and Invention — Louis Haber | 3 |
 | Black Swan Green — David Mitchell | 1 |
+| Black Wave — Michelle Tea | 1 |
 | Blandings | 1 |
 | Blandings Castle series — P. G. Wodehouse | 1 |
 | Bleak House — Charles Dickens | 4 |
 | Blinding — Mircea Cărtărescu | 1 |
-| Blindness — José Saramago | 4 |
-| Blindsight — Peter Watts | 7 |
+| Blindness — José Saramago | 5 |
+| Blindsight — Peter Watts | 8 |
 | Bliss Montage — Ling Ma | 1 |
 | Blood Meridian — Cormac McCarthy | 7 |
 | Blood Music — Greg Bear | 3 |
@@ -429,10 +467,13 @@
 | Bloodhound — Tamora Pierce | 1 |
 | Bloody Rose — Nicholas Eames | 1 |
 | Blow Him Away — Marcy Michaels; Marie Desalle | 1 |
+| Blowfish — Kyung-Ran Jo | 1 |
 | Blue Fox: Arm Assembly Internals and Reverse Engineering — Maria Markstedter | 1 |
 | Blue Mars — Kim Stanley Robinson | 2 |
 | Bobby Dollar trilogy — Tad Williams | 1 |
+| Bog Queen — Anna North | 1 |
 | Bomb: The Race to Build—and Steal—the World's Most Dangerous Weapon — Steve Sheinkin | 1 |
+| Bonding — Mariel Franklin | 1 |
 | Bone — Jeff Smith | 1 |
 | Book from the Ground — Xu, Bing | 1 |
 | Book of Proof — Richard Hammack | 1 |
@@ -440,12 +481,13 @@
 | Borders: Meeting Our Neighbors Around the World — Gudol, illustrated by Haerang | 1 |
 | Borne — Jeff VanderMeer | 1 |
 | Boy's Life — Robert R. McCammon | 1 |
+| Boy’s Weekend — Mattie Lubchansky | 2 |
 | Bradbury Stories — Ray Bradbury | 1 |
 | Brain Games - Sticker by Letter: Space — Publications International Ltd., Brain Games, New Seasons | 1 |
 | Brain Wave | 1 |
 | Brainfluence — Roger Dooley | 1 |
 | Branding Terror — Artur Beifuss | 1 |
-| Brave New World — Aldous Huxley | 11 |
+| Brave New World — Aldous Huxley | 12 |
 | Break the Cycle — Mariel Buqué | 1 |
 | Break the Good Girl Myth — Majo Molfino | 1 |
 | Breakfast at Tiffany’s — Truman Capote | 1 |
@@ -453,8 +495,11 @@
 | Breaking Bias — Anu Gupta | 1 |
 | Breathing Lessons — Anne Tyler | 1 |
 | Brief Interviews with Hideous Men — David Foster Wallace | 2 |
+| Briefly, A Delicious Life — Nell Stevens | 1 |
+| Bring the House Down — Charlotte Runcie | 1 |
 | Bring Up the Bodies — Hilary Mantel | 1 |
 | British Propeller Makers of World War I — Bob Gardner | 1 |
+| Broadway in Black & White — John Mauceri John H. McWhorter | 1 |
 | Brother Fish — Bryce Courtenay | 1 |
 | Brownian Motion — Peter Mörters; Yuval Peres | 1 |
 | Brrm Brrm — Clive James | 1 |
@@ -471,7 +516,7 @@
 | Building Ontologies with Basic Formal Ontology | 1 |
 | Building Scientific Apparatus — John H. Moore; Christopher C. Davis; Michael A. Coplan | 1 |
 | Built to Sell — John Warrillow | 2 |
-| Bunny — Mona Awad | 1 |
+| Bunny — Mona Awad | 3 |
 | Bunreacht na hEireann (English and Irish Edition) Constitution of Ireland — Ireland. | 1 |
 | Business Model Generation: A Handbook for Visionaries, Game Changers, and Challengers — Alexander Osterwalder and Yves Pigneur | 1 |
 | But What Will People Say? — Sahaj Kaur Kohli | 1 |
@@ -493,15 +538,19 @@
 | Cambridge Language Surveys: Chinese — Jerry Norman | 1 |
 | Campbell Biology — Neil A. Campbell and subsequent author teams (edition unspecified) | 1 |
 | Cancer Ward — Aleksandr Solzhenitsyn | 2 |
+| Candelaria — Melissa Lozada-Oliva | 1 |
 | Candide — Voltaire | 4 |
+| Cane — Jean Toomer | 1 |
 | Cannery Row — John Steinbeck | 1 |
 | Canon — Paige Lewis | 1 |
 | Captain Corelli’s Mandolin — Louis de Bernières | 1 |
 | Cardboard Box Engineering: Cool, Inventive Projects for Tinkerers, Makers & Future Scientists — Jonathan Adolph | 1 |
+| Carpentaria — Alexis Wright | 1 |
+| Casanova 20: Or, Hot World — Davey Davis | 1 |
 | Cashing in on the American Dream — Paul Terhorst | 1 |
 | Casino Royale — Ian Fleming | 1 |
 | Cat’s Cradle — Kurt Vonnegut Jr. | 4 |
-| Catch-22 — Joseph Heller | 8 |
+| Catch-22 — Joseph Heller | 9 |
 | Category Theory in Context — Emily Riehl | 1 |
 | Cathedral — David Macaulay | 1 |
 | Causality: Models, Reasoning, and Inference — Pearl, J. | 2 |
@@ -517,12 +566,13 @@
 | Chapterhouse: Dune — Frank Herbert | 3 |
 | Charlie and the Chocolate Factory — Roald Dahl | 1 |
 | Charlotte's Web — E. B. White | 3 |
+| Checkout 19 — Claire-Louise Bennett | 1 |
 | Chernobyl, Life, and Other Disasters — Yevgenia Nayberg | 1 |
 | Childhood's End — Arthur C. Clarke | 7 |
 | Children of Dune | 5 |
 | Children of God — Mary Doria Russell | 1 |
 | Children of the Sky — Vernor Vinge | 2 |
-| Children of Time — Adrian Tchaikovsky | 5 |
+| Children of Time — Adrian Tchaikovsky | 6 |
 | Children of Virtue and Vengeance — Tomi Adeyemi | 1 |
 | Chile Culture Smart — Caterina Perrone | 1 |
 | Chronicle of a Death Foretold — Gabriel García Márquez | 4 |
@@ -547,7 +597,7 @@
 | Clear and Simple as the Truth: Writing Classic Prose — Francis-Noël Thomas; Mark Turner | 4 |
 | Clochemerle — Gabriel Chevallier | 1 |
 | Closely Watched Trains — Bohumil Hrabal | 1 |
-| Cloud Atlas — David Mitchell | 3 |
+| Cloud Atlas — David Mitchell | 4 |
 | Cloud Cuckoo Land — Anthony Doerr | 1 |
 | Cloudsplitter — Russell Banks | 1 |
 | CLR via C# — Jeffrey Richter | 1 |
@@ -580,13 +630,14 @@
 | Commutative Algebra with a View toward Algebraic Geometry — David Eisenbud | 1 |
 | Compact OED | 1 |
 | Company of Liars — Karen Maitland | 1 |
-| Compilers: Principles, Techniques, and Tools — Alfred V. Aho; Monica S. Lam; Ravi Sethi; Jeffrey D. Ullman | 1 |
+| Compilers: Principles, Techniques, and Tools — Alfred V. Aho; Monica S. Lam; Ravi Sethi; Jeffrey D. Ullman | 2 |
 | Complex Analysis — George Cain | 1 |
 | Complex Analysis — Lars Ahlfors | 1 |
 | Complex Analysis — Serge Lang | 1 |
 | Complex Analysis — Theodore W. Gamelin | 1 |
 | Complex PTSD: From Surviving to Thriving — Pete Walker | 1 |
 | Complex Variables and Applications — James Ward Brown and Ruel V. Churchill | 1 |
+| Complexity: Metaphors, Models, and Reality — George A. Cowan, David Pines and David Meltzer (editors) | 1 |
 | Comptia A+ Certification All-In-One Exam Guide, Tenth Edition (Exams 220-1001 & 220-1002) — Mike Meyers | 2 |
 | Comptia Network+ Certification All-In-One Exam Guide, Seventh Edition (Exam N10-007) — Mike Meyers | 1 |
 | Comptia Security+ Get Certified Get Ahead: Sy0-501 Study Guide — Darril Gibson | 1 |
@@ -624,12 +675,12 @@
 | Contact — Carl Sagan | 7 |
 | Contemporary Abstract Algebra — Joseph A. Gallian | 1 |
 | Continental Drift — Russell Banks | 1 |
-| Continuous Delivery: Reliable Software Releases Through Build, Test, and Deployment Automation — Jez Humble and David Farley | 1 |
+| Continuous Delivery: Reliable Software Releases Through Build, Test, and Deployment Automation — Jez Humble and David Farley | 2 |
 | Contrapposto — Dave Eggers | 1 |
 | Contrarian Investment Strategies — David Dreman | 1 |
 | Conversations — Sally Rooney; Katia Banovic | 1 |
 | Cooking as Courtship (Under Structure) — Susan Wiegand | 1 |
-| Cool Machine — Colson Whitehead | 2 |
+| Cool Machine — Colson Whitehead | 3 |
 | Cool Tools | 1 |
 | Coordinate Measuring Machines and Systems — John A. Bosch; Robert J. Hocken; Paulo H. Pereira | 1 |
 | Coraline — Neil Gaiman | 2 |
@@ -644,13 +695,14 @@
 | Course of Theoretical Physics volumes 5 & 6 — Landau and Lifshitz | 1 |
 | Cracking the Coding Interview: 189 Programming Questions and Solutions — Gayle Laakmann McDowell | 3 |
 | Cradle — Will Wight | 1 |
+| Crafting Interpreters — Robert Nystrom | 1 |
 | Crash Proof 2.0 — Peter Schiff | 2 |
 | Crawl-Space Computing — Lawrence J. Dickson | 1 |
 | Crazy Rich Asians — Kevin Kwan | 2 |
 | CRC Mathematics Handbook — Unknown | 1 |
 | Creating Shareholder Value — Alfred Rappaport | 1 |
 | Creation Lake — Rachel Kushner | 1 |
-| Crime and Punishment — Fyodor Dostoevsky | 7 |
+| Crime and Punishment — Fyodor Dostoevsky | 9 |
 | Critical Chain | 1 |
 | Critical Moments in Executive Coaching — Erik de Haan | 1 |
 | Critical Reasoning: A Romp Through the Foothills of Logic — Marianne Talbot | 1 |
@@ -661,6 +713,7 @@
 | Crossing to Safety — Wallace Stegner | 1 |
 | Crow Lake — Mary Lawson | 1 |
 | Crucial Conversations — Kerry Patterson et al. | 4 |
+| Crudo — Olivia Laing | 1 |
 | Crush It! — Gary Vaynerchuk | 3 |
 | Cry to Heaven — Anne Rice | 1 |
 | Cryptonomicon — Neal Stephenson | 8 |
@@ -669,6 +722,7 @@
 | Crystallizing Public Opinion — Edward Bernays | 1 |
 | Cuentos Completos — Jorge Luis Borges | 1 |
 | Culture series — Iain M. Banks | 5 |
+| Cursed Daughters — Oyinkan Braithwaite | 1 |
 | Curso de Análise, Volume 1 — Elon Lages Lima | 1 |
 | Curso de Análise, Volume 2 — Elon Lages Lima | 1 |
 | Curves and Angles — Brad Leithauser | 1 |
@@ -701,6 +755,7 @@
 | Daughter of the Moon Goddess — Sue Lynn Tan | 1 |
 | David Bowie Made Me Gay: 100 Years of LGBT Music — Darryl W. Bullock | 1 |
 | David Copperfield — Charles Dickens | 1 |
+| Days & Chances — Joanna Klink | 1 |
 | Days at the Morisaki Bookshop — Satoshi Yagisawa | 1 |
 | De Architectura — Vitruvius | 1 |
 | De Re Metallica — Georgius Agricola | 1 |
@@ -713,9 +768,10 @@
 | Death in the Jungle — Candace Fleming | 1 |
 | Death Note | 1 |
 | Death of a Salesman — Arthur Miller | 1 |
+| Death of the Soccer God — Dimitry Elias Léger | 1 |
 | Death's End — Cixin Liu | 5 |
 | Debugging the Development Process — Steve Maguire | 1 |
-| Decameron — Giovanni Boccaccio | 2 |
+| Decameron — Giovanni Boccaccio | 3 |
 | Declare | 2 |
 | Decolonizing Trauma Work — Renee Linklater | 1 |
 | Deep Learning — Ian Goodfellow, Yoshua Bengio, Aaron Courville | 3 |
@@ -726,6 +782,7 @@
 | Demigods and Semi-Devils — Jin Yong | 1 |
 | Demon Copperhead — Barbara Kingsolver | 6 |
 | Demons — Fyodor Dostoevsky | 2 |
+| Departure(s) — Julian Barnes | 1 |
 | Design Concepts in Programming Languages — Franklyn A. Turbak; David Gifford; Mark A. Sheldon | 1 |
 | Design Patterns Explained — Alan Shalloway | 1 |
 | Design Patterns in C# — Steven John Metsker | 1 |
@@ -735,12 +792,13 @@
 | Designing Cost-Effective Mechanisms — Lawrence J. Kamm | 1 |
 | Designing Cost-Efficient Mechanisms — Lawrence J. Kamm | 1 |
 | Designing Data Visualizations — Noah P. N. Iliinsky | 1 |
-| Designing Data-Intensive Applications — Martin Kleppmann | 7 |
+| Designing Data-Intensive Applications — Martin Kleppmann | 9 |
 | Designing Electronics that Works  | 1 |
 | Designing Games: A Guide to Engineering Experiences | 1 |
 | Designing Walkable Urban Thoroughfares A Context Sensitive Approach — Institute of Transportation Engineers | 1 |
 | Detailed Mechanical Design — James G. Skakoon | 1 |
 | Developments in Nanotechnology, Volume 3: Nanotechnology in Medicine and the Biosciences — R. R. H. Coombs; D. W. Robinson | 1 |
+| Dèy — Edwidge Danticat | 1 |
 | Dhalgren — Samuel R. Delany | 2 |
 | Diagonalization and Self-Reference — Raymond M. Smullyan | 1 |
 | Dialogue on the Two Chief World Systems — Galileo Galilei | 2 |
@@ -768,6 +826,7 @@
 | Discworld series — Terry Pratchett | 3 |
 | Disgrace — J. M. Coetzee | 1 |
 | Dishoom | 1 |
+| Disorientation — Elaine Hsieh Chou | 1 |
 | Disquisitiones Arithmeticae — Carl Friedrich Gauss | 1 |
 | Distant Waves — Suzanne Weyn | 1 |
 | Div, Grad, Curl, and All That — H. M. Schey | 2 |
@@ -779,14 +838,17 @@
 | Doll-E 1.0 — Shanda McCloskey | 1 |
 | Domain — James Herbert | 1 |
 | Domain-Driven Design: Tackling Complexity in the Heart of Software — Eric Evans | 2 |
+| Dominion — Addie Citchens | 1 |
 | Don Juan — Lord George Gordon Byron | 1 |
 | Don Quixote — Miguel de Cervantes; Edith Grossman (translator) | 5 |
 | Don't Make Me Think — Steve Krug | 5 |
 | Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability — Steve Krug | 2 |
 | Don't Think of an Elephant! — George Lakoff | 2 |
 | Doomsday Book — Connie Willis | 1 |
+| Dooneen — Keith Ridgway | 1 |
 | Dotcom Secrets: The Underground Playbook for Growing Your Company Online — Russell Brunson | 1 |
 | Double your Profits — Bob Fifer | 1 |
+| Down Time — Andrew Martin | 1 |
 | Dr. Bloodmoney — Philip K. Dick | 1 |
 | Dr. Euler's Fabulous Formula — Paul J. Nahin | 2 |
 | Dracula — Bram Stoker | 5 |
@@ -795,26 +857,31 @@
 | Dream Count — Chimamanda Ngozi Adichie | 1 |
 | Dreams of Steel | 1 |
 | Drive Your Plow Over the Bones of the Dead — Olga Tokarczuk | 1 |
+| Driver — Mattia Filice, tr. Jacques Houis | 1 |
 | Drop City — T. C. Boyle | 1 |
 | Drug Interdiction | 1 |
-| Dune — Frank Herbert | 12 |
+| Dune — Frank Herbert | 13 |
 | Dune Messiah — Frank Herbert | 7 |
 | Dune series — Frank Herbert | 1 |
-| Dungeon Crawler Carl — Matt Dinniman | 2 |
+| Dungeon Crawler Carl — Matt Dinniman | 3 |
 | Dust of Dreams — Steven Erikson | 1 |
 | Dvoretsky’s Endgame Manual (5th Eition) — Mark Dvoretsky | 1 |
+| Dwelling — Emily Hunt Kivel | 1 |
 | Dynamical Systems — George D. Birkhoff | 1 |
 | Dynamical Systems in Neuroscience: The Geometry of Excitability and Bursting — Eugene M. Izhikevich | 1 |
 | Dynamics for Physicists — Faber | 1 |
+| Dyschronia — Jennifer Mills | 1 |
 | Earth 7 — Deb Olin Unferth | 1 |
 | Earthsea | 1 |
 | Earthsea series — Ursula K. Le Guin | 3 |
 | East of Eden — John Steinbeck | 7 |
+| Eating Ashes — Brenda Navarro | 1 |
 | Eating The Big Fish — Adam Morgan | 1 |
 | Echopraxia | 2 |
 | Echopraxia (Firefall, #2) — Peter Watts | 1 |
 | Ecology of the Planted Aquarium — Diana Walstad | 1 |
 | Economics — Paul A. Samuelson; William D. Nordhaus | 1 |
+| Eden, Eden, Eden — Pierre Guyotat | 1 |
 | Edison: The Mystery of the Missing Mouse Treasure — Torben Kuhlmann | 1 |
 | Effective C# — Bill Wagner | 1 |
 | Effective C++ — Scott Meyers | 1 |
@@ -843,6 +910,7 @@
 | Elements of Mathematics — Nicolas Bourbaki | 1 |
 | Elements of Poker — Tommy Angelo | 1 |
 | Elements of Set Theory — Herbert B. Enderton | 1 |
+| Élisabeth — Éric Rohmer | 1 |
 | Elliptic Curves, Modular Forms and Their L-Functions — Álvaro Lozano-Robledo | 1 |
 | Elon Musk and the Quest for a Fantastic Future: Young Readers' Edition — Ashlee Vance | 1 |
 | Eloquent Javascript: A Modern Introduction to Programming — Marijn Haverbeke | 1 |
@@ -880,8 +948,9 @@
 | Essays One — Lydia Davis | 1 |
 | Essential .NET — Don Box; Chris Sells | 1 |
 | Essentialism — Greg McKeown | 3 |
+| Estate — Cynthia Zarin | 1 |
 | Ethan Frome — Edith Wharton | 2 |
-| Etna — Paul Yoon | 1 |
+| Etna — Paul Yoon | 2 |
 | Etudes for Programmers — Charles Wetherell | 1 |
 | Euclid and His Modern Rivals — Charles Lutwidge Dodgson | 1 |
 | Euclid's Elements — Euclid | 3 |
@@ -891,6 +960,7 @@
 | Europe Central — William T. Vollmann | 1 |
 | Evaluating Learning Algorithms — Nathalie Japkowicz | 1 |
 | Eve’s Hollywood — Eve Babitz | 1 |
+| Every One Still Here — Liadan Ní Chuinn | 1 |
 | Everything Flows | 1 |
 | Everything You Need to Ace Science in One Big Fat Notebook: The Complete Middle School Study Guide — Workman Publishing, Michael Geisen, et al. | 1 |
 | Evidence-Based Technical Analysis | 1 |
@@ -902,12 +972,14 @@
 | Excellent Intentions — Richard Hull | 1 |
 | Excession — Iain M. Banks | 5 |
 | Executive Orders — Tom Clancy | 1 |
+| Exemplary Humans — Juliana Leite | 1 |
 | Exercises for the Feynman Lectures — Richard P. Feynman | 1 |
 | Exercises in Programming Style — Cristina Videira Lopes | 1 |
 | Exercises in Style — Raymond Queneau | 1 |
 | Exhalation — Ted Chiang | 7 |
+| Exhibit G — Fady Joudah | 1 |
 | Existence — David Brin | 1 |
-| Exit Party — Emily St. John Mandel | 2 |
+| Exit Party — Emily St. John Mandel | 3 |
 | Exodus — Leon Uris | 1 |
 | Expectations Investing — Michael Mauboussin | 2 |
 | Expeditionary Force series — Craig Alanson | 1 |
@@ -916,7 +988,9 @@
 | Expert C# Business Objects — Rockford Lhotka | 1 |
 | Expert Secrets — Russell Brunson | 1 |
 | Exploratory Data Analysis — John Wilder Tukey | 2 |
+| Exploring Complexity: An Introduction — Grégoire Nicolis and Ilya Prigogine | 1 |
 | Exponential Organizations — Salim Ismail | 3 |
+| Extinction Capital of the World: Stories — Mariah Rigg | 1 |
 | Extracurricular — Rachel Lynn Solomon | 1 |
 | Extrapolation, Interpolation, and Smoothing of Stationary Time Series — Norbert Wiener | 1 |
 | Extreme Programming Explained: Embrace Change (The XP Series) — Kent Beck | 1 |
@@ -926,6 +1000,7 @@
 | Fahrenheit 451 — Ray Bradbury | 7 |
 | Fall of Giants — Ken Follett | 2 |
 | Fall; or, Dodge in Hell | 1 |
+| False War — Carlos Manuel Álvarez, tr. Natasha Wimmer | 1 |
 | Fanatical Prospecting: The Ultimate Guide to Opening Sales Conversations and Filling the Pipeline by Leveraging Social Selling, Telephone, Email, Text, and Cold Calling — Jeb Blount | 2 |
 | Far Side — Gary Larson | 1 |
 | FAR/AIM 2013 — United States Federal Aviation Administration | 1 |
@@ -933,8 +1008,10 @@
 | Fatherland — Robert Harris | 1 |
 | Faust — Johann Wolfgang von Goethe | 1 |
 | Fear and Loathing in Las Vegas — Hunter S. Thompson | 5 |
+| Fear Less: Poetry in Perilous Times — Tracy K. Smith | 1 |
 | Fearless Trailblazers: 11 Latinos who made U.S. History (English and Spanish Edition) — Naibe Reynoso | 1 |
 | Fer-de-Lance — Rex Stout | 1 |
+| Fever Dream — Samanta Schweblin | 1 |
 | Feynman Lectures on Computation — Richard Phillips Feynman | 4 |
 | Feynman Lectures On Gravitation — Richard Phillips Feynman | 1 |
 | Feynman’s Lost Lecture — Goodstein and Goodstein | 1 |
@@ -947,7 +1024,10 @@
 | Fierce Love — Jacqui Lewis | 1 |
 | Fifty Classic Destinations for Pilots — Ney Grant | 1 |
 | Fight Club — Chuck Palahniuk | 2 |
+| Fighting the Virus: How Disease Modeling Can Enhance Cybersecurity — Marc Mangel | 1 |
 | Financial Derivatives — Jamil Baz | 1 |
+| Find Him! — Elaine Kraf | 1 |
+| Finding Grace — Loretta Rothschild | 1 |
 | Fine Structure — qntm (Sam Hughes) | 1 |
 | Finland Culture Shock — Deborah Swallow | 1 |
 | Finnegan’s Wake — James Joyce | 1 |
@@ -958,8 +1038,10 @@
 | First Test — Tamora Pierce | 1 |
 | Flaggermusmannen — Jo Nesbø | 1 |
 | Flashlight — Susan Choi | 1 |
+| Flat Earth — Anika Jade Levy | 1 |
 | Flatland: A Romance of Many Dimensions — Edwin A. Abbott | 4 |
 | Flintknapping: Making & Understanding Stone Tools — John C. Whittaker | 1 |
+| Floodlines — Saleem Haddad | 1 |
 | Flowers for Algernon — Daniel Keyes | 10 |
 | Fluent Forever — Gabriel Wyner | 1 |
 | Fluent Python: Clear, Concise, and Effective Programming — Luciano Ramalho | 1 |
@@ -967,13 +1049,16 @@
 | Fluid-Dynamic Lift — Sighard F. Hoerner; Henry V. Borst | 1 |
 | Flying IFR — Richard L. Collins | 1 |
 | Fonda on Film: The Political Movies of Jane Fonda — Nelson Pressley | 1 |
+| Fonseca — Jessica Francis Kane | 2 |
 | Foolproof Fish | 1 |
+| Fools for Love: Stories — Helen Schulman | 1 |
 | For Whom the Bell Tolls — Ernest Hemingway | 6 |
 | Foreign Affairs — Alison Lurie | 1 |
 | Forget the Funnel — Claire Suellentrop; Georgiana Laudi | 1 |
 | Formation and Evolution of Rotating Stars — Meynet | 1 |
 | Formulas for Natural Frequency and Mode Shape — Robert D. Blevins | 1 |
 | FORTRAN IV with WATFOR and WATFIV — Paul Cress | 1 |
+| Fortune Smiles — Adam Johnson | 1 |
 | Forward the Foundation — Isaac Asimov | 2 |
 | Foucault's Pendulum — Umberto Eco | 6 |
 | Foundation — Isaac Asimov | 10 |
@@ -1024,9 +1109,11 @@
 | Fundamentals of Statistical and Thermal Physics — F. Reif | 1 |
 | Fundraising — Ryan Breslow | 1 |
 | Fungi of Temperate Europe — Thomas Læssøe; Jens H. Petersen | 1 |
+| Funny Weather — Olivia Laing | 1 |
 | Fuse Teppō Musume no Torimonochō — Kazuki Sakuraba | 1 |
 | G. — John Berger | 1 |
 | Gabriela, Clove and Cinnamon — Jorge Amado | 1 |
+| Galapagos — Fátima Vélez | 1 |
 | Galápagos — Kurt Vonnegut | 2 |
 | Galois Theory — David A. Cox | 1 |
 | Galois Theory — Ian Stewart | 1 |
@@ -1042,7 +1129,7 @@
 | Gates of Fire: An Epic Novel of the Battle of Thermopylae — Steven Pressfield | 1 |
 | Gaudy Night — Dorothy L. Sayers | 1 |
 | Gauge Fields, Knots, and Gravity — John C. Baez; Javier P. Muniain | 1 |
-| Geek Love — Katherine Dunn | 1 |
+| Geek Love — Katherine Dunn | 2 |
 | General Relativity — Robert M. Wald | 1 |
 | General Relativity: The Theoretical Minimum — Leonard Susskind & André Cabannes | 1 |
 | General Theory of Relativity — Paul A. M. Dirac | 1 |
@@ -1060,11 +1147,15 @@
 | Getting Past No — William Ury | 3 |
 | Getting Real — 37signals (Jason Fried; David Heinemeier Hansson; Matthew Linderman) | 1 |
 | Getting to Yes — Roger Fisher; William Ury | 3 |
+| Ghost Music — An Yu | 1 |
+| Ghost-Eye — Amitav Ghosh | 1 |
 | Ghostwritten — David Mitchell | 1 |
 | Gideon the Ninth — Tamsyn Muir | 1 |
 | Gilead — Marilynne Robinson | 4 |
 | Gilgamesh — Stephen Mitchell; Mitchell, Stephen | 1 |
 | Giovanni’s Room — James Baldwin | 3 |
+| Girl Warrior: On Coming of Age — Joy Harjo | 1 |
+| Girl Work — Zefyr Lisowski | 1 |
 | Girl, Woman, Other — Bernardine Evaristo | 2 |
 | Girls Think of Everything: Stories of Ingenious Inventions by Women — Catherine Thimmesh, Melissa Sweet | 1 |
 | Glamorama — Bret Easton Ellis | 1 |
@@ -1072,6 +1163,7 @@
 | Global Business — Mike W. Peng (source identity conditional) | 1 |
 | Global Health — A Lindstrand, S Bergstrom, H Rosling | 1 |
 | Global Strategy — Mike W. Peng | 1 |
+| Glyph — Ali Smith | 1 |
 | Gnomon — Nick Harkaway | 1 |
 | Go Ask Alice — Beatrice Sparks | 1 |
 | Go Set a Watchman — Harper Lee | 1 |
@@ -1085,10 +1177,11 @@
 | Goldratt's Rules of Flow | 1 |
 | Golem XIV — Stanislaw Lem | 1 |
 | Gone with the Wind — Margaret Mitchell | 4 |
+| Good and Evil and Other Stories — Samanta Schweblin | 1 |
 | Good Clean Fun — Nick Offerman | 1 |
 | Good Eats | 1 |
-| Good Omens — Pratchett and Gaiman | 5 |
-| Good People — Patmeena Sabit | 1 |
+| Good Omens — Pratchett and Gaiman | 6 |
+| Good People — Patmeena Sabit | 2 |
 | Good Thinking | 1 |
 | Goodbye to Berlin | 1 |
 | Goshawk Squadron — Derek Robinson | 1 |
@@ -1097,6 +1190,7 @@
 | Gravitation — Charles W. Misner; Kip S. Thorne; John Archibald Wheeler | 5 |
 | Gravity: An Introduction to Einstein's General Relativity — J. B. Hartle | 1 |
 | Gravity's Rainbow — Thomas Pynchon | 5 |
+| Great Disasters — Grady Chambers | 1 |
 | Great Formulas Explained — Metin Bektas | 1 |
 | Greek Lessons — Han Kang | 1 |
 | Green Mars — Kim Stanley Robinson | 2 |
@@ -1122,39 +1216,47 @@
 | Haikai Poet Yosa Buson And The Bashō Revival — Cheryl A. Crowley | 1 |
 | Half of a Yellow Sun — Chimamanda Ngozi Adichie | 4 |
 | Halftime — Bob Buford | 1 |
-| Hamlet — William Shakespeare | 3 |
-| Hamnet — Maggie O'Farrell | 1 |
+| Hamlet — William Shakespeare | 4 |
+| Hamnet — Maggie O'Farrell | 2 |
 | Han Solo Adventures | 1 |
 | Handbook of Intelligence | 1 |
 | Handbook of Micro/Nano Tribology — Bharat Bhushan | 1 |
 | Handbook of Product Design for Manufacturing — James G. Bralla (editor) | 1 |
 | Handbook of Silicon Semiconductor Metrology — Alain C. Diebold (editor) | 1 |
 | Handbook of Surface Metrology — D. J. Whitehouse | 1 |
+| Happiness and Love — Zoe Dubno | 1 |
+| Happy People Don’t Live Here — Amber Sparks | 1 |
 | Hard Rain Falling — Don Carpenter | 2 |
 | Hard Times — Charles Dickens | 2 |
 | Hard-Boiled Wonderland and the End of the World — Haruki Murakami | 2 |
 | Harlot’s Ghost — Norman Mailer | 1 |
 | Harrow the Ninth — Tamsyn Muir | 1 |
 | Harry Potter — J. K. Rowling | 5 |
-| Harry Potter and the Chamber of Secrets — J.K. Rowling | 3 |
+| Harry Potter and the Chamber of Secrets — J.K. Rowling | 4 |
 | Harry Potter and the Deathly Hallows — J. K. Rowling, Mary GrandPré | 3 |
 | Harry Potter and the Goblet of Fire — J.K. Rowling | 3 |
 | Harry Potter and the Half-Blood Prince — J.K. Rowling | 3 |
 | Harry Potter and the Methods of Rationality — Eliezer Yudkowsky | 5 |
 | Harry Potter and the Order of the Phoenix — J. K. Rowling | 3 |
 | Harry Potter and the Prisoner of Azkaban — J. K. Rowling | 4 |
-| Harry Potter and the Sorcerer's Stone — J. K. Rowling | 4 |
+| Harry Potter and the Sorcerer's Stone — J. K. Rowling | 5 |
 | Hatchet — Gary Paulsen | 1 |
 | Have Space Suit—Will Travel — Robert A. Heinlein | 1 |
 | Head First Design Patterns — Eric Freeman, Bert Bates, Kathy Sierra, Elisabeth Robson | 2 |
+| Heart Lamp — Banu Mushtaq | 1 |
 | Heart of Darkness — Joseph Conrad | 4 |
+| Heart the Lover — Lily King | 1 |
 | Hearts In Atlantis — Stephen King | 1 |
 | Heather — Caitlin Mullen | 1 |
 | Heavy Wizardry 101 — David Martínez Oliveira | 1 |
 | Hell Is the Absence of God — Ted Chiang | 1 |
+| Hell of a Book — Jason Mott | 1 |
+| Helm — Sarah Hall | 1 |
 | Helping: How to Offer, Give, and Receive Help (Humble Leadership) — Edgar H. Schein | 1 |
+| Herculine — Grace Byron | 1 |
 | Heretics of Dune — Frank Herbert | 2 |
 | Hex — Thomas Olde Heuvelt | 1 |
+| HHhH — Laurent Binet | 1 |
 | Hidden Empire — Kevin Anderson | 1 |
 | Hierarchy — James Islington | 1 |
 | High Fidelity — Nick Hornby | 1 |
@@ -1174,6 +1276,7 @@
 | Holy Fire — Bruce Sterling | 2 |
 | Home — Nnedi Okorafor | 1 |
 | Home Fire — Kamila Shamsie | 1 |
+| Homebound — Portia Elan | 1 |
 | Homotopical Topology — Anatoly T. Fomenko; Dmitry Fuchs | 1 |
 | Hooked — Nir Eyal | 6 |
 | Hopping Over The Rabbit Hole — Anthony Scaramucci | 2 |
@@ -1181,15 +1284,19 @@
 | Horatio Hornblower — C. S. Forester | 1 |
 | Hornblower Saga — C.S. Forester | 1 |
 | Horrible Histories Blood Curdling Box (Horrible Histories Collections) — Terry Deary | 1 |
+| Hot Girls With Balls — Benedict Nguyễn | 2 |
 | House Made of Dawn — N. Scott Momaday | 1 |
 | House of Chains — Steven Erikson | 1 |
-| House of Leaves — Mark Z. Danielewski | 5 |
+| House of Day, House of Night — Olga Tokarczuk | 1 |
+| House of Leaves — Mark Z. Danielewski | 7 |
 | How An Economy Grows and Why It Crashes — Peter D. Schiff; Andrew J. Schiff | 1 |
 | How Black Music Took Over the World — Melvin Gibbs | 1 |
 | How Companies Win — Rick Kash | 1 |
+| How I Made $2,000,000 in the Stock Market — Nicolas Darvas | 1 |
 | How I Raised Myself from Failure to Success in Selling — Frank Bettger | 1 |
-| How It Feels to Be Alive — Megan O’Grady | 1 |
+| How It Feels to Be Alive — Megan O’Grady | 2 |
 | How not to write a novel — Howard Mittelmark; Sandra Newman | 1 |
+| How Stella Got Her Groove Back — Terry McMillan | 1 |
 | How Technology Works — DK | 1 |
 | How Things Work — Bloomfield | 1 |
 | How to Abandon Ship — Richards, Phil | 1 |
@@ -1206,8 +1313,9 @@
 | How to Learn a Foreign Language — Paul Pimsleur | 1 |
 | How to Learn and Memorize French Vocabulary — Anthony Metivier | 1 |
 | How to Make Millions with Your Ideas — Dan S. Kennedy | 1 |
+| How to Pronounce Knife — Souvankham Thammavongsa | 1 |
 | How to Raise a Healthy Gamer — Alok Kanojia | 1 |
-| How to Read a Book — Mortimer J. Adler; Charles Van Doren | 8 |
+| How to Read a Book — Mortimer J. Adler; Charles Van Doren | 9 |
 | How to Repair Your Motorcycle (Motorbooks Workshop) — Charles Everitt | 1 |
 | How To Set-Up Your Business For Under $1000 — Dan Fleyshman, Branden Hampton | 1 |
 | How to Solve It — George Pólya | 7 |
@@ -1218,7 +1326,8 @@
 | How to Talk so Little Kids Will Listen — Joanna Faber, Julie King | 1 |
 | How to Think About Weird Things — Theodore Schick; Lewis Vaughn | 1 |
 | How to Think Like a Computer Scientist: Learning with Python — Allen B. Downey; Jeffrey Elkner; Chris Meyers | 1 |
-| How to Win Friends and Influence People — Dale Carnegie | 19 |
+| How to Trade In Stocks — Jesse Livermore | 1 |
+| How to Win Friends and Influence People — Dale Carnegie | 20 |
 | How to Write Parallel Programs — Nicholas Carriero and David Gelernter | 1 |
 | Howl's Moving Castle — Diana Wynne Jones | 1 |
 | Hug Your Haters — Jay Baer | 1 |
@@ -1228,22 +1337,30 @@
 | Humboldt's Gift — Saul Bellow | 2 |
 | Hunter's Run — George R. R. Martin; Gardner Dozois; Daniel Abraham | 1 |
 | Hunting by Stars — Cherie Dimaline | 1 |
+| Hunting in America — Tehila Hakimi | 2 |
 | Hydrodynamics and Hydromagnetic Stability — Chandrasekhar | 1 |
 | Hyouka | 1 |
 | Hyperefficient: Optimize Your Brain to Transform the Way You Work — Mithu Storoni | 1 |
-| Hyperion — Dan Simmons | 9 |
+| Hyperion — Dan Simmons | 10 |
 | I Am America (And So Can You!) — Stephen Colbert | 1 |
 | I Am Pilgrim — Terry Hayes | 1 |
+| I Fear My Pain Interests You — Stephanie LaCava | 1 |
+| I Give You My Silence — Mario Vargas Llosa | 1 |
 | I Have No Mouth, and I Must Scream  | 2 |
 | I Know This Much Is True — Wally Lamb | 1 |
 | I Remember Lemuria! | 1 |
-| I Who Have Never Known Men — Jacqueline Harpman | 4 |
+| I Want Everything — Dominic Amerena | 1 |
+| I Want You to Be Happy — Jem Calder | 1 |
+| I Was Bonnie & Clyde — Laura Kasischke | 1 |
+| I Who Have Never Known Men — Jacqueline Harpman | 5 |
 | I Will Teach You To Be Rich — Ramit Sethi | 6 |
 | I, Partridge: We Need to Talk about Alan — Steve Coogan | 1 |
 | I, Robot — Isaac Asimov | 2 |
 | Identification Problems in the Social Sciences — Manski | 1 |
 | If I Built a Car — Chris Van Dusen | 1 |
 | If on a Winter’s Night a Traveler — Italo Calvino | 5 |
+| If You Love It, Let It Kill You — Hannah Pittard | 2 |
+| If You’re Seeing This, It’s Meant for You — Leigh Stein | 1 |
 | Iggy Peck, Architect — Andrea Beaty, David Roberts | 1 |
 | Iggy Peck's Big Project Book for Amazing Architects — Andrea Beaty | 1 |
 | Ikigai — Héctor García; Francesc Miralles | 1 |
@@ -1266,6 +1383,7 @@
 | Info-Ops: Build the Right Thing — Daniel Markham | 1 |
 | Information Technology Project Management — Kathy Schwalbe | 1 |
 | Information Theory, Inference, and Learning Algorithms — David J. C. MacKay | 2 |
+| Infrastructure as Code: Dynamic Systems for the Cloud Age — Kief Morris | 1 |
 | Inorganic Chemistry — Miessler and Tarr | 1 |
 | Inside the C++ Object Model — Stanley B. Lippman | 1 |
 | Inspired: How to Create Tech Products Customers Love — Marty Cagan | 3 |
@@ -1276,6 +1394,7 @@
 | Instrument Oral Exam Guide — Michael D. Hayes | 1 |
 | Instrument Procedures Handbook — United States Federal Aviation Administration | 1 |
 | Instruments and Experiences: Papers on Measurement and Instrument Design — Jones, R.V. | 1 |
+| Intemperance — Sonora Jha | 1 |
 | Interactive Data Visualization for the Web — Scott Murray | 1 |
 | Intermolecular and Surface Forces — Jacob N. Israelachvili | 1 |
 | International Business: Competing in the Global Marketplace — Charles W. L. Hill and G. Tomas M. Hult | 1 |
@@ -1311,6 +1430,7 @@
 | Introduction to Quantum Mechanics — David Griffiths | 1 |
 | Introduction to Representation Theory — Pavel Etingof; Oleg Golberg; Sebastian Hensel; Tiankai Liu; Alex Schwendner; Dmitry Vaintrob; Elena Yudovina | 1 |
 | Introduction to the Modern Theory of Dynamical Systems — Anatole Katok; Boris Hasselblatt | 1 |
+| Introduction to the Theory of Complex Systems — Stefan Thurner, Rudolf Hanel and Peter Klimek | 1 |
 | Introduction to Thermodynamics and Statistical Mechanics — Keith Stowe | 1 |
 | Inventing the Future — Albert Cory | 2 |
 | Inventor Ninja: A Children's Book About Creativity and Where Ideas Come From (Ninja Life Hacks) — Mary Nhin and Jelena Stupar | 1 |
@@ -1332,6 +1452,7 @@
 | It — Stephen King | 2 |
 | It Can’t Happen Here — Sinclair Lewis | 1 |
 | It Ends with Us — Colleen Hoover | 1 |
+| It Was the Way She Said It: Short Stories, Essays, and Wisdom — Terry McMillan | 1 |
 | It Will Come Back to You — Sigrid Nunez | 1 |
 | It's About Damn Time — Arlan Hamilton | 1 |
 | It's About TIME! — James R. Ball; Jennifer A. Kuchta | 1 |
@@ -1342,14 +1463,16 @@
 | It's Not Luck | 1 |
 | Izzy Gizmo — Pip Jones and Sara Ogilvie | 1 |
 | J R — William Gaddis | 2 |
+| Jacaranda — Gaël Faye | 1 |
 | Jack Reacher (series) — Lee Child; later Andrew Child | 1 |
 | Jacob's Room — Virginia Woolf | 1 |
 | Jade City — Fonda Lee | 2 |
-| Jane Eyre — Charlotte Brontë | 6 |
+| Jane Eyre — Charlotte Brontë | 7 |
 | Japanese Court Poetry — Robert H. Brower and Earl Miner | 1 |
 | Java Concurrency in Practice — Brian Goetz | 1 |
 | JavaScript: The Definitive Guide — David Flanagan | 1 |
 | JavaScript: The Good Parts — Douglas Crockford | 3 |
+| Jean — Madeleine Dunnigan | 1 |
 | Jean le Flambeur Series — Hannu Rajaniemi | 1 |
 | Jeanne d'Arc (Joan of Arc) — Max Gallo | 1 |
 | Jeeves | 1 |
@@ -1360,7 +1483,7 @@
 | Jewish Cooking for Dummies | 1 |
 | Jitterbug Perfume — Tom Robbins | 1 |
 | Joan of Arc — Mark Twain | 2 |
-| John of John — Douglas Stuart | 2 |
+| John of John — Douglas Stuart | 4 |
 | Jonathan Livingston Seagull — Richard Bach | 2 |
 | Jonathan Strange and Mr. Norrell — Susanna Clarke | 4 |
 | Joseph and His Brothers — Thomas Mann | 1 |
@@ -1371,10 +1494,12 @@
 | JUnit in Action — Vincent Massol | 1 |
 | Jurassic Park — Michael Crichton | 4 |
 | Just a Highland Fling — Naina Kumar | 1 |
+| Just Like Home — Sarah Gailey | 1 |
 | Just Like Rube Goldberg: The Incredible True Story of the Man Behind the Machines — Sarah Aronson | 1 |
 | Kafka on the Shore — Haruki Murakami | 1 |
 | Kaikeyi — Vaishnavi Patel | 1 |
 | Kane and Abel — Jeffrey Archer | 1 |
+| Katabasis — R.F. Kuang | 2 |
 | Katherine Johnson — Thea Feldman and Alyssa Petersen | 1 |
 | Kawasaki Klr650 1987-2006 — Clymer Publications | 1 |
 | Keep the Aspidistra Flying — George Orwell | 2 |
@@ -1384,11 +1509,12 @@
 | Kill It with Fire — Marianne Bellotti | 1 |
 | Killing Commendatore — Haruki Murakami | 1 |
 | Killing Spree — Jorie Graham | 1 |
+| Killing Stella — Marlen Haushofer | 1 |
 | Kiln People — David Brin | 1 |
-| Kin — Tayari Jones | 2 |
+| Kin — Tayari Jones | 3 |
 | Kindred — Octavia E. Butler | 2 |
 | King Instrument Rating Knowledge Test Course — King Schools | 1 |
-| King Lear — William Shakespeare | 2 |
+| King Lear — William Shakespeare | 3 |
 | Kingdom of the Blind: A Chief Inspector Gamache Mystery, Book 14 — Louise Penny | 1 |
 | Kings of the Wyld — Nicholas Eames | 1 |
 | Kiss, Bow, Or Shake Hands: The Bestselling Guide to Doing Business in More Than 60 Countries — Terri Morrison | 1 |
@@ -1399,6 +1525,7 @@
 | Kolyma Tales — Varlam Shalamov | 2 |
 | Krazy Kat — George Herriman and Patrick McDonnell and Peter Maresca | 1 |
 | Kristin Lavransdatter — Sigrid Undset | 1 |
+| Kubernetes in Action — Marko Lukša | 1 |
 | Kulang na Silya — Ricky Lee | 1 |
 | L.A. Confidential — James Ellroy | 1 |
 | L’immaterialità del materiale: Claudio Silvestrin — Franco Bertoni; Germano Celant (eds.) | 1 |
@@ -1407,7 +1534,7 @@
 | Labyrinths — Jorge Luis Borges | 3 |
 | Lady Knight — Tamora Pierce | 1 |
 | Lair — James Herbert | 1 |
-| Land — Maggie O'Farrell | 1 |
+| Land — Maggie O'Farrell | 2 |
 | Land of Lisp — Conrad Barski | 2 |
 | Lando Calrissian Adventures | 1 |
 | Language Implementation Patterns — Terence Parr | 1 |
@@ -1421,7 +1548,7 @@
 | Law and Economics — Cooter and Ulen | 1 |
 | Law of Attraction — Michael J. Losier | 1 |
 | Laws of UX: Using Psychology to Design Better Products & Services — Jon Yablonski | 1 |
-| Lázár — Nelio Biedermann | 1 |
+| Lázár — Nelio Biedermann | 2 |
 | Le Chant du Départ — Max Gallo | 1 |
 | Leadership and Self-Deception — The Arbinger Institute | 1 |
 | Leadership Coaching: From Personal Insights to Organisational Performance — Graham Lee | 1 |
@@ -1431,6 +1558,7 @@
 | Leaphorn and Chee series — Tony Hillerman and Anne Hillerman | 1 |
 | Learn to Play Go — Janice Kim | 1 |
 | Learn You a Haskell for Great Good! — Miran Lipovaca | 1 |
+| Learning — Courtney Bush | 1 |
 | Learning C# 2005 — Jesse Liberty; Brian MacDonald | 1 |
 | Learning from Data — Yaser S. Abu-Mostafa | 1 |
 | Learning How to Learn — Barbara Oakley | 1 |
@@ -1460,6 +1588,7 @@
 | Less — Andrew Sean Greer | 2 |
 | Less Than Zero — Bret Easton Ellis | 1 |
 | Lessons in Chemistry — Bonnie Garmus | 4 |
+| Lessons in Magic and Disaster — Charlie Jane Anders | 2 |
 | Lest Darkness Fall — L. Sprague de Camp | 1 |
 | Let Over Lambda — Doug Hoyte | 1 |
 | Let's Talk — Therese Huston | 1 |
@@ -1476,21 +1605,24 @@
 | Lift-the-Flap Periodic Table: An Interactive Usborne Book About the 118 Elements for Children (Ages 7-10) (See Inside) — Alice James | 1 |
 | Light (Kefahuchi Tract, #1) — M. John Harrison | 1 |
 | Light and Electron Microscopy — Elizabeth M. Slayter; Henry S. Slayter | 1 |
+| Lightbreakers — Aja Gabel | 1 |
 | Lila — Robert M. Pirsig | 1 |
 | Lilith’s Brood (Xenogenesis trilogy) — Octavia E. Butler | 1 |
 | Lincoln in the Bardo — George Saunders | 3 |
 | Linear Algebra — Elizabeth S. Meckes and Mark Meckes | 1 |
 | Linear Algebra — Jim Hefferon | 1 |
-| Linear Algebra Done Right — Sheldon Axler | 1 |
+| Linear Algebra Done Right — Sheldon Axler | 2 |
 | Linguistics: A Complete Introduction — David Hornsby | 1 |
 | Links — Nuruddin Farah | 1 |
 | Liquid Reign — Tim Reutemann | 1 |
 | LISP 1.5 Programmer's Manual — John McCarthy | 1 |
 | literally show me a healthy person — Darcie Wilder | 1 |
 | Literate Programming — Donald Knuth | 1 |
+| Little F — Michelle Tea | 1 |
 | Little First Stickers Diggers and Cranes: An Entertaining Sticker Activity Book About Construction for Children (Ages 3-5) — Hannah Watson | 1 |
 | Little Prisons — Ilona Bannister | 2 |
 | Little Women — Louisa May Alcott | 2 |
+| Little World — Josephine Rowe | 3 |
 | Little, Big — John Crowley | 1 |
 | Local Quantum Physics: Fields, Particles, Algebras — Rudolf Haag | 1 |
 | Logic — Wilfrid Hodges | 1 |
@@ -1498,24 +1630,31 @@
 | Logic Primer — Colin Allen; Michael Hand | 1 |
 | Logicomix — Apostolos Doxiadis; Christos Papadimitriou | 5 |
 | Lolita — Vladimir Nabokov | 3 |
+| Lonely Crowds — Stephanie Wambugu | 2 |
 | Lonely Planet Brazil (Country Guide) — Gary Chandler | 1 |
 | Lonesome Dove — Larry McMurtry | 5 |
+| Long Distance: Stories — Aysegül Savas | 1 |
 | Long Steel Rail — Norm Cohen | 1 |
 | Long Way to a Small Angry Planet | 2 |
 | Look to Windward — Iain M. Banks | 1 |
+| Look What You Made Me Do — John Lanchester | 1 |
 | Looking Backward — Edward Bellamy | 1 |
+| Looking for Tank Man — Ha Jin | 1 |
 | Lord of Light — Roger Zelazny | 2 |
 | Lord of Mysteries | 1 |
 | Lord of the Flies — William Golding | 5 |
 | Lore of Running — Timothy Noakes | 1 |
-| Lost Lambs — Madeline Cash | 2 |
+| Lost Lambs — Madeline Cash | 3 |
 | Love Among the Chickens | 1 |
 | Love in the Palm of His Hand, Vol. 1 — Rinteku | 1 |
 | Love in the Palm of His Hand, Vol. 2 — Rinteku | 1 |
 | Love in the Time of Cholera — Gabriel García Márquez | 1 |
 | Love Me to Death — Allison Brennan | 1 |
 | Love, Theoretically — Ali Hazelwood | 1 |
+| Loved One — Aisha Muharrar | 1 |
+| Lucky Dogs — Helen Schulman | 1 |
 | Lucy 3: Lucy and the Rise of the Parabola — Anandajit Goswami | 2 |
+| Luna, Phoenix, Queen — Julie Orringer | 1 |
 | Lyra’s Oxford — Philip Pullman | 1 |
 | Macbeth — William Shakespeare | 2 |
 | Machine Elements: Life and Design — Boris M. Klebanov; David M. Barlam; Frederic E. Nystrom | 1 |
@@ -1528,7 +1667,10 @@
 | Machining Dynamics: Frequency Response to Improved Productivity — Tony L. Schmitz; K. Scott Smith | 1 |
 | Macroeconomics for Professionals: A Guide for Analysts and Those Who Need to Understand Them — Leslie Lipschitz | 2 |
 | Mad Science: Experiments You Can Do at Home—But Probably Shouldn't — Theodore Gray | 1 |
+| Mad Sisters of Esi — Tashan Mehta | 1 |
 | Madame Bovary — Gustave Flaubert | 3 |
+| Magadh — Shrikant Verma | 1 |
+| Maggie; or, A Man and a Woman Walk Into a Bar — Katie Yee | 2 |
 | Magic Ramen: The Story of Momofuku Ando — Andrea Wang, Kana Urbanowicz | 1 |
 | Magnus O'Meere, Mind Pioneer — Kristin S Pierce | 1 |
 | Main Street Millionaire — Codie Sanchez | 1 |
@@ -1537,6 +1679,7 @@
 | Making History — Stephen Fry | 1 |
 | Malazan Book of the Fallen — Steven Erikson | 4 |
 | Malice — Keigo Higashino | 1 |
+| Man Gone Down — Michael Thomas | 1 |
 | Man in the Holocene — Max Frisch | 1 |
 | Man’yoshu — Various poets, traditionally compiled by Ōtomo no Yakamochi | 1 |
 | Managing Gigabytes — Ian H. Witten; Alistair Moffat; Timothy C. Bell | 1 |
@@ -1590,7 +1733,7 @@
 | Maui Revealed — Andrew Doughty | 1 |
 | Max Havelaar — Multatuli | 1 |
 | Max Trescott's G1000 Glass Cockpit Handbook with WAAS 4th Edition — Max Trescott | 1 |
-| May We Feed the King — Rebecca Perry | 1 |
+| May We Feed the King — Rebecca Perry | 3 |
 | MCAT Biology (Examkrackers) — Jonathan Orsay | 1 |
 | McTeague — Frank Norris | 1 |
 | Mean Spirit — Linda Hogan | 1 |
@@ -1599,6 +1742,7 @@
 | Mechanical Vibrations — J. P. Den Hartog | 1 |
 | Mechanisms and Mechanical Device Sourcebook — Nicholas P. Chironis | 1 |
 | Meditation for Beginners — Jack Kornfield | 1 |
+| Melaleuca — Angie Faye Martin | 1 |
 | Melting Stones — Tamora Pierce | 1 |
 | Memoirs Found in a Bathtub — Stanisław Lem | 1 |
 | Memoirs of a Geisha — Arthur Golden | 2 |
@@ -1609,6 +1753,7 @@
 | Memos From The Chairman — Alan Greenberg | 2 |
 | Men Against the Sea — Charles Nordhoff and James Norman Hall | 1 |
 | Men Are from Mars, Women Are from Venus — John Gray | 1 |
+| Mercy — Joan Silber | 1 |
 | Metal Cutting — Edward M. Trent | 1 |
 | Methods of Modern Mathematical Physics — Michael Reed and Barry Simon | 1 |
 | Methods of Operations Research | 1 |
@@ -1618,9 +1763,11 @@
 | Michele Ferrero — Salvatore Giannella | 1 |
 | Micromastery: Learn Small, Learn Fast, and Find the Hidden Path to Happiness — Robert Twigger | 1 |
 | Microserfs — Douglas Coupland | 3 |
+| Middle Spoon — Alejandro Varela | 1 |
 | Middlemarch — George Eliot | 6 |
 | Middlesex — Jeffrey Eugenides | 2 |
 | Midnight Tides — Steven Erikson | 1 |
+| Midnight Timetable: A Novel in Ghost Stories — Bora Chung | 1 |
 | Midnight's Children — Salman Rushdie | 4 |
 | Mike and Psmith | 1 |
 | Milk and Honey — Rupi Kaur | 1 |
@@ -1629,14 +1776,16 @@
 | Min kamp Series — Karl Ove Knausgård | 1 |
 | Mind-Body Problem — Rebecca Goldstein | 1 |
 | Mindfulness in Plain English — Henepola Gunaratana | 3 |
+| Minor Black Figures — Brandon Taylor | 1 |
 | Mirror Mirror — Gregory Maguire | 1 |
 | Mistakes That Worked: 40 Familiar Inventions & How They Came to Be — Charlotte Foltz Jones and John O'Brien | 1 |
 | Mistborn — Brandon Sanderson | 2 |
 | Mistborn series — Brandon Sanderson | 1 |
 | Mitch Rapp series — Vince Flynn | 1 |
-| Moby-Dick — Herman Melville | 8 |
+| Moby-Dick — Herman Melville | 10 |
 | Moby-Dick Or, the Whale | 1 |
 | Modelling Extremal Events — Paul Embrechts; Claudia Klüppelberg; Thomas Mikosch | 2 |
+| Moderation — Elaine Castillo | 1 |
 | Modern C++ Design — Andrei Alexandrescu | 1 |
 | Modern Classical Physics — Thorne and Blandford | 1 |
 | Modern Cryptography and Elliptic Curves: A Beginner's Guide — Thomas R. Shemanske | 1 |
@@ -1646,6 +1795,7 @@
 | Modern Geometry — Methods and Applications — B. A. Dubrovin | 1 |
 | Modern Grinding Process Technology — Stuart C. Salmon | 1 |
 | Modern Operating Systems — Andrew S. Tanenbaum; Herbert Bos | 3 |
+| Modernism: A Literature in Crisis — Terry Eagleton | 1 |
 | Modernist Cuisine — Nathan Myhrvold, Chris Young, Maxime Bilet | 1 |
 | Molecular Biology of the Cell — Bruce Alberts; Alexander Johnson; Julian Lewis; David Morgan; Martin Raff; Keith Roberts; Peter Walter | 6 |
 | Molecular Thermodynamics — Donald A. McQuarrie; John D. Simon | 1 |
@@ -1654,6 +1804,8 @@
 | Monk & Robot — Becky Chambers | 1 |
 | Monsters of Men | 1 |
 | Monstrous Regiment — Terry Pratchett | 1 |
+| Moonflow — Bitter Karella | 1 |
+| Moonlight and Dust — Jasmin McGaughey | 1 |
 | Moonshine beyond the Monster — Terry Gannon | 1 |
 | More Effective C# — Bill Wagner | 1 |
 | More Effective C++ — Scott Meyers | 1 |
@@ -1666,6 +1818,7 @@
 | Mother Courage and Her Children (Modern Classics) — Bertolt Brecht | 1 |
 | Mother of Learning — nobody103 | 2 |
 | Motherless Brooklyn — Jonathan Lethem | 1 |
+| Mothers — Brenda Lozano, tr. Heather Cleary | 1 |
 | Mr Norris Changes Trains | 1 |
 | Mr Tompkins in Paperback — George Gamow | 1 |
 | Mr. Bunny's Big Cup o' Java — Carlton Egremont III | 2 |
@@ -1675,21 +1828,25 @@
 | Mr. Kafka and Other Tales from the Time of the Cult — Bohumil Hrabal | 1 |
 | Mr. Penumbra's 24-Hour Bookstore — Robin Sloan | 3 |
 | Mr. Vertigo — Paul Auster | 1 |
-| Mrs Dalloway — Woolf | 4 |
+| Mrs Dalloway — Woolf | 5 |
 | Mucusless Diet Healing System — Arnold Ehret | 1 |
 | Muévelo: The Enduring Legacy of Latin Music Across Borders — Verónica Bayetti Flores and Miriam Zoila Pérez | 1 |
 | Multivariable Calculus — George Cain and James Herod | 1 |
 | Murder on the Orient Express — Agatha Christie | 2 |
 | Musashi — Eiji Yoshikawa; Charles S. Terry | 1 |
-| Music Against the Night — Yiyun Li | 1 |
+| Muscle Man — Jordan Castro | 2 |
+| Music Against the Night — Yiyun Li | 2 |
 | Mutiny on the Bounty — Charles Nordhoff; James Norman Hall (probable source identity) | 2 |
 | My Best Mathematical and Logic Puzzles (Dover Recreational Math) — Martin Gardner | 2 |
 | My Crazy Inventions Sketchbook: 50 Awesome Drawing Activities for Young Inventors — Lisa Regan and Andrew Rae | 1 |
 | My Dark Vanessa — Kate Elizabeth Russell | 1 |
+| My Friend Is Sad — Mo Willems | 1 |
 | My Grandmother's Hands — Resmaa Menakem | 1 |
 | My Life In Advertising & Scientific Advertising — Claude C. Hopkins | 2 |
 | My Man Jeeves — P.G. Wodehouse | 2 |
 | My Side of the Mountain — George | 1 |
+| My Sister, the Serial Killer — Oyinkan Braithwaite | 1 |
+| My Work — Olga Ravn | 1 |
 | Mythos - The Greek Myths Retold (Stephen Fry's Great Mythology, #1) — Stephen Fry | 1 |
 | Naive Set Theory — Paul R. Halmos | 1 |
 | Naked Lunch — William S. Burroughs | 1 |
@@ -1697,7 +1854,9 @@
 | Napoleon and Modern War — Napoleon and Col. Lanza | 1 |
 | Narcissus and Goldmund — Hermann Hesse | 1 |
 | NASA Mathematician Katherine Johnson — Heather E. Schwartz | 1 |
+| Near Flesh: Stories — Katherine Dunn | 1 |
 | Near-Field Optics: Theory, Instrumentation, and Applications — Michael A. Paesler; Patrick J. Moyer | 1 |
+| Nebraska — Monica Datta | 1 |
 | Nectar in a Sieve — Kamala Markandaya | 1 |
 | Needful Things — Stephen King | 1 |
 | Net Force — Steve Perry | 1 |
@@ -1705,9 +1864,10 @@
 | Network Medicine: Complex Systems in Human Disease — Joseph Loscalzo, Albert-László Barabási & Edwin K. Silverman | 1 |
 | Network Security Hacks — Andrew Lockhart | 1 |
 | Network Warrior — Gary A. Donahue | 1 |
+| Networks — Mark Newman | 1 |
 | Networks, Crowds, and Markets — David Easley; Jon Kleinberg | 1 |
 | Neural Networks and Deep Learning — Michael Nielsen | 2 |
-| Neuromancer — William Gibson | 8 |
+| Neuromancer — William Gibson | 9 |
 | Neuropath — R. Scott Bakker | 1 |
 | Neuroscience — Mark F. Bear | 2 |
 | Never Eat Alone — Keith Ferrazzi; Tahl Raz | 4 |
@@ -1720,6 +1880,9 @@
 | Nexus — Ramez Naam | 3 |
 | Nicole Oresme and the Medieval Geometry of Qualities and Motions — Marshall Clagett | 1 |
 | Night Boat to Tangier — Kevin Barry | 1 |
+| Night of a Thousand Hells — Intan Paramaditha | 1 |
+| Night Watch: Poems — Kevin Young | 1 |
+| Nightbitch — Rachel Yoder | 2 |
 | Nim in Action — Dominik Picheta | 1 |
 | Nine Stories — J. D. Salinger | 3 |
 | Nineteen Eighty-Four — George Orwell | 11 |
@@ -1732,10 +1895,12 @@
 | Nobody Wants to Read Your Shit — Steven Pressfield | 1 |
 | Nona the Ninth — Tamsyn Muir | 1 |
 | Noncommutative Geometry — Alain Connes | 1 |
-| Nonlinear Dynamics and Chaos — Steven H. Strogatz | 2 |
+| Nonlinear Dynamics and Chaos — Steven H. Strogatz | 3 |
+| Nonstop Bodies — Rennie McDougall | 1 |
 | Nonviolent Communication — Marshall B. Rosenberg | 6 |
 | Normal People — Sally Rooney; Katia Benovich | 2 |
 | Norse Mythology — Neil Gaiman; Anna Llisterri | 2 |
+| North American Stadiums — Grady Chambers | 1 |
 | North Woods — Daniel Mason | 2 |
 | Northern Lights — Philip Pullman | 1 |
 | Norwegian Wood — Haruki Murakami | 4 |
@@ -1744,6 +1909,7 @@
 | Notes on Fermat's Last Theorem — A. J. Van Der Poorten | 1 |
 | Notes on the Synthesis of Form — Christopher Alexander | 3 |
 | Nothing to Fear — Julie McFadden | 1 |
+| Nova Scotia House — Charlie Porter | 1 |
 | Now & Ben: The Modern Inventions of Benjamin Franklin — Gene Barretta | 1 |
 | Now, Discover Your Strengths — Don Clifton | 2 |
 | Number Theory — George E. Andews | 1 |
@@ -1754,8 +1920,10 @@
 | Number Theory Revealed: A Masterclass — Andrew Granville | 1 |
 | number9dream — David Mitchell | 1 |
 | Numerical Linear Algebra — Lloyd N. Trefethen; David Bau III | 1 |
+| Nymph — Stephanie LaCava | 1 |
 | Nyxia Unleashed — Scott Reintgen | 1 |
 | Nyxia Uprising (The Nyxia Triad) — Scott Reintgen | 1 |
+| O Caledonia — Elspeth Barker | 1 |
 | Object Thinking — David West | 2 |
 | Object-Oriented Analysis and Design with Applications — Grady Booch | 1 |
 | Object-Oriented Design Heuristics — Arthur J. Riel | 1 |
@@ -1766,7 +1934,9 @@
 | Obviously Awesome — April Dunford | 1 |
 | Ocean Flying — Louise Sacchi | 1 |
 | October The First Is Too Late — Fred Hoyle | 1 |
+| Of Cattle and Men — Ana Paula Maia | 1 |
 | Of Human Bondage — W. Somerset Maugham | 1 |
+| Of Loss and Lavender — Sinan Antoon | 1 |
 | Of Mice and Men — John Steinbeck | 4 |
 | Off the Reservation — Stephen Graham Jones | 1 |
 | Office Hours with a Geometric Group Theorist — Matt Clay; Dan Margalit (editors) | 1 |
@@ -1780,12 +1950,12 @@
 | Oliver Twist — Charles Dickens | 2 |
 | On Combat: The Psychology and Physiology of Deadly Conflict in War and Peace — Dave Grossman; Loren W. Christensen | 1 |
 | On Directing Film — David Mamet | 1 |
-| On Earth as it is Beneath — Ana Paula Maia | 2 |
+| On Earth as it is Beneath — Ana Paula Maia | 3 |
 | On Food and Cooking — McGee | 3 |
 | On Knots — Louis Kauffman | 1 |
 | On Lisp — Paul Graham | 3 |
 | On Machine Intelligence — Donald Michie | 1 |
-| On Morrison — Namwali Serpell | 2 |
+| On Morrison — Namwali Serpell | 4 |
 | On Numbers and Games — John H. Conway | 2 |
 | On Power — Robert A. Caro | 1 |
 | On Protracted War — Mao Zedong | 1 |
@@ -1795,16 +1965,21 @@
 | On the Calculation of Volume III — Solvej Balle | 1 |
 | On the Road — Jack Kerouac | 6 |
 | Once An Eagle — Anton Myrer | 3 |
+| Once upon a Time There Was Truth — Jack Zipes | 1 |
 | One Flew Over the Cuckoo’s Nest — Ken Kesey | 2 |
 | One Hundred Years of Solitude — Gabriel García Márquez | 10 |
 | One of Ours — Willa Cather | 1 |
+| One of Us — Dan Chaon | 1 |
 | One Second After — William R. Forstchen | 2 |
 | One Simple Idea — Stephen Key | 2 |
+| One Sun Only — Camille Bordas | 1 |
 | One Thousand Exercises in Probability — Geoffrey R. Grimmett, David R. Stirzaker | 1 |
 | One to Many — Jason Fladlien | 1 |
+| Only Sing: 152 Uncollected Dream Songs — John Berryman, ed. Shane McCrae | 1 |
 | Only the Longest Threads — Tasneem Zehra Husain | 1 |
 | Open City — Teju Cole | 1 |
 | Open Throat — Henry Hoke | 1 |
+| Open Wide — Jessica Gross | 1 |
 | Open-Channel Hydraulics — Ven Te Chow | 1 |
 | Operating System Concepts — Abraham Silberschatz | 1 |
 | Operating Systems: Design and Implementation — Andrew S. Tanenbaum | 2 |
@@ -1814,34 +1989,47 @@
 | Organic Chemistry in Its Applications to Agriculture and Physiology — Justus von Liebig | 1 |
 | Origami Design Secrets — Robert J. Lang | 1 |
 | Origin — Dan Brown | 1 |
-| Orlando — Virginia Woolf | 1 |
+| Orlanda — Jacqueline Harpman | 1 |
+| Orlando — Virginia Woolf | 2 |
 | Orwell's Revenge — Peter W. Huber | 2 |
 | Oryx and Crake — Margaret Atwood | 3 |
 | Oscar: The Style, Inspiration and Life of Oscar de la Renta — Sarah Mower | 1 |
 | Oscillations and Waves — Kato | 1 |
+| Ostrich — Matt Greene | 1 |
 | Othello — William Shakespeare | 1 |
+| Other People’s Fun — Harriet Lane | 1 |
 | Otherland — Tad Williams | 1 |
 | Otis and Will Discover the Deep: The Record-Setting Dive of the Bathysphere — Barb Rosenstock, Katherine Roy | 1 |
+| Our Country Friends — Gary Shteyngart | 2 |
+| Our Share of Night — Mariana Enriquez | 1 |
+| Our Wives Under the Sea — Julia Armfield | 1 |
+| Out — Natsuo Kirino | 1 |
 | Outer Dark — Cormac McCarthy | 1 |
 | Outer Order, Inner Calm — Gretchen Rubin | 1 |
+| Outgrowing God: A Beginner’s Guide to Atheism — Richard Dawkins | 1 |
+| Outlawed — Anna North | 1 |
 | Outlaws of the Marsh — Shi Nai’an | 1 |
 | Oxford English Dictionary — Oxford University Press | 1 |
 | p-adic Analysis Compared with Real — Svetlana Katok | 1 |
 | p-adic Numbers: An Introduction — Fernando Q. Gouvêa | 1 |
 | Pachinko — Min Jin Lee | 6 |
 | Page — Tamora Pierce | 1 |
+| Palaver — Bryan Washington | 1 |
 | Pale Fire — Vladimir Nabokov | 3 |
+| Pan — Michael Clune | 1 |
 | Pandora's Star — Peter F. Hamilton | 2 |
 | Papa's Mechanical Fish — Candace Fleming, Boris Kulikov | 1 |
 | Parable of the Sower — Octavia E. Butler | 4 |
 | Paradigms of Artificial Intelligence Programming — Peter Norvig | 2 |
 | Paradise Lost — John Milton | 2 |
+| Paradiso 17 — Hannah Lillith Assadi | 1 |
 | Parallel and Concurrent Programming in Haskell — Simon Marlow | 1 |
 | Parker O-Ring Handbook — Parker Hannifin Corporation | 1 |
 | Particle Physics and Introduction to Field Theory — T. D. Lee | 1 |
-| Partita — Barbara Kingsolver | 1 |
+| Partita — Barbara Kingsolver | 2 |
 | Partitions (Kitne Pakistan) — Kamleshwar | 1 |
-| Passengers — Alexander Maksik | 1 |
+| Passengers — Alexander Maksik | 2 |
+| Patchwork — Tom Comitta | 2 |
 | Patriot Games — Tom Clancy | 1 |
 | Patriotic Gore — Edmund Wilson | 1 |
 | Pattern Recognition — William Gibson | 3 |
@@ -1853,17 +2041,20 @@
 | Payments Systems in the U.S.A — Carol Coye Benson | 1 |
 | Peace Like a River — Leif Enger | 1 |
 | Peek Inside how a Fire Truck works: An Interactive Introduction to Firefighters Who Save the Day for Children (Ages 3-5) — Lara Bryan | 1 |
+| People Like Us — Jason Mott | 1 |
 | People of the Book — Geraldine Brooks | 1 |
 | Perdido Street Station — China Miéville | 3 |
 | Perelandra — C. S. Lewis | 1 |
+| Perfecting the Shot — Mathias Enard | 1 |
 | Perfidia: A novel — James Ellroy | 1 |
 | Perfume: The Story of a Murderer — Patrick Süskind | 1 |
 | Perhaps the Stars — Ada Palmer | 1 |
 | Perl Best Practices — Damian Conway | 1 |
 | Perl Testing: A Developer's Notebook — Ian Langworth; chromatic | 1 |
 | Permission Marketing — Seth Godin | 1 |
-| Permutation City — Greg Egan | 9 |
+| Permutation City — Greg Egan | 10 |
 | Perseverance Island | 1 |
+| Personal Days — Ed Park | 2 |
 | Persuasion Story Code — David Garfinkel | 1 |
 | Peter Norton's Assembly Language Book for the IBM PC — Peter Norton | 1 |
 | Petroleum Refining in Nontechnical Language — William L. Leffler | 2 |
@@ -1878,25 +2069,29 @@
 | Physics: A Complete Introduction — Jim Breithaupt | 1 |
 | Physics: Principles with Applications — Douglas Giancoli | 1 |
 | Physik mit Bleistift — Hermann Schulz | 1 |
+| Pick a Color — Souvankham Thammavongsa | 1 |
 | Pigeon — Patrick Süskind | 1 |
 | Pihkal: A Chemical Love Story — Alexander Shulgin | 2 |
 | Pilot's Handbook of Aeronautical Knowledge — United States Federal Aviation Administration | 1 |
 | Pioneering Portfolio Management — David F. Swensen | 1 |
-| Piranesi — Susanna Clarke | 4 |
+| Piranesi — Susanna Clarke | 5 |
 | Pirate Freedom — Gene Wolfe | 1 |
 | Pitch Anything — Oren Klaff | 2 |
 | Pixar Storytelling: Rules for Effective Storytelling Based on Pixar’s Greatest Films — Dean Movshovitz | 1 |
 | Planes — Byron Barton | 1 |
+| Plant Lady — Minyoung Kang | 1 |
 | Points of Origin — John L. Orr | 1 |
 | Politics Is for Power: How to Move Beyond Political Hobbyism, Take Action, and Make Real Change — Eitan D. Hersh | 1 |
 | Polostan — Neal Stephenson | 2 |
 | Pomodoro Technique Illustrated — Staffan Nöteberg | 1 |
 | Pompeii — Robert Harris | 1 |
+| Pond — Claire-Louise Bennett | 1 |
 | Poor No More — Robert Ruark | 1 |
 | Poor White — Sherwood Anderson | 1 |
 | Pop!: The Invention of Bubble Gum — Meghan McCarthy | 1 |
 | Portraits of Interiors — Axel Vervoordt | 1 |
 | Positioning — Al Ries | 4 |
+| Possession — A. S. Byatt | 1 |
 | Postsingular — Rudy Rucker | 1 |
 | Powers — Ursula K. Le Guin | 2 |
 | Practical Common Lisp — Peter Seibel | 1 |
@@ -1904,6 +2099,7 @@
 | Practical Electronics for Inventors — Paul Scherz; Simon Monk | 1 |
 | Practical Object Oriented Design in Ruby — Sandi Metz | 1 |
 | Practical Typography | 1 |
+| Practice of Cloud System Administration, The: DevOps and SRE Practices for Web Services, Volume 2 — Thomas A. Limoncelli, Strata R. Chalup and Christina J. Hogan | 1 |
 | Practices of an Agile Developer — Venkat Subramaniam | 1 |
 | Pragmatic Unit Testing in C# with NUnit — Andy Hunt | 1 |
 | Precision Machine Design — Alexander H. Slocum | 1 |
@@ -1988,6 +2184,7 @@
 | Python for Data Analysis — Wes McKinney | 1 |
 | Python for Finance — Yves Hilpisch | 1 |
 | Python Tricks: A Buffet of Awesome Python Features (2017) — Dan Bader | 1 |
+| Python’s Kiss — Louise Erdrich | 1 |
 | Q.E.D. — Burkard Polster | 1 |
 | Quality of Earnings — Thornton O'Glove | 1 |
 | Quantum Computation and Quantum Information — Michael A. Nielsen | 3 |
@@ -2010,6 +2207,9 @@
 | Quantum Thief — Hannu Rajaniemi | 4 |
 | Quarantine — Greg Egan | 1 |
 | Quarks, Leptons & Gauge Fields — Kerson Huang | 1 |
+| Queen Esther — John Irving | 1 |
+| Queen Mab — Emily McBride | 1 |
+| Questions 27 & 28 — Karen Tei Yamashita | 1 |
 | Quo Vadis — Henryk Sienkiewicz | 2 |
 | Rabbit at Rest — John Updike | 3 |
 | Rabbit Is Rich — John Updike | 3 |
@@ -2044,10 +2244,12 @@
 | Reamde — Neal Stephenson | 2 |
 | Reaper's Gale — Steven Erikson | 1 |
 | Rebecca — Daphne du Maurier | 1 |
+| Recitatif — Toni Morrison | 1 |
 | Record of a Space Born Few | 1 |
 | Recruiting — Ryan Breslow | 1 |
 | Recursion — Blake Crouch | 4 |
 | Recycling Rates of Metals: A Status Report — UNEP | 1 |
+| Red Clocks — Leni Zumas | 1 |
 | Red Crosses — Sasha Filipenko | 1 |
 | Red Mars — Kim Stanley Robinson | 2 |
 | Red Moon — Kim Stanley Robinson | 1 |
@@ -2058,7 +2260,7 @@
 | Red, White & Royal Blue — Casey McQuiston | 1 |
 | Redwinter series — Ed McDonald | 1 |
 | Refactoring to Patterns — Joshua Kerievsky | 1 |
-| Refactoring UI — Adam Wathan & Steve Schoger | 1 |
+| Refactoring UI — Adam Wathan & Steve Schoger | 2 |
 | Refactoring: Improving the Design of Existing Code — Martin Fowler | 2 |
 | Regularity Theory for Elliptic PDE — Xavier Fernández-Real; Xavier Ros-Oton | 1 |
 | Reinforcement Learning — Richard S. Sutton, Andrew G. Barto | 2 |
@@ -2085,6 +2287,7 @@
 | Ring — Stephen Baxter | 1 |
 | Rings and Categories of Modules — Frank W. Anderson and Kent R. Fuller | 1 |
 | Ringworld — Larry Niven | 3 |
+| Ripeness — Sarah Moss | 1 |
 | Rise and Fall — Eliot Schrefer | 1 |
 | Riverworld series — Philip José Farmer | 1 |
 | Roadside Picnic — Arkady Strugatsky | 2 |
@@ -2097,19 +2300,27 @@
 | Romeo and Juliet — William Shakespeare | 2 |
 | Roots of Strategy — Thomas R. Phillips | 1 |
 | Rose/House — Arkady Martine | 1 |
+| Rosemary’s Baby — Ira Levin | 1 |
 | Rosencrantz and Guildenstern Are Dead — Tom Stoppard | 1 |
 | Rosewater — Tade Thompson | 1 |
 | Rosie Revere, Engineer — Andrea Beaty, David Roberts | 1 |
+| Routledge International Handbook of Ignorance Studies — Matthias Gross and Linsey McGoey, editors | 1 |
 | Rule of the Bone — Russell Banks | 1 |
 | Ruminations on C++ — Andrew Koenig; Barbara E. Moo | 1 |
 | Rust Atomics and Locks — Mara Bos | 2 |
+| Ruth — Kate Riley | 1 |
 | S. (Ship of Theseus) — J. J. Abrams; Doug Dorst | 1 |
+| Sacrament — Susan Straight | 1 |
 | Safety and Survival at Sea — E. C. B. Lee; Kenneth Lee | 1 |
 | Salt, Fat, Acid, Heat — Samin Nosrat | 3 |
+| Salvage — Jennifer Mills | 1 |
+| Same Bed Different Dreams — Ed Park | 2 |
 | Sand and Sustainability: 10 Strategic Recommendations to Avert a Crisis — UNEP | 1 |
 | Sands of Mars — Arthur C. Clarke | 2 |
+| Sandwich — Catherine Newman | 1 |
 | Savage News — Jessica Yellin | 1 |
 | Save the Cat — Blake Snyder | 1 |
+| Saving the Fire — Itamar Vieira Junior | 1 |
 | Say Again, Please — Bob Gardner | 1 |
 | Scaling People — Claire Hughes Johnson | 3 |
 | Scaling Up: How a Few Companies Make It...and Why the Rest Don't (Rockefeller Habits 2.0) — Verne Harnish | 2 |
@@ -2123,8 +2334,9 @@
 | Science Year by Year: A Visual History, from Stone Tools to Space Travel — DK | 1 |
 | Scientific Advertising — Claude C. Hopkins | 2 |
 | Scientific Forth — Julian V. Noble | 1 |
-| Scream with Me — Eleanor Johnson | 1 |
+| Scream with Me — Eleanor Johnson | 2 |
 | Scrooge's Cryptic Carol — Gilmore, Robert; R. S. Gilmore | 1 |
+| Sea Now — Eva Meijer, tr. Anne Thompson Melo | 1 |
 | Sea of Tranquility — Emily St. John Mandel | 5 |
 | Sea/Shadow trilogies | 1 |
 | Search and Screening | 1 |
@@ -2136,6 +2348,7 @@
 | Secrets of Power Negotiating — Roger Dawson | 2 |
 | Secrets of the Sommeliers — Rajat Parr & Jordan Mackay | 1 |
 | Security Analysis — Benjamin Graham | 3 |
+| Seduction Theory — Emily Adrian | 1 |
 | See Inside How Things Work: A Usborne Flap Book Revealing Car Engines, Submarines, and Machines for Kids (Ages 6-9) — Conrad Mason | 1 |
 | See MIPS Run — Dominic Sweetman | 1 |
 | Seeds in the Heart — Donald Keene | 1 |
@@ -2144,6 +2357,7 @@
 | Selected Papers on Optomechanical Design — O’Shea, Donald, ed. | 1 |
 | Selected Poems — Paul Celan | 1 |
 | Selected Stories of Anton Chekhov — Anton Chekhov | 1 |
+| Self Care — Leigh Stein | 1 |
 | Sell with a Story — Paul Smith | 1 |
 | Semantic Information Processing — Marvin Minsky | 1 |
 | Semiconductor Packaging: Materials Interaction and Reliability — John H. Lau | 1 |
@@ -2159,6 +2373,7 @@
 | Shadow & Claw — Gene Wolfe | 1 |
 | Shadow Games — Glen Cook | 1 |
 | Shadow of the Sun — Sylvia Pell | 1 |
+| Shadow Ticket — Thomas Pynchon | 1 |
 | Shadows Linger | 1 |
 | Shadows of the Apt — Adrian Tchaikovsky | 1 |
 | Shakespeare in a Divided America — James Shapiro | 1 |
@@ -2183,8 +2398,11 @@
 | Silence — Shusaku Endo | 1 |
 | Silently and Very Fast — Catherynne M. Valente | 1 |
 | Silverview — John le Carré | 1 |
+| Simple Heart — Cho Haejin | 1 |
+| Simplicity — Mattie Lubchansky | 2 |
 | Single Variable Calculus: Early Transcendentals — James Stewart | 1 |
 | Singularity Sky — Charles Stross | 1 |
+| Sisters in Yellow — Mieko Kawakami | 1 |
 | Site Reliability Engineering — Niall Richard Murphy; Betsy Beyer; Chris Jones; Jennifer Petoff (editors) | 4 |
 | Six Days of the Condor — James Grady | 2 |
 | Six Dots: A Story of Young Louis Braille — Jen Bryant, Boris Kulikov | 1 |
@@ -2201,7 +2419,7 @@
 | Smalltalk-80: The Language and Its Implementation — Adele Goldberg; David Robson | 3 |
 | Smart Brevity — Jim VandeHei; Mike Allen; Roy Schwartz | 1 |
 | Smart People Don’t Diet — Charlotte N. Markey | 1 |
-| Snow Crash — Neal Stephenson | 13 |
+| Snow Crash — Neal Stephenson | 14 |
 | Snow Falling on Cedars — David Guterson | 1 |
 | Snowdrops — Andrew Miller | 1 |
 | So Big — Edna Ferber | 1 |
@@ -2221,17 +2439,21 @@
 | Soldiers Live — Glen Cook | 1 |
 | Solid Code — Donis Marshall; John Bruno | 1 |
 | Solid State Physics — Ashcroft and Mermin | 1 |
+| Solitaria — Eliana Alves Cruz | 1 |
+| Solstice — Carol Gilligan | 1 |
 | Solution Selling — Michael Bosworth | 1 |
 | Solving Kepler's Equation over Three Centuries — Peter Colwell | 1 |
 | Something Wicked This Way Comes — Ray Bradbury | 1 |
 | Sometimes a Great Notion — Ken Kesey | 4 |
 | Sono un ottimista globale — Bill Gates; Massimo Franco | 1 |
+| Sophie, Standing There — Meg Mason | 1 |
 | Sophie’s Choice — William Styron | 1 |
 | Sophie's World — Jostein Gaarder | 2 |
 | Sorrows of Werther — Johann Wolfgang von Goethe | 1 |
 | Sourcebook in the Mathematics of Ancient Greece and the Eastern Mediterranean — Victor J. Katz; Clemency Montelle (editors) | 1 |
 | Sources of Quantum Mechanics — B. L. van der Waerden (editor) | 1 |
 | South of the Border, West of the Sun — Haruki Murakami | 2 |
+| Southern Imagining — Elleke Boehmer | 1 |
 | Southern Reach Trilogy — Jeff VanderMeer | 1 |
 | Space Invaders — Nona Fernandez | 1 |
 | Space-Filling Curves — Hans Sagan | 1 |
@@ -2249,6 +2471,7 @@
 | Spin Sucks — Gini Dietrich | 1 |
 | Spook Country — William Gibson | 1 |
 | Sprawl trilogy — William Gibson | 1 |
+| Spread Me — Sarah Gailey | 1 |
 | Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days — Jake Knapp, John Zeratsky, Braden Kowitz | 3 |
 | Spy the Lie: Former CIA Officers Teach You How to Detect Deception — Philip Houston, Michael Floyd, Susan Carnicero, Don Tennant | 1 |
 | SQL for Smarties — Joe Celko | 1 |
@@ -2273,7 +2496,7 @@
 | Starting Strength — Mark Rippetoe; Lon Kilgore | 2 |
 | Startup Playbook — Sam Altman | 1 |
 | Station Eleven — Emily St. John Mandel | 5 |
-| Stations — Louise Kennedy | 2 |
+| Stations — Louise Kennedy | 3 |
 | Statistical Consequences of Fat Tails — Nassim Nicholas Taleb | 3 |
 | Statistical Decision Theory and Bayesian Analysis — James O. Berger | 1 |
 | Statistical Inference — George Casella; Roger L. Berger | 1 |
@@ -2323,6 +2546,8 @@
 | Sublimation — Isabel J. Kim | 1 |
 | Successful Investing is a Process — Jacques Lussier | 1 |
 | Sum — David Eagleman | 6 |
+| Sunbirth — An Yu | 1 |
+| Sunburn — Chloe Michelle Howarth | 1 |
 | Sunrise on the Reaping — Suzanne Collins | 1 |
 | Super Porphyry Copper & Gold Deposits: A Global Perspective — T. M. Porter (editor) | 1 |
 | Super Sad True Love Story — Gary Shteyngart | 1 |
@@ -2333,13 +2558,15 @@
 | Surreal Numbers — Donald E. Knuth | 3 |
 | Surviving Climate Anxiety: A Guide to Coping, Healing, and Thriving — Thomas Doherty | 1 |
 | Suttree — Cormac McCarthy | 2 |
+| Swallows — Natsuo Kirino, tr. Lisa Hofmann-Kuroda | 1 |
 | Swan Song — Robert McCammon | 1 |
 | Swann’s Way — Marcel Proust | 1 |
 | Sweet Dreams, Sarah: From Slavery to Inventor — Vivian Kirkfield, Chris Ewald | 1 |
 | Sweet Thursday — John Steinbeck | 1 |
+| Sweetener — Marissa Higgins | 1 |
 | Swirl & Vortex — Larry Levis | 1 |
 | Swiss Graphic Design — Richard Hollis | 1 |
-| Switzy — Emma Cline | 2 |
+| Switzy — Emma Cline | 4 |
 | Sword & Citadel — Gene Wolfe | 1 |
 | Sword of Shannara — Terry Brooks; Terry Brroks | 1 |
 | Synchronization: A Universal Concept in Nonlinear Sciences — Arkady Pikovsky; Michael Rosenblum; Jürgen Kurths | 1 |
@@ -2366,6 +2593,7 @@
 | Teichmüller Theory, Volume 1 — John H. Hubbard | 1 |
 | Teixcalaan — Arkady Martine | 1 |
 | Telegraph Avenue — Michael Chabon | 1 |
+| Television — Lauren Rothery | 1 |
 | Tell Me I'm An Artist — Chelsea Martin | 2 |
 | Telling Tales — Ann Cleeves | 1 |
 | Tempt Me at Twilight — Lisa Kleypas | 1 |
@@ -2380,6 +2608,7 @@
 | Test Driven Development: By Example — Kent Beck | 1 |
 | Test-Driven Development with Python — Harry Percival | 1 |
 | Tested Advertising Methods — John Caples | 1 |
+| That Summer’s End — Lee Seong-bok | 1 |
 | The 1-Page Marketing Plan: Get New Customers, Make More Money, And Stand out From The Crowd — Allan Dib | 2 |
 | The 100 Greatest Advertisements: Who Wrote Them and What They Did — Julian Lewis Watkins | 1 |
 | The 13 Clocks — James Thurber | 1 |
@@ -2401,6 +2630,7 @@
 | The Afghan — Frederick Forsyth | 1 |
 | The Age of Innocence — Edith Wharton | 3 |
 | The Agony and the Ecstasy — Irving Stone | 1 |
+| The Airways — Jennifer Mills | 1 |
 | The Alchemist — Paulo Coelho | 9 |
 | The Algebraist — Iain M. Banks | 2 |
 | The Alice Network — Kate Quinn | 1 |
@@ -2411,6 +2641,7 @@
 | The Anarchist Cookbook — William Powell | 1 |
 | The Andromeda Strain — Michael Crichton | 4 |
 | The Annapolis Book of Seamanship — John Rousmaniere | 1 |
+| The Anniversary — Andrea Bajani | 1 |
 | The Annotated Turing — Charles Petzold | 4 |
 | The Ants — Bert Hölldobler and Edward O. Wilson | 1 |
 | The Apple II Circuit Description — Winston D. Gayler | 1 |
@@ -2420,7 +2651,7 @@
 | The Art of Agile Development — James Shore | 1 |
 | The Art of Asking — Amanda Palmer | 1 |
 | The Art of Biblical Narrative — Robert Alter | 1 |
-| The Art of Computer Programming — Donald E. Knuth | 4 |
+| The Art of Computer Programming — Donald E. Knuth | 5 |
 | The Art of Edena — Moebius | 1 |
 | The Art of Electronics — Paul Horowitz; Winfield Hill | 1 |
 | The Art of Game Design — Jesse Schell | 2 |
@@ -2455,7 +2686,7 @@
 | The Battle Between the Frogs and the Mice | 1 |
 | The Bear and the Serpent (Echoes of the Fall, volume 2; source: “Bear/Serpent one”) — Adrian Tchaikovsky | 1 |
 | The Bee Sting — Paul Murray | 1 |
-| The Bell Jar — Sylvia Plath | 5 |
+| The Bell Jar — Sylvia Plath | 6 |
 | The Berlin Stories — Christopher Isherwood | 1 |
 | The Best American Short Stories (series) — Various authors and editors, series founded by Edward J. O’Brien | 1 |
 | The Best American Short Stories 1994 — Tobias Wolff and Katrina Kenison (editors) | 1 |
@@ -2463,6 +2694,7 @@
 | The Bible of Options Strategies — Guy Cohen | 1 |
 | The Big Sleep — Raymond Chandler | 1 |
 | The Biology of Cancer, 2nd Edition — Robert A. Weinberg | 1 |
+| The Bird’s Nest — Shirley Jackson | 1 |
 | The Bishop — Steven James | 1 |
 | The Black Cloud — Fred Hoyle | 1 |
 | The Black Company | 1 |
@@ -2473,6 +2705,7 @@
 | The Blue Book of Nebo — Manon Steffan Ros | 1 |
 | The Blue Bottle Craft of Coffee — James Freeman | 1 |
 | The Bluest Eye — Toni Morrison | 3 |
+| The Bog Wife — Kay Chronister | 1 |
 | The Bogleheads’ Guide to Investing — Taylor Larimore; Mel Lindauer; Michael LeBoeuf | 1 |
 | The Bone People — Keri Hulme | 1 |
 | The Bonehunters — Steven Erikson | 1 |
@@ -2483,6 +2716,7 @@
 | The Book of Dust — Philip Pullman | 2 |
 | The Book of Five Rings — Miyamoto Musashi | 7 |
 | The Book of Ingenious Devices — Banū Mūsā | 1 |
+| The Book of Kells: Unlocking the Enigma — Victoria Whitworth | 1 |
 | The Book of Knowledge of Ingenious Mechanical Devices — Al-Jazarī | 1 |
 | The Book of Laughter and Forgetting — Milan Kundera | 2 |
 | The Book of Lost Names — Kristin Harmel | 1 |
@@ -2501,6 +2735,7 @@
 | The Boy Who Invented TV: The Story of Philo Farnsworth — Kathleen Krull, Greg Couch | 1 |
 | The Brand Flip — Marty Neumeier | 1 |
 | The Bricklayer's Bible — Unknown | 1 |
+| The Bridge — Colm Tóibín | 1 |
 | The Bridge of San Luis Rey — Thornton Wilder | 3 |
 | The Bridge to Lucy Dunne — Exurb1a | 1 |
 | The Brief Wondrous Life of Oscar Wao — Junot Díaz | 2 |
@@ -2524,8 +2759,10 @@
 | The Cambridge Encyclopedia of Language — David Crystal | 1 |
 | The Cambridge Introduction to Creative Writing — David Morley | 1 |
 | The Canterbury Tales — Chaucer | 2 |
+| The Captive — Kit Burgoyne | 1 |
 | The Cardinal of the Kremlin — Tom Clancy | 1 |
 | The Career Programmer — Christopher Duncan | 1 |
+| The Cartoon Guide to Statistics — Larry Gonick and Woollcott Smith | 1 |
 | The Case of the IBM 386 PC — Jim Grep | 1 |
 | The Casual Vacancy — J. K. Rowling | 1 |
 | The Cat's Table — Michael Ondaatje | 1 |
@@ -2533,17 +2770,20 @@
 | The Causal Angel — Hannu Rajaniemi | 1 |
 | The Centurions — Jean Larteguy | 1 |
 | The Chalk Man — C.J. Tudor | 1 |
+| The Channel — Jana Prikryl | 1 |
 | The Charisma Myth — Olivia Fox Cabane | 3 |
 | The Chaser — John Collier | 1 |
 | The Chicken from Minsk — Yuri B. Chernyak | 1 |
 | The Child's Discovery of Space — Jean Sauvy | 1 |
 | The Chronicles of Narnia — CS Lewis | 2 |
-| The Cider House Rules — John Irving | 2 |
+| The Cider House Rules — John Irving | 3 |
 | The Cinema of George Lucas — Marcus Hearn | 1 |
 | The Circle Opens books 1-4 — Tamora Pierce | 1 |
 | The Circus of Dr. Lao — Charles G. Finney | 1 |
 | The City & the City — China Miéville | 4 |
 | The City and Its Uncertain Walls — Haruki Murakami | 1 |
+| The City and the Pillar — Gore Vidal | 1 |
+| The City Changes Its Face — Eimear McBride | 1 |
 | The City of Ember — DuPrau | 1 |
 | The Clan of the Cave Bear — Jean M. Auel | 1 |
 | The Clockwork Rocket — Greg Egan | 1 |
@@ -2556,6 +2796,7 @@
 | The Colonel — Peter Watts | 2 |
 | The Color Purple — Alice Walker | 2 |
 | The Compleat Strategyst — J. D. Williams | 2 |
+| The Complete C Comics — Joe Brainard | 1 |
 | The Complete Calvin and Hobbes — Bill Watterson | 1 |
 | The Complete Guide to Fasting — Dr. Jason Fung | 1 |
 | The Complete Guide to Sales Force Incentive Compensation — Andris A. Zoltners | 1 |
@@ -2563,13 +2804,15 @@
 | The Complete Poems — Randall Jarrell | 1 |
 | The Complete Stories — Flannery O’Connor | 1 |
 | The Complete Stories — Franz Kafka | 1 |
+| The Complete Stories — Ingeborg Bachmann | 1 |
 | The Complete Works of HP Lovecraft — HP Lovecraft | 2 |
 | The Complete Works of Isaac Babel — Isaac Babel | 1 |
-| The Complex — Karan Mahajan | 1 |
+| The Complex — Karan Mahajan | 2 |
 | The Computational Beauty of Nature — Gary William Flake | 2 |
 | The Confessions of Nat Turner — William Styron | 1 |
 | The Confessor — Daniel Silva | 1 |
 | The Conversation: How Talking Honestly About Racism Can Transform Individuals and Organizations — Robert Livingston | 1 |
+| The Copywriter — Daniel Poppick | 1 |
 | The Cornerstone — Zoé Oldenbourg | 1 |
 | The Corpse Exhibition and Other Stories of Iraq | 2 |
 | The Corrections — Jonathan Franzen | 4 |
@@ -2578,12 +2821,14 @@
 | The Craft of Prolog — Richard A. O'Keefe | 1 |
 | The Crayon Man: the True Story of the Invention of Crayola Crayons — Natascha Biebow and Steven Salerno | 1 |
 | The Crippled God — Steven Erikson | 1 |
+| The Crucible — Arthur Miller | 2 |
 | The Crying of Lot 49 — Thomas Pynchon | 1 |
 | The Culting of Brands — Douglas Atkin | 1 |
 | The Culture Code — Clotaire Rapaille | 1 |
 | The Curious Incident of the Dog in the Night-Time — Mark Haddon | 3 |
 | The Cyberiad — Stanisław Lem | 1 |
 | The Da Vinci Code — Dan Brown | 3 |
+| The Dance and the Fire — Daniel Saldaña París | 2 |
 | The Dance of Gods — Mayer Alan Brenner | 1 |
 | The Dark Forest — Liu Cixin | 8 |
 | The Dark Side of the Moon — Martin Suter | 1 |
@@ -2594,31 +2839,37 @@
 | The Deadline — Tom DeMarco | 1 |
 | The Death of Grass — John Christopher | 1 |
 | The Death of Ivan Ilyich — Leo Tolstoy | 2 |
+| The Decadent Movement — Laura Kolbe | 1 |
 | The Declaration of Independence/Constitution of the United States — Continental Congress; United States Constitutional Convention | 1 |
 | The Deed of Paksenarrion — Elizabeth Moon | 1 |
 | The Deer and the Cauldron — Jin Yong | 1 |
+| The Definitions — Matt Greene | 1 |
 | The Deluge — Stephen Markley | 1 |
 | The Dervish House — Ian McDonald | 1 |
 | The Design and Evolution of C++ — Bjarne Stroustrup | 4 |
 | The Design and Implementation of the 4.4BSD Operating System — Marshall Kirk McKusick, Keith Bostic, Michael J. Karels and John S. Quarterman | 1 |
 | The Design Thinking Playbook — Michael Lewrick; Patrick Link; Larry Leifer | 1 |
 | The Development of Prime Number Theory: From Euclid to Hardy and Littlewood — Władysław Narkiewicz | 1 |
+| The Devil is a Southpaw — Brandon Hobson | 1 |
 | The Devil’s Dictionary — Ambrose Bierce | 1 |
 | The Devil's Hand — Jack Carr | 2 |
 | The Devil's Star — Jo Nesbø | 1 |
 | The DevOps Handbook — Gene Kim; Jez Humble; Patrick Debois; John Willis | 5 |
 | The Dharma Bums — Jack Kerouac | 4 |
-| The Diamond Age — Neal Stephenson | 11 |
+| The Diamond Age — Neal Stephenson | 12 |
 | The Diamond Eye — Kate Quinn | 2 |
 | The Diamond of Darkhold | 1 |
 | The Diaries of Adam and Eve — Mark Twain | 1 |
+| The Dinner Party — Viola van de Sandt | 1 |
 | The Dirty Guide to Wine — Alice Feiring | 1 |
-| The Disappearers — Marlon James | 2 |
+| The Disappearers — Marlon James | 4 |
 | The Dispossessed — Ursula K. Le Guin | 6 |
 | The Divine Comedy — Dante Alighieri | 3 |
 | The Doctor with an Eye for Eyes: The Story of Dr. Patricia Bath — Julia Finley Mosca, Daniel Rieley | 1 |
+| The Dog’s Gaze — Thomas W. Laqueur | 1 |
 | The Dorling Kindersley History of the World | 1 |
 | The Dream Hunters | 1 |
+| The Dream Songs — John Berryman | 1 |
 | The Dresden Files — Jim Butcher | 1 |
 | The Dynamical Theory of Gases — Jeans | 1 |
 | The Early Asimov — Isaac Asimov | 2 |
@@ -2639,22 +2890,29 @@
 | The Elements: A Visual Exploration of Every Known Atom in the Universe — Theodore Gray | 1 |
 | The Ellipse: A Historical and Mathematical Journey — Arthur Mazer | 1 |
 | The Emergence of the Theory of Lie Groups — Thomas Hawkins | 2 |
+| The Emergency — George Packer | 1 |
 | The Emergent Multiverse: Quantum Theory According to the Everett Interpretation — Wallace, D. | 2 |
+| The Emperor of Gladness — Ocean Vuong | 1 |
 | The Empire of Ashes — Anthony Ryan | 1 |
+| The Employees — Olga Ravn | 1 |
 | The Empty Box and The Zeroth Maria | 1 |
 | The End of Error — John L. Gustafson | 1 |
-| The End of Everything — M. John Harrison | 2 |
+| The End of Everything — M. John Harrison | 4 |
+| The Ensemble — Aja Gabel | 1 |
 | The Entrepreneur's Manual — White, Richard M. | 1 |
 | The Erwin Tomash Library on the History of Computing: An Annotated and Illustrated Catalog — Erwin Tomash and Michael R. Williams | 1 |
+| The Everlasting — Alix E. Harrow | 1 |
+| The Exorcist — William Peter Blatty | 1 |
 | The Expanse series — James S. A. Corey | 3 |
 | The Eye of the World — Robert Jordan | 1 |
 | The Fall of Hyperion — Dan Simmons | 4 |
+| The Fallen — Carlos Manuel Álvarez | 1 |
 | The Farseer Trilogy — Robin Hobb | 2 |
 | The Fault in Our Stars — John Green | 6 |
 | The Fear Index — Robert Harris | 1 |
 | The Feeling of Power — Isaac Asimov | 1 |
 | The Fellowship of the Ring — J. R. R. Tolkien | 4 |
-| The Feynman Lectures on Physics — Richard P. Feynman; Robert B. Leighton; Matthew Sands | 14 |
+| The Feynman Lectures on Physics — Richard P. Feynman; Robert B. Leighton; Matthew Sands | 15 |
 | The Fifth Science, Exurb1a | 1 |
 | The Fifth to Die — J. D. Barker | 1 |
 | The Fine Art of Small Talk — Debra Fine | 1 |
@@ -2675,10 +2933,13 @@
 | The Forever War — Joe Haldeman | 3 |
 | The Formation and Logic of Quantum Mechanics — Mituo Taketani; Masayuki Nagasaki | 1 |
 | The FORTRAN Coloring Book — Roger E. Kaufman | 1 |
+| The Fortunate Fall — Cameron Reed, writing as Raphael Carter | 1 |
 | The Founders Trilogy — Robert Jackson Bennett | 1 |
 | The Fountainhead — Ayn Rand | 7 |
 | The Four Books — Yan Lianke | 1 |
+| The Four Spent the Day Together — Chris Kraus | 1 |
 | The Four Steps to the Epiphany — Steve Blank | 1 |
+| The Frenzy — Joyce Carol Oates | 1 |
 | The Frugal Wizard’s Handbook for Surviving Medieval England — Brandon Sanderson | 1 |
 | The Fuck-Up — Arthur Nersesian | 1 |
 | The Fury — Alex Michaelides | 1 |
@@ -2703,7 +2964,7 @@
 | The Goal — Eliyahu Goldratt | 7 |
 | The Goal: A Business Graphic Novel — Eliyahu M. Goldratt; Dwight Jon Zimmerman; Dean Motter | 2 |
 | The God Engines — John Scalzi | 2 |
-| The God of Small Things — Arundhati Roy | 1 |
+| The God of Small Things — Arundhati Roy | 4 |
 | The Godfather — Mario Puzo | 3 |
 | The Gods Themselves — Isaac Asimov | 1 |
 | The Golden Compass — Philip Pullman | 2 |
@@ -2716,6 +2977,7 @@
 | The Good Earth — Pearl S. Buck | 3 |
 | The Gormenghast Novels — Mervyn Peake | 2 |
 | The Gospel of the Flying Spaghetti Monster — Bobby Henderson | 1 |
+| The Gowkaran Tree in the Middle of Our Kitchen — Shokoofeh Azar | 1 |
 | The Grapes of Wrath — John Steinbeck | 13 |
 | The Grass Is Singing — Doris Lessing | 1 |
 | The Graveyard Book — Neil Gaiman | 3 |
@@ -2726,6 +2988,7 @@
 | The Great Fire — Shirley Hazzard | 1 |
 | The Great Gatsby — F. Scott Fitzgerald | 13 |
 | The Great Ordeal | 1 |
+| The Greatest Possible Good — Ben Brooks | 2 |
 | The Green Mile — Stephen King | 1 |
 | The Gripping Hand — Larry Niven; Jerry Pournelle | 1 |
 | The Guide — R. K. Narayan | 1 |
@@ -2746,14 +3009,16 @@
 | The Herbal Home Remedy Book — Joyce A. Wardwell | 1 |
 | The Heroes — Joe Abercrombie | 1 |
 | The Heroic Age of American Invention — L. Sprague de Camp | 2 |
-| The Hill — Harriet Clark | 1 |
+| The Hill — Harriet Clark | 2 |
 | The Historical Development of Quantum Theory — Jagdish Mehra; Helmut Rechenberg | 2 |
 | The Historical Development of the Calculus — C. H. Edwards | 1 |
 | The History of Love — Nicole Krauss | 1 |
 | The History of Mathematics: A Reader — John Fauvel; Jeremy Gray (editors) | 1 |
 | The History of Mathematics: An Introduction — David Burton | 1 |
-| The Hitchhiker’s Guide to the Galaxy — Douglas Adams | 11 |
+| The Hitchhiker’s Guide to the Galaxy — Douglas Adams | 12 |
 | The Hobbit — J. R. R. Tolkien | 8 |
+| The Hotel New Hampshire — John Irving | 1 |
+| The Hounding — Xenobe Purvis | 2 |
 | The Hours — Michael Cunningham | 1 |
 | The House in the Cerulean Sea — T.J. Klune | 1 |
 | The House of God — Samuel Shem | 2 |
@@ -2771,7 +3036,9 @@
 | The Illuminatus! Trilogy — Robert Shea; Robert Anton Wilson | 3 |
 | The Illustrated Encyclopedia of 20th Century Weapons and Warfare — Bernard Fitzsimons (editor) | 1 |
 | The Immortalists: Charles Lindbergh, Dr. Alexis Carrel, and Their Daring Quest to Live Forever — Chloe Benjamin | 2 |
+| The Impossible Fortune — Richard Osman | 1 |
 | The Indispensable PC Hardware Book — Hans-Peter Messmer | 1 |
+| The Inner Life of Mrs. Dalloway — Edward Mendelson | 1 |
 | The Insulted and Humiliated — Fyodor Dostoevsky | 2 |
 | The Intentional Engineer — Jeff Perry | 1 |
 | The Interpretation of Financial Statements — Benjamin Graham | 1 |
@@ -2799,6 +3066,8 @@
 | The Knife of Never Letting Go  | 1 |
 | The Known World — Edward P. Jones | 2 |
 | The Labyrinth of the Spirits — Carlos Ruiz Zafón | 1 |
+| The Lake’s Water is Never Sweet — Giulia Caminito | 1 |
+| The Land of Sweet Forever — Harper Lee | 1 |
 | The Last — Hanna Jameson | 1 |
 | The Last Days of Night — Graham Moore | 3 |
 | The Last Magician — Lisa Maxwell | 1 |
@@ -2811,6 +3080,7 @@
 | The Legacy of Leonhard Euler — Lokenath Debnath | 1 |
 | The Legend of Sigurd and Gudrún — J. R. R. Tolkien | 1 |
 | The Legend of the Condor Heroes — Jin Yong | 1 |
+| The Lesser Bohemians — Eimear McBride | 1 |
 | The Leviathan — Rosie Andrews | 1 |
 | The Liar Paradox and the Towers of Hanoi: The Ten Greatest Math Puzzles of All Time — Marcel Danesi | 1 |
 | The Library at Mount Char — Scott Hawkins | 2 |
@@ -2840,11 +3110,12 @@
 | The Lizard King — Jamie Weinstein; Will Rahn | 1 |
 | The Locked Tomb series — Tamsyn Muir | 1 |
 | The Loneliness of the Long-Distance Runner — Alan Sillitoe | 1 |
-| The Lonely City: Adventures in the Art of Being Alone — Olivia Laing | 1 |
+| The Lonely City: Adventures in the Art of Being Alone — Olivia Laing | 2 |
 | The Lonely Londoners — Sam Selvon | 2 |
 | The Longevity Solution — Dr. James DiNicolantonio, Dr. Jason Fung | 1 |
 | The Lord of the Rings — J. R. R. Tolkien | 11 |
 | The Lost Daughter — Elena Ferrante | 1 |
+| The Lost Soldiers — Andrey Kurkov | 1 |
 | The Lost World — Arthur Conan Doyle | 1 |
 | The Love of Singular Men — Victor Heringer | 1 |
 | The Lovely Bones — Alice Sebold | 1 |
@@ -2884,18 +3155,21 @@
 | The Melancholy of Haruhi Suzumiya | 1 |
 | The Memory Police — Yōko Ogawa | 1 |
 | The Merchant and the Alchemist's Gate — Ted Chiang | 1 |
-| The Metamorphosis — Franz Kafka | 4 |
+| The Metamorphosis — Franz Kafka | 5 |
 | The Metamorphosis of Prime Intellect — Roger Williams | 5 |
 | The Metropolitan Man | 2 |
 | The Miernik Dossier — Charles McCarry | 1 |
 | The Millennium Whole Earth Catalog — Howard Rheingold | 2 |
 | The Mind Illuminated — John Yates; Matthew Immergut; Jeremy Graves | 1 |
+| The Mind Reels — Fredrik DeBoer | 1 |
 | The Ministry for the Future — Kim Stanley Robinson | 4 |
+| The Miraculous Season — V. R. “Bunny” Lang | 1 |
 | The Mirror and the Light — Hilary Mantel | 1 |
 | The Mistborn Saga | 2 |
 | The Modern Table | 1 |
 | The Mom Test — Rob Fitzpatrick | 1 |
 | The Monkey Wrench Gang — Edward Abbey | 1 |
+| The Monuments of Paris — Violaine Huisman | 1 |
 | The Moon Is a Harsh Mistress — Robert A. Heinlein | 8 |
 | The Mosquito Coast — Paul Theroux | 1 |
 | The Most Magnificent Thing — Ashley Spires | 1 |
@@ -2905,11 +3179,13 @@
 | The Murder of Roger Ackroyd — Agatha Christie | 3 |
 | The MVT: A Most Valuable Theorem — Donald W. Hight | 1 |
 | The Mysterious Island — Jules Verne | 1 |
+| The Mystery of What Befell in the Ditch — Thure Erik Lund | 1 |
 | The Naked and the Dead — Norman Mailer | 2 |
 | The Name of the Rose — Umberto Eco | 8 |
 | The Name of the Wind — Patrick Rothfuss | 6 |
 | The Narrow Road to the Deep North — Richard Flanagan | 2 |
 | The Natural Way to Draw — Kimon Nicolaïdes | 1 |
+| The Nature Book — Tom Comitta | 2 |
 | The Nature of Code — Daniel Shiffman | 1 |
 | The Nature of Computation — Cristopher Moore and Stephan Mertens | 1 |
 | The Nature of Mathematical Modeling — Neil Gershenfeld | 3 |
@@ -2917,6 +3193,7 @@
 | The Neapolitan Novels — Elena Ferrante | 2 |
 | The New Animals — Pip Adams | 1 |
 | The New Atlantis — Francis Bacon | 2 |
+| The New Book: Poems, Letters, Blurbs, and Things — Nikki Giovanni | 1 |
 | The New Drawing on the Right Side of the Brain — Betty Edwards | 3 |
 | The New Hacker's Dictionary — Eric S. Raymond (editor) | 1 |
 | The New One Minute Manager — Ken Blanchard | 3 |
@@ -2926,10 +3203,12 @@
 | The New Typography — Jan Tschichold | 1 |
 | The New Wines of Mount Etna — Benjamin North Spencer | 1 |
 | The New York Trilogy — Paul Auster | 1 |
+| The News from Dublin — Colm Tóibín | 1 |
 | The Next Whole Earth Catalog — Stewart Brand | 2 |
 | The Nickel Boys — Colson Whitehead | 1 |
 | The Night Circus — Erin Morgenstern | 1 |
 | The Nightingale — Kristin Hannah | 4 |
+| The Nightmare Sequence — Omar Sakr and Safdar Ahmed | 2 |
 | The Non-Designer's Design Book — Robin Williams; Robin Williams | 2 |
 | The Non-Runner's Marathon Trainer — David A. Whitsett | 1 |
 | The Notebook Trilogy — Ágota Kristóf | 1 |
@@ -2939,32 +3218,37 @@
 | The Occidental Book of the Dead — T. Geronimo Johnson | 1 |
 | The Ocean at the End of the Lane — Neil Gaiman | 4 |
 | The Odessa File — Frederick Forsyth | 1 |
-| The Odyssey — Homer; Emily Wilson (translator) | 8 |
+| The Odyssey — Homer; Emily Wilson (translator) | 9 |
 | The Old Man and the Sea — Ernest Hemingway | 8 |
 | The Old New Thing — Raymond Chen | 1 |
 | The Once and Future King — T. H. White | 1 |
+| The Once and Future Me — Melissa Pace | 2 |
 | The Ones Who Walk Away from Omelas — Ursula K. Le Guin | 1 |
 | The Only Investment Guide You'll Ever Need — Andrew Tobias | 2 |
 | The Opposing Shore — Julien Gracq | 1 |
 | The Optimist's Daughter — Eudora Welty | 2 |
 | The Oresteia: Agamemnon; The Libation Bearers; The Eumenides — Aeschylus | 1 |
+| The Original — Nell Stevens | 1 |
 | The Origins of Genome Architecture — Michael Lynch | 1 |
 | The Origins of Language: An Introduction to Evolutionary Linguistics — Joanna Dornbierer-Stuart | 1 |
 | The Origins of Order — Stuart A. Kauffman | 1 |
-| The Orphan Master's Son — Adam Johnson | 3 |
+| The Orphan Master's Son — Adam Johnson | 4 |
 | The Outsider — Albert Camus | 1 |
-| The Overstory — Richard Powers | 4 |
+| The Overstory — Richard Powers | 5 |
 | The Pain We Carry — Natalie Y. Gutiérrez | 1 |
 | The Painted Bird — Jerzy Kosinski | 3 |
 | The Palace of Dreams — Ismail Kadare | 1 |
 | The Palace of Illusions — Chitra Banerjee Divakaruni | 1 |
 | The Paladin’s Legacy — Elizabeth Moon | 1 |
+| The Palm House — Gwendoline Riley | 2 |
 | The Paper Menagerie and Other Stories — Ken Liu | 2 |
 | The Paris Apartment — Lucy Foley | 1 |
 | The Park Bench — Christophe Chabouté | 1 |
 | The Passion According to G.H. — Clarice Lispector | 1 |
+| The Payback — Kashana Cauley | 1 |
 | The Pea and the Sun — Leonard M. Wapner | 1 |
 | The Peace War — Vernor Vinge | 2 |
+| The Pelican Child: Stories — Joy Williams | 1 |
 | The People of Sparks | 1 |
 | The Peripheral — William Gibson | 2 |
 | The Perks of Being a Wallflower — Stephen Chbosky | 3 |
@@ -2985,8 +3269,10 @@
 | The Player of Games — Iain M. Banks | 7 |
 | The Pocket Guide to Product Launches — Mary Sheehan | 1 |
 | The Poems of Gerard Manley Hopkins — Gerard Manley Hopkins | 1 |
+| The Poems of Seamus Heaney — Seamus Heaney, ed. Bernard O’Donoghue and Rosie Lavan | 1 |
 | The Poisonwood Bible — Barbara Kingsolver | 4 |
 | The Portrait of a Lady — Henry James | 4 |
+| The Possibility of Happiness — Anne Rabe | 1 |
 | The Post-Office Girl — Stefan Zweig | 1 |
 | The Postman — David Brin | 2 |
 | The Potato Factory — Bryce Courtenay | 1 |
@@ -3006,6 +3292,7 @@
 | The Prince of Nothing — R. Scott Bakker | 1 |
 | The Prince of Tides — Pat Conroy | 1 |
 | The Princess Bride — William Goldman | 1 |
+| The Princess of 72nd Street — Elaine Kraf | 1 |
 | The Princeton Companion to Applied Mathematics — Nicholas J. Higham et al. (editors) | 2 |
 | The Princeton Companion to Mathematics — Timothy Gowers; June Barrow-Green; Imre Leader (editors) | 5 |
 | The Principia — Isaac Newton | 4 |
@@ -3016,7 +3303,9 @@
 | The Proto Project: A Sci-Fi Adventure of the Mind for Kids Ages 9-12 — Bryan R. Johnson and Cynthea Liu | 1 |
 | The Psychology of Eating — Ogden | 1 |
 | The Punishings — H. R. Bellicosa | 1 |
+| The Pyramid Principle: Logic in Writing & Thinking — Barbara Minto | 1 |
 | The Quantum Theory: Origins and Ideas — Carl S. Helrich | 1 |
+| The Quincunx — Charles Palliser | 1 |
 | The Rachel Incident — Caroline O'Donoghue | 1 |
 | The Radiance — Ayad Akhtar | 1 |
 | The Ragged-Trousered Philanthropists — Robert Tressell | 1 |
@@ -3033,7 +3322,7 @@
 | The Red and the Black — Stendhal | 3 |
 | The Red Tent — Anita Diamant | 1 |
 | The Remains of the Day — Kazuo Ishiguro | 7 |
-| The Renovation — Kenan Orhan | 1 |
+| The Renovation — Kenan Orhan | 2 |
 | The Rest of Us Just Live Here | 1 |
 | The Return of the Condor Heroes — Jin Yong | 1 |
 | The Return of the King — J. R. R. Tolkien | 1 |
@@ -3041,18 +3330,20 @@
 | The Rings of Saturn — W. G. Sebald | 1 |
 | The Rising Sea: Foundations of Algebraic Geometry — Ravi Vakil | 1 |
 | The River Is Waiting — Wally Lamb | 2 |
-| The Road — Cormac McCarthy | 13 |
+| The Road — Cormac McCarthy | 14 |
 | The Road Home — Jim Harrison | 1 |
 | The Robert Collier Letter Book — Robert Collier | 1 |
 | The Rose Society — Marie Lu | 1 |
 | The Rosie Effect — Graeme Simsion | 1 |
 | The Rosie Project — Graeme Simsion | 3 |
+| The Rot — Evelyn Araluen | 1 |
 | The Rules of Backyard Cricket — Jock Serong | 1 |
 | The Rules of Fortune — Danielle Prescod | 1 |
 | The Rum Diary — Hunter S. Thompson | 1 |
 | The Sailor Who Fell from Grace with the Sea — Yukio Mishima | 1 |
 | The Sales Acceleration Formula — Mark Roberge | 2 |
 | The Salmon of Doubt: Hitchhiking the Galaxy One Last Time — Douglas Adams | 1 |
+| The Salvage — Anbara Salam | 1 |
 | The Sandman — Neil Gaiman | 5 |
 | The Satanic Verses — Salman Rushdie | 2 |
 | The Scarlet Pimpernel — Baroness Orczy | 1 |
@@ -3066,12 +3357,14 @@
 | The Sea of Fertility — Yukio Mishima | 1 |
 | The Sea-Wolf — Jack London | 1 |
 | The Sea, the Sea — Iris Murdoch | 1 |
+| The Seal Woman — Beverley Farmer | 1 |
 | The Search for the Elements — Isaac Asimov | 1 |
 | The Seasoned Schemer — Daniel P. Friedman; Matthias Felleisen | 4 |
 | The Seasons of Thomas Tebo — John Nagenda | 1 |
 | The Second Sleep — Robert Harris | 1 |
 | The Secret Commonwealth — Philip Pullman | 2 |
 | The Secret History — Donna Tartt | 4 |
+| The Secret Life of Bees — Sue Monk Kidd | 1 |
 | The Secret of Selling Anything — Harry Browne | 1 |
 | The Secret Science Alliance and the Copycat Crook — Eleanor Davis | 1 |
 | The Secret Subway — Shana Corey and Red Nose Studio | 1 |
@@ -3085,6 +3378,7 @@
 | The Shadow of the Torturer — Gene Wolfe | 4 |
 | The Shadow of the Wind — Carlos Ruiz Zafón | 2 |
 | The Shadow of What Was Lost — James Islington | 1 |
+| The Shampoo Effect — Jenny Jackson | 1 |
 | The Shape of Space — Jeffrey R. Weeks | 1 |
 | The Shards — Bret Easton Ellis | 1 |
 | The Shellcoder's Handbook — Chris Anley | 1 |
@@ -3098,8 +3392,10 @@
 | The Silent Patient — Alex Michaelides | 2 |
 | The Silmarillion — J. R. R. Tolkien | 4 |
 | The Silo Saga — Hugh Howey | 1 |
+| The Silver Book — Olivia Laing | 1 |
 | The Sirens of Titan — Kurt Vonnegut | 3 |
 | The Site Reliability Workbook: Practical Ways to Implement SRE — Betsy Beyer | 1 |
+| The Sleep Thief — Ibtisam Azem | 1 |
 | The Smiling Proud Wanderer — Jin Yong | 1 |
 | The Snowman — Jo Nesbø | 1 |
 | The Snows of Kilimanjaro — Ernest Hemingway | 2 |
@@ -3120,12 +3416,15 @@
 | The State of the Art — Iain M. Banks | 1 |
 | The Statistical Mechanics of Financial Markets — Johannes Voit | 1 |
 | The Stone Diaries — Carol Shields | 1 |
+| The Stone Door — Leonora Carrington | 1 |
 | The Stories of John Cheever — John Cheever | 2 |
 | The Stories of Vladimir Nabokov — Vladimir Nabokov | 1 |
 | The Stormlight Archive — Brandon Sanderson | 3 |
 | The Story of Algebraic Numbers in the First Half of the 20th Century: From Hilbert to Tate — Władysław Narkiewicz | 1 |
+| The Story of Art — Ernst Hans Gombrich | 1 |
 | The Story of Art Without Men — Katy Hessel | 2 |
 | The Story of B — Daniel Quinn | 1 |
+| The Story of Film — Mark Cousins | 1 |
 | The Story of Spin — Sin-Itiro Tomonaga | 1 |
 | The Strange Bird — Jeff VanderMeer | 1 |
 | The Stranger — Albert Camus | 5 |
@@ -3139,6 +3438,7 @@
 | The Sundays of Jean Dézert — Jean de La Ville de Mirmont | 1 |
 | The Sunken Land Begins to Rise Again — M. John Harrison | 2 |
 | The Sunlit Man — Brandon Sanderson | 2 |
+| The Sweetness of Water — Nathan Harris | 1 |
 | The Sympathizer — Viet Thanh Nguyen | 4 |
 | The Tale of the Heike — Anonymous | 1 |
 | The Tangled Web — Michal Zalewski | 1 |
@@ -3149,13 +3449,14 @@
 | The Telling — Ursula K. Le Guin | 1 |
 | The Temple of the Golden Pavilion — Yukio Mishima | 1 |
 | The Ten Thousand Doors of January — Alix E. Harrow | 2 |
+| The Ten Year Affair — Erin Somers | 1 |
 | The Terminal List — Jack Carr | 1 |
 | The Terraformers | 1 |
 | The Terror — Dan Simmons | 1 |
 | The Theoretical Minimum — Leonard Susskind and collaborators | 1 |
 | The Theoretical Minimum: What You Need to Know to Start Doing Physics — Leonard Susskind & George Hrabovsky | 1 |
 | The Things They Carried — Tim O'Brien | 7 |
-| The Things We Never Say — Elizabeth Strout | 1 |
+| The Things We Never Say — Elizabeth Strout | 2 |
 | The Third Manifesto — C. J. Date; Hugh Darwen | 1 |
 | The Thousand and One Nights | 1 |
 | The Thousand Autumns of Jacob De Zoet — David Mitchell | 3 |
@@ -3166,7 +3467,7 @@
 | The Three-Body Problem (Remembrance of Earth’s Past, #1) — Liu Cixin | 2 |
 | The Three-Body Problem (Trilogy) — Liu Cixin | 1 |
 | The Thrilling Adventures of Lovelace and Babbage — Sydney Padua | 1 |
-| The Thursday Murder Club — Richard Osman | 2 |
+| The Thursday Murder Club — Richard Osman | 3 |
 | The Time Machine — H. G. Wells | 3 |
 | The Time Traveler’s Wife — Audrey Niffenegger | 4 |
 | The Times Comprehensive Atlas of the World, 13th Edition — Various | 1 |
@@ -3174,13 +3475,16 @@
 | The Tombs of Atuan — Le Guin, Ursula K. | 1 |
 | The Town — Conrad Richter | 1 |
 | The Town — William Faulkner | 1 |
+| The Town of Babylon — Alejandro Varela | 1 |
 | The Transit of Venus — Shirley Hazzard | 2 |
 | The Travels of Jaimie McPheeters — Robert Lewis Taylor | 1 |
 | The Travels of Lao Can — Liu T'ieh-Yun | 1 |
 | The Trial — Franz Kafka | 2 |
+| The True True Story of Raja the Gullible (and His Mother) — Rabih Alameddine | 1 |
 | The Trusted Advisor — David H. Maister; Charles H. Green; Robert M. Galford | 1 |
 | The Truth — Terry Pratchett | 1 |
 | The Truth about Employee Engagement: A Fable about Addressing the Three Root Causes of Job Misery — Patrick M. Lencioni | 1 |
+| The Turner House — Angela Flournoy | 2 |
 | The Two Towers — J. R. R. Tolkien | 3 |
 | The Ultimate ETF Guidebook — David Stevenson; David Tuckwell | 1 |
 | The Ultimate Sales Machine — Chet Holmes | 1 |
@@ -3192,10 +3496,12 @@
 | The Unmagical Life of Briar Jones — Lex Croucher | 1 |
 | The Unpublished David Ogilvy — David Ogilvy, edited by Joel Raphaelson | 1 |
 | The Unstoppable Garrett Morgan: Inventor, Entrepreneur, Hero — Joan Dicicco, Ebony Glenn | 1 |
+| The Unveiling — Quan Barry | 2 |
 | The Up-and-Under series — A. Deborah Baker | 1 |
 | The Upward Spiral: Using Neuroscience to Reverse the Course of Depression, One Small Change at a Time — Alex Korb | 1 |
 | The Utopians trilogy | 1 |
 | The Very Hungry Caterpillar — Eric Carle | 1 |
+| The Virgin Suicides — Jeffrey Eugenides | 2 |
 | The Visual Display of Quantitative Information — Edward R. Tufte | 6 |
 | The Wallet of Kai Lung — Ernest Bramah | 1 |
 | The Wallet of Kai Lung (Kai Lung #1) — Ernest Bramah | 1 |
@@ -3205,17 +3511,21 @@
 | The Warden — Anthony Trollope | 3 |
 | The Water Knife — Paolo Bacigalupi | 1 |
 | The Waves — Virginia Woolf | 1 |
+| The Wax Child — Olga Ravn | 1 |
 | The Way of Kings — Brandon Sanderson | 3 |
 | The Way of the Linguist — Steve Kaufmann | 1 |
 | The Way Things Work Now — David Macaulay | 2 |
 | The Way West — A. B. Guthrie Jr. | 1 |
+| The Wayfinder — Adam Johnson | 1 |
 | The Weak Interaction in Nuclear, Particle, and Astrophysics — K. Grotz and H. V. Klapdor | 1 |
 | The Weight of Nations: Material Outflows from Industrial Economies — Emily Matthews et al. | 1 |
 | The Wesleyan Anthology of Science Fiction — Arthur B. Evans | 1 |
 | The Wheel of Time — Robert Jordan; Brandon Sanderson | 3 |
+| The White Hot — Quiara Alegria Hudes | 1 |
 | The White Rose | 1 |
 | The White-Luck Warrior — R. Scott Bakker | 1 |
 | The Wild Party — Joseph Moncure March; Art Spiegelman (illustrator) | 1 |
+| The Wilderness — Angela Flournoy | 2 |
 | The Will of the Empress — Tamora Pierce | 1 |
 | The Will of the Many — James Islington | 2 |
 | The Will to Battle — Ada Palmer | 1 |
@@ -3224,11 +3534,12 @@
 | The Wind-Up Bird Chronicle — Haruki Murakami | 5 |
 | The Windup Girl — Paolo Bacigalupi | 4 |
 | The Wise Man’s Fear — Patrick Rothfuss | 3 |
+| The Witch — Marie NDiaye | 1 |
 | The Witches: Three Tales of Sorcery — Françoise Mallet-Joris | 2 |
 | The Wizardry Compiled — Rick Cook | 1 |
 | The Wonderful Story of Henry Sugar — Roald Dahl | 1 |
 | The Word for World Is Forest — Ursula K. Le Guin | 3 |
-| The World According to Garp — John Irving | 1 |
+| The World According to Garp — John Irving | 2 |
 | The World Copper Factbook 2021 — International Copper Study Group | 1 |
 | The World Is Not Enough — Zoé Oldenbourg | 1 |
 | The World of Edena — Moebius | 2 |
@@ -3257,7 +3568,8 @@
 | They Both Die at the End — Adam Silvera | 1 |
 | Thief of Souls — Brian Klingborg | 1 |
 | Thin Films in Tribology — Dowson, D. | 1 |
-| Things Fall Apart — Chinua Achebe | 3 |
+| Thin Places: Stories — Kay Chronister | 1 |
+| Things Fall Apart — Chinua Achebe | 4 |
 | Thinking Forth — Leo Brodie | 3 |
 | Thinking from A to Z — Nigel Warburton | 1 |
 | Thinking in C++ — Bruce Eckel | 1 |
@@ -3267,11 +3579,13 @@
 | Thinking with Type — Ellen Lupton | 1 |
 | This Is How You Lose the Time War — Amal El-Mohtar; Max Gladstone | 3 |
 | This Is Marketing — Seth Godin | 3 |
-| This Is Where the Serpent Lives — Daniyal Mueenuddin | 2 |
+| This Is Where the Serpent Lives — Daniyal Mueenuddin | 3 |
 | This Way for the Gas, Ladies and Gentlemen — Tadeusz Borowski | 1 |
+| This Year: 365 Songs Annotated: A Book of Days — John Darnielle | 1 |
 | Three Famous Short Novels — William Faulkner | 1 |
 | Three Jews — Yuri Mukhin | 1 |
 | Three Men in a Boat — Jerome K. Jerome | 2 |
+| three six five — Lucy Ives | 1 |
 | Through the Looking-Glass — Lewis Carroll | 3 |
 | Thud! (Discworld, #34; City Watch, #7) — Terry Pratchett | 1 |
 | Thus Spoke Zarathustra — Friedrich Nietzsche | 4 |
@@ -3292,12 +3606,14 @@
 | Titan — Robert Kroese | 1 |
 | Titanium Noir — Nick Harkaway | 4 |
 | Titus Groan — Mervyn Peake | 1 |
-| To Kill a Mockingbird — Harper Lee | 9 |
+| To God — Esther Yi | 1 |
+| To Kill a Mockingbird — Harper Lee | 10 |
 | To the Lighthouse — Virginia Woolf | 4 |
+| To the Moon and Back — Eliana Ramage | 1 |
 | Toilet Training in Less Than A Day — Nathan Azrin | 1 |
 | Toll the Hounds — Steven Erikson | 1 |
 | Tom Swan and the Head of St. George — Christian Cameron | 1 |
-| Tom’s Crossing — Mark Z. Danielewski | 1 |
+| Tom’s Crossing — Mark Z. Danielewski | 2 |
 | Tomorrow, and Tomorrow, and Tomorrow — Gabrielle Zevin | 4 |
 | Too Like the Lightning — Palmer | 3 |
 | Topics in Algebra — I. N. Herstein | 1 |
@@ -3311,7 +3627,7 @@
 | Trader Vic — Victor Sperandeo | 1 |
 | Trading Under Fire — Major Gonzo | 1 |
 | Trance-formations — Richard Bandler; John Grinder | 1 |
-| Transcription — Ben Lerner | 1 |
+| Transcription — Ben Lerner | 3 |
 | Trapped in a Video Game: The Complete Series — Dustin Brady | 1 |
 | Traveler's Gate — Will Wight | 1 |
 | Travels with My Aunt — Graham Greene | 1 |
@@ -3333,22 +3649,26 @@
 | Two Scoops of Django — Daniel Greenfeld | 1 |
 | Typee: A Peep at Polynesian Life — Herman Melville | 2 |
 | Types and Programming Languages — Benjamin C. Pierce | 2 |
+| Tyrant Lizard Queen — Riley Black | 1 |
 | Tyrant: Shakespeare on Politics — Stephen Greenblatt | 1 |
 | U.S.A | 1 |
 | Ubi Sunt — Blaise Agüera y Arcas | 1 |
 | Ubik — Philip K. Dick | 4 |
 | Ukridge — P. G. Wodehouse | 1 |
 | Ultima — Stephen Baxter | 1 |
-| Ulysses — James Joyce | 3 |
+| Ulysses — James Joyce | 5 |
 | Umineko no Naku Koro ni — Ryukishi07 | 1 |
 | UML Distilled — Martin Fowler | 1 |
 | Un Lun Dun — China Miéville | 1 |
+| Uncanny Valley Girls: Essays on Horror, Survival, and Love — Zefyr Lisowski | 1 |
 | Uncle Petros and Goldbach's Conjecture — Apostolos Doxiadis | 2 |
 | Uncle Tom’s Cabin — Harriet Beecher Stowe | 1 |
 | Uncommon Type: Some Stories — Tom Hanks | 1 |
 | Unconventional Success — David F. Swensen | 1 |
 | Under the Dome — Stephen King | 1 |
+| Underlake — Erin L. McCoy | 1 |
 | Undermajordomo Minor — Patrick deWitt | 1 |
+| Underspin — E.Y. Zhao | 1 |
 | Understand — Ted Chiang | 1 |
 | Understanding Physics — Isaac Asimov | 2 |
 | Understanding Semiconductors — Corey Richard | 1 |
@@ -3372,12 +3692,15 @@
 | V for Vendetta — Alan Moore; David Lloyd | 2 |
 | V. — Thomas Pynchon | 1 |
 | Vacuum Mechatronics — Beni, Gerardo | 1 |
+| Vaim — Jon Fosse | 1 |
 | Valid — Chris Bergeron | 1 |
 | VALIS — Philip K. Dick | 2 |
 | Valuable Humans in Transit — qntm | 1 |
 | Valuation — Tim Koller | 4 |
 | Vector Calculus, Linear Algebra, and Differential Forms: A Unified Approach — John H. Hubbard; Barbara Burke Hubbard | 1 |
 | Venture Deals  — Brad Feld; Jason Mendelson | 2 |
+| Vera, or Faith — Gary Shteyngart | 2 |
+| Via Ápia — Geovani Martins | 1 |
 | Victory City — Salman Rushdie | 1 |
 | Virconium — M. John Harrison | 1 |
 | Virtual Light — William Gibson | 1 |
@@ -3390,11 +3713,15 @@
 | VLSI Technology — S. M. Sze | 1 |
 | Void Star — Zachary Mason | 1 |
 | Vorkosigan Saga — Lois McMaster Bujold | 1 |
+| Vulture — Phoebe Greenwood | 1 |
+| Waiting — Ha Jin | 1 |
 | Waiting for Godot — Samuel Beckett | 1 |
+| Waiting to Exhale — Terry McMillan | 1 |
 | Waking Up: Overcoming the Obstacles to Human Potential — Charles T. Tart | 1 |
 | Walking Through Clear Water in a Pool Painted Black — Cookie Mueller | 1 |
 | Walking Your Blues Away — Thom Hartmann | 1 |
 | Wandering Stars — Tommy Orange | 2 |
+| Wanting — Claire Jia | 1 |
 | War and Peace — Leo Tolstoy | 11 |
 | Ward — Wildbow | 1 |
 | Ware Tetralogy — Rudy Rucker | 1 |
@@ -3408,29 +3735,44 @@
 | Wayfarers series — Becky Chambers | 1 |
 | Ways of Seeing — John Berger | 4 |
 | We (the People of the United States) — Joshua Bennett | 1 |
+| We All Want Impossible Things — Catherine Newman | 1 |
 | We Are Legion (We Are Bob) — Dennis E. Taylor | 3 |
 | We Begin at the End — Chris Whitaker | 1 |
 | We Have Always Lived in the Castle — Shirley Jackson | 1 |
+| We Love You, Bunny — Mona Awad | 2 |
 | We Need To Talk: How to Have Conversations That Matter — Celeste Headlee | 1 |
+| We Ride Upon Sticks — Quan Barry | 1 |
+| We Were Forbidden — Jacqueline Harpman | 1 |
 | Wealth of Wisdom — Tom McCullough | 1 |
+| Weaving Us Together — Lay Maloney | 1 |
 | Weavingshaw — Heba Al-Wasity | 1 |
 | Web Typography | 2 |
 | Wedge’s Gamble | 1 |
 | Weekend Language — Andy Craig & Dave Yewman | 1 |
+| Welcome to the Universe: The Problem Book — Neil deGrasse Tyson, Michael A. Strauss and J. Richard Gott | 1 |
 | What Color Is My World?: The Lost History of African-American Inventors — Kareem Abdul-Jabbar, Raymond Obstfeld, et al. | 1 |
+| What Hunger — Catherine Dang | 1 |
 | What Is Mathematics? — Richard Courant; Herbert Robbins | 1 |
 | What Was the Bombing of Hiroshima? — Jess Brallier | 1 |
+| What We Are Seeking — Cameron Reed | 1 |
+| What We Can Know — Ian McEwan | 2 |
 | What We Talk About When We Talk About Love — Raymond Carver | 2 |
+| When All the Men Wore Hats: Susan Cheever on the Stories of John Cheever — Susan Cheever | 1 |
 | When Cultures Collide: Leading Across Cultures — Richard Lewis | 2 |
 | When I Say No, I Feel Guilty — Manuel J. Smith | 1 |
+| When I’m Gone, Look for Me in the East — Quan Barry | 1 |
 | When Nietzsche Wept — Irvin D. Yalom | 1 |
 | When We Cease to Understand the World — Benjamín Labatut | 8 |
+| Where Are You Really From: Stories — Elaine Hsieh Chou | 1 |
 | Where the Crawdads Sing — Delia Owens | 1 |
 | Where the Red Fern Grows — Wilson Rawls | 1 |
+| While We Were Waiting — Katherine Nouri Hughes | 1 |
 | Whisky Classified — Wishart, David Dr | 1 |
-| Whistler — Ann Patchett | 2 |
+| Whistler — Ann Patchett | 4 |
 | White Noise — Don DeLillo | 4 |
 | White Oleander — Janet Fitch | 1 |
+| White River Crossing — Ian McGuire | 1 |
+| Whites: Stories — Mark Doten | 2 |
 | Who — Geoff Smart | 2 |
 | Who Can Be Happy and Free in Russia — Nikolay A. Nekrasov | 2 |
 | Who Moved My Cheese? — Spencer Johnson | 3 |
@@ -3449,6 +3791,7 @@
 | Wie der Bundesrat die Schweiz regiert: Und weshalb es trotzdem funktioniert — Walter Thurnherr | 1 |
 | Wild Magic — Tamora Pierce | 1 |
 | Wild Seed — Octavia E. Butler | 3 |
+| Will There Ever Be Another You — Patricia Lockwood | 1 |
 | Win Your Case — Gerry Spence | 1 |
 | Wind-up Digger: A Toy and Book Gift Featuring a Hands-On Exploration Of Diggers And Construction Sites — Sarah Hull | 1 |
 | Windows 95 System Programming Secrets — Matt Pietrek | 1 |
@@ -3459,10 +3802,13 @@
 | Wired for Story — Lisa Cron | 1 |
 | Wired Love | 1 |
 | Wireshark Network Analysis — Laura Chappell | 1 |
+| Witches — Brenda Lozano | 1 |
 | Without Remorse — Tom Clancy | 1 |
+| Wolf Bells — Leni Zumas | 1 |
 | Wolf Hall (Thomas Cromwell, #1) — Hilary Mantel | 4 |
 | Wolf Solent — John Cowper Powys | 1 |
 | Wolf Speaker — Tamora Pierce | 1 |
+| Women — Chloé Caldwell | 2 |
 | Women in Science: 50 Fearless Pioneers Who Changed the World — Rachel Ignotofsky | 2 |
 | Women Who Count: Honoring African American Women Mathematicians — Shelly M. Jones | 1 |
 | Wonder — R. J. Palacio | 2 |
@@ -3476,7 +3822,9 @@
 | World Energy Outlook — International Energy Agency | 1 |
 | World War Z — Max Brooks | 1 |
 | Worm (Parahumans, #1) | 2 |
+| Wreck — Catherine Newman | 1 |
 | Write Useful Books — Rob Fitzpatrick | 1 |
+| Writers & Lovers — Lily King | 1 |
 | Writing Efficient Programs — Jon Bentley | 1 |
 | Writing for Emotional Impact — Karl Iglesias | 1 |
 | Writing Secure Code — Michael Howard; David LeBlanc | 1 |
@@ -3488,12 +3836,13 @@
 | XKCD — Randall Munroe | 3 |
 | xUnit Test Patterns — Gerard Meszaros | 1 |
 | Yamaha XJ600 SECA II 92-98 (Clymer Motorcycle Repair) — Clymer Publications | 1 |
-| Yellowface — R. F. Kuang | 1 |
+| Yellowface — R. F. Kuang | 2 |
 | Yes! 50 Scientifically Proven Ways to Be Persuasive — Noah J. Goldstein; Steve J. Martin; Robert B. Cialdini | 1 |
 | Yesteryear — Caro Claire Burke | 1 |
 | You Can Negotiate Anything — Herb Cohen | 3 |
 | You, Inc - The Art of Selling Yourself — Harry Beckwith and Christine Clifford Beckwith | 1 |
 | Your Memory — Kenneth L. Higbee | 1 |
+| Your Name Here — Helen DeWitt and Ilya Gridneff | 1 |
 | Youth — J. M. Coetzee | 1 |
 | Yumi and the Nightmare Painter — Brandon Sanderson | 1 |
 | Zen of Assembly Language — Michael Abrash | 2 |

@@ -321,3 +321,28 @@
 | 319 | 2026-11-29 | [What are some books that have changed the way you look at things?](https://www.reddit.com/r/nonfictionbooks/comments/1y48rpe/what_are_some_books_that_have_changed_the_way_you/) | [Source analysis](analysis/analysis_changed_261129_0643.md) |
 | 320 | 2026-11-29 | [Non-fiction books everyone should read + why](https://www.reddit.com/r/nonfictionbooks/comments/1y188nu/nonfiction_books_everyone_should_read_why/) | [Source analysis](analysis/analysis_everyonewhy_261129_0643.md) |
 | 321 | 2026-11-29 | [Under 350 pages](https://www.reddit.com/r/nonfictionbooks/comments/1xebnee/under_350_pages/) | [Source analysis](analysis/analysis_under350_261129_0643.md) |
+| 322 | 2026-12-11 | [Marginal Revolution non-fiction picks](https://marginalrevolution.com/marginalrevolution/2026/11/best-non-fiction-books-of-2026.html) | [Source analysis](analysis/analysis_mrbest_261211_1854.md) |
+| 323 | 2026-12-11 | [Marginal Revolution reading notes](https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html) | [Source analysis](analysis/analysis_mrreading_261211_1854.md) |
+| 324 | 2026-12-11 | [Ten more books to understand the world](https://samf.substack.com/p/ten-more-books-to-understand-the) | [Source analysis](analysis/analysis_freedworld_261211_1854.md) |
+| 325 | 2026-12-11 | [Nature books in brief](https://www.nature.com/articles/d41586-026-03964-6) | [Partial analysis and title inventory](analysis/analysis_naturebrief_261211_1854.md) |
+| 326 | 2026-12-11 | [Guardian science, tech and nature](https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026) | [Source analysis](analysis/analysis_guardiansci_261211_1854.md) |
+| 327 | 2026-12-11 | [Science News holiday books](https://www.sciencenews.org/article/books-favorite-read-holiday-2026-review) | [Source analysis](analysis/analysis_scinews_261211_1854.md) |
+| 328 | 2026-12-11 | [Next Big Idea Club December books](https://nextbigideaclub.com/magazine/next-big-idea-clubs-december-2026-must-read-books/62049/) | [Source analysis](analysis/analysis_nextidea_261211_1854.md) |
+| 329 | 2026-12-11 | [Los Angeles Times nonfiction](https://www.latimes.com/entertainment-arts/books/list/best-nonfiction-books-2026) | [Source analysis](analysis/analysis_latimes_261211_1854.md) |
+| 330 | 2026-12-11 | [The New Yorker best books](https://www.newyorker.com/best-books-2026) | [Source analysis](analysis/analysis_newyorker_261211_1854.md) |
+| 331 | 2026-12-11 | [Favorite nonfiction read in 2026](https://www.reddit.com/r/nonfictionbooks/comments/1yazbf5/favorite_nonfiction_books_you_read_in_2026/) | [Partial analysis and title inventory](analysis/analysis_read2026_261211_1854.md) |
+| 332 | 2026-12-11 | [Favorite nonfiction published in 2026](https://www.reddit.com/r/nonfictionbooks/comments/1ygqq0k/favorite_nonfiction_books_published_in_2026/) | [Source analysis](analysis/analysis_pub2026_261211_1854.md) |
+| 333 | 2026-12-11 | [Financial Times lists discussed on Reddit](https://www.reddit.com/r/nonfictionbookclub/comments/1y3ouoo/the_best_books_of_the_year_2026_according_to_the/) | [Source analysis](analysis/analysis_ftthread_261211_1854.md) |
+| 334 | 2026-12-11 | [Hacker News favorite books](https://news.ycombinator.com/item?id=50589377) | [Source analysis](analysis/analysis_askhn_261211_1854.md) |
+| 335 | 2026-12-11 | [HackerBooks 2026](https://hackerbooks.org/2026) | [Source analysis](analysis/analysis_hackerbooks_261211_1854.md) |
+| 336 | 2026-12-11 | [Santa Fe Institute complexity reading](https://web-prod.santafe.edu/what-is-complex-systems-science) | [Source analysis](analysis/analysis_santafe_261211_1854.md) |
+| 337 | 2026-12-11 | [Anthropology recommendations](https://www.reddit.com/r/suggestmeabook/comments/1y9wy07/looking_for_books_on_anthropology/) | [Source analysis](analysis/analysis_anthropology_261211_1854.md) |
+| 338 | 2026-12-11 | [Ricardo Pachón’s ten favorites](https://ricardopachon.com/my-favorite-10-books-in-2020/) | [Source analysis](analysis/analysis_pachon_261211_1854.md) |
+| 339 | 2026-12-11 | [Art, technology and science](https://bookdna.com/best-books/the-intersection-of-art-technology-and-science) | [Source analysis](analysis/analysis_arttech_261211_1854.md) |
+| 340 | 2026-12-11 | [Decisions, bloody decisions](https://bookdna.com/best-books/decisions-bloody-decisions) | [Source analysis](analysis/analysis_decisions_261211_1854.md) |
+| 341 | 2026-12-11 | [Psychology of human behaviour](https://fivebooks.com/best-books/psychology-human-behaviour-michael-hallsworth/) | [Source analysis](analysis/analysis_behaviour_261211_1854.md) |
+| 342 | 2026-12-11 | [UWA experts’ picks](https://www.uwa.edu.au/news/article/2025/december/best-books-of-2025-experts-share-their-picks) | [Source analysis](analysis/analysis_uwa_261211_1854.md) |
+| 343 | 2026-12-11 | [Deeply researched nonfiction](https://www.reddit.com/r/suggestmeabook/comments/1tk2i85/deeply_researched_nonfiction_on_interesting/) | [Source analysis](analysis/analysis_deepreads_261211_1854.md) |
+| 344 | 2026-12-11 | [Chicago Nonfiction Book Club](https://www.chinonfiction.com/books/read/) | [Source analysis](analysis/analysis_chicago_261211_1854.md) |
+| 345 | 2026-12-11 | [Lit Hub most anticipated, part two](https://lithub.com/lit-hubs-most-anticipated-books-of-2025-part-two/) | [Partial analysis and title inventory](analysis/analysis_lithubpart2_261211_1854.md) |
+| 346 | 2026-12-11 | [Lit Hub most anticipated, page seven](https://lithub.com/lit-hubs-most-anticipated-books-of-2025/7/) | [Source analysis](analysis/analysis_lithubjuly_261211_1854.md) |
