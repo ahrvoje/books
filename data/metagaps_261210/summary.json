@@ -1,0 +1,186 @@
+{
+  "baseline": "data/metadata_261129/compiled.json",
+  "baselineCommit": "e57453f6473854ddabca290117da9912775f2971",
+  "report": "analysis/analysis_metagaps_261210_2353.md",
+  "baselineGaps": {
+    "amazon": 2545,
+    "pages": 387,
+    "reference": 2405
+  },
+  "targets": {
+    "amazon": 1192,
+    "pages": 181,
+    "reference": 1127
+  },
+  "counts": {
+    "amazon": 1918,
+    "pages": 291,
+    "reference": 291
+  },
+  "withinTarget": {
+    "amazon": 1192,
+    "pages": 181,
+    "reference": 291
+  },
+  "supplementalCounts": {
+    "amazon": 726,
+    "pages": 110,
+    "reference": 0
+  },
+  "remainingVerified": 24,
+  "missingAfter": {
+    "amazon": 627,
+    "pages": 96,
+    "reference": 2114
+  },
+  "accepted": 2500,
+  "books": 2261,
+  "scoresChanged": 1697,
+  "separateCorrections": 3,
+  "membership": {
+    "recommended": 6506,
+    "vetoed": 830
+  },
+  "translatedReferenceEditions": 42,
+  "sourceCounts": {
+    "amazon": {
+      "McAuley 2023 US": 1478,
+      "www.amazon.com": 440
+    },
+    "pages": {
+      "store.mises.org": 1,
+      "lccn.loc.gov": 30,
+      "clio.columbia.edu": 26,
+      "uri.gbv.de": 85,
+      "swisscovery.slsp.ch": 16,
+      "catalog.library.cornell.edu": 4,
+      "soeg.kb.dk": 1,
+      "na03.alma.exlibrisgroup.com": 61,
+      "yale.alma.exlibrisgroup.com": 15,
+      "eu06.alma.exlibrisgroup.com": 29,
+      "ca01.alma.exlibrisgroup.com": 2,
+      "ucla.alma.exlibrisgroup.com": 2,
+      "openlibrary.org": 6,
+      "www.penguinrandomhouse.com": 8,
+      "www.cedarfort.com": 1,
+      "www.hachettebookgroup.com": 3,
+      "www.press.jhu.edu": 1
+    },
+    "reference": {
+      "swisscovery.slsp.ch": 5,
+      "na03.alma.exlibrisgroup.com": 7,
+      "soeg.kb.dk": 1,
+      "urn.ub.unibe.ch": 20,
+      "toc.library.ethz.ch": 15,
+      "ci.nii.ac.jp": 29,
+      "yale.alma.exlibrisgroup.com": 7,
+      "www.gbv.de": 45,
+      "libris.kb.se": 12,
+      "doi.org": 2,
+      "80000hours.org": 1,
+      "bnb.data.bl.uk": 1,
+      "swbplus.bsz-bw.de": 2,
+      "scans.hebis.de": 1,
+      "catdir.loc.gov": 1,
+      "www.gutenberg.org": 5,
+      "archive.org": 8,
+      "catalog.hathitrust.org": 2,
+      "elibrary.pip-semarang.ac.id": 1,
+      "gwern.net": 1,
+      "hdl.handle.net": 4,
+      "obnb.uk": 1,
+      "openlibrary.org": 11,
+      "www.sudoc.fr": 23,
+      "muse.jhu.edu": 2,
+      "books.google.com": 3,
+      "digitale-objekte.hbz-nrw.de": 8,
+      "lobid.org": 1,
+      "data.bn.org.pl": 7,
+      "aleph.nkp.cz": 1,
+      "library.oapen.org": 1,
+      "discover.bklynlibrary.org": 1,
+      "lccn.loc.gov": 1,
+      "ebible.org": 3,
+      "www.loc.gov": 1,
+      "www.physics.rutgers.edu": 1,
+      "ai.stanford.edu": 1,
+      "catalog.princeton.edu": 18,
+      "catalog.wake.gov": 1,
+      "librarysearch.library.utoronto.ca": 10,
+      "ap01.alma.exlibrisgroup.com": 1,
+      "nli.alma.exlibrisgroup.com": 1,
+      "longevityhistory.com": 1,
+      "tile.loc.gov": 1,
+      "cdn.penguin.co.uk": 1,
+      "id.lib.harvard.edu": 2,
+      "siris-libraries.si.edu": 1,
+      "collections.si.edu": 1,
+      "lod.nl.go.kr": 4,
+      "lab.semi.ac.cn": 1,
+      "weblibrary.mila.edu.my": 1,
+      "www.obalkyknih.cz": 2,
+      "dom.lndb.lv": 2,
+      "d-nb.info": 3,
+      "sb.nuk.uni-lj.si": 1,
+      "epa.oszk.hu": 1,
+      "plus.cobiss.net": 1,
+      "www.ester.ee": 1
+    }
+  },
+  "requests": 1572,
+  "recordedOpenRouterUSD": 1.2466522500828003,
+  "costByFieldUSD": {
+    "amazon": 0.9088154574908005,
+    "pages": 0.0056109834,
+    "reference": 0.33222580919199995
+  },
+  "usdPerField": {
+    "amazon": 0.0004738349621954122,
+    "pages": 0.000019281729896907218,
+    "reference": 0.001141669447395189
+  },
+  "usdPerAccepted": 0.0004986609000331201,
+  "proportionalSubset": {
+    "size": 646,
+    "counts": {
+      "amazon": 308,
+      "pages": 47,
+      "reference": 291
+    }
+  },
+  "methods": {
+    "amazon": {
+      "snapshot": 1478,
+      "live": 365,
+      "indexedThisRun": 53,
+      "indexedEarlier": 22
+    },
+    "bowkerSelected": 45,
+    "modelPilot": {
+      "mistralai/mistral-nemo": {
+        "positive": 9,
+        "falsePositive": 8,
+        "cost": 0.00024537645
+      },
+      "mistralai/mistral-small-24b-instruct-2501": {
+        "positive": 8,
+        "falsePositive": 5,
+        "cost": 0.0004538556
+      }
+    },
+    "perMode": {
+      "amazon": {
+        "searchUSD": 0.8798058735908008,
+        "auditUSD": 0.02900958389999999
+      },
+      "pages": {
+        "searchUSD": 0,
+        "auditUSD": 0.0056109834
+      },
+      "reference": {
+        "searchUSD": 0.31848740594199987,
+        "auditUSD": 0.013738403249999998
+      }
+    }
+  }
+}
